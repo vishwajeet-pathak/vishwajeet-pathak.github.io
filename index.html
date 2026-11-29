@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishwajeet Pathak | Asst. General Manager - Design & AI Engineering Automation</title>
+  <meta name="description" content="Portfolio of Vishwajeet Pathak — Design & Manufacturing Leader with 12+ years in Retail Fixtures, Furniture, DFM, Sheet Metal Engineering, ERPNext & AI Workflow Automation." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            blueprint: {
+              bg: '#F8FAFC',
+              surface: '#FFFFFF',
+              ink: '#0F172A',
+              muted: '#475569',
+              line: '#E2E8F0',
+              accent: '#C2410C',
+              accentDark: '#9A3412',
+              navy: '#1E293B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+      background-image: 
+        linear-gradient(to right, rgba(226, 232, 240, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 232, 240, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .cad-card {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .cad-card:hover {
+      border-color: #0F172A;
+      box-shadow: 6px 6px 0px #0F172A;
+      transform: translate(-2px, -2px);
+    }
+    .cad-card:hover .card-img {
+      transform: scale(1.04);
+    }
+    .card-img {
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .corner-tick {
+      position: relative;
+    }
+    .corner-tick::before, .corner-tick::after {
+      content: '';
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-color: #C2410C;
+      pointer-events: none;
+    }
+    .corner-tick::before {
+      top: -1px; left: -1px;
+      border-top: 2px solid; border-left: 2px solid;
+    }
+    .corner-tick::after {
+      bottom: -1px; right: -1px;
+      border-bottom: 2px solid; border-right: 2px solid;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-orange-700 selection:text-white">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-300 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 bg-slate-900 text-white font-mono font-semibold text-sm flex items-center justify-center border border-slate-900 group-hover:bg-orange-700 group-hover:border-orange-700 transition-colors">
+          VP
+        </div>
+        <div>
+          <span class="font-display font-bold text-slate-900 tracking-tight block leading-none">VISHWAJEET PATHAK</span>
+          <span class="font-mono text-[10px] text-slate-500 uppercase tracking-widest">PATHAKV.COM // DFM &amp; AI SYSTEMS</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#projects" class="hover:text-slate-900 transition-colors">Projects</a>
+        <a href="#ai-automation" class="hover:text-slate-900 transition-colors">AI Workflows</a>
+        <a href="#experience" class="hover:text-slate-900 transition-colors">Experience</a>
+        <a href="#capabilities" class="hover:text-slate-900 transition-colors">Capabilities</a>
+        <a href="#credentials" class="hover:text-slate-900 transition-colors">Credentials</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono border border-slate-300 bg-slate-50 hover:border-slate-900 text-slate-700 transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+          PRINT CV
+        </button>
+        <a href="#contact" class="px-4 py-2 bg-slate-900 hover:bg-orange-700 text-white text-xs font-mono uppercase tracking-wider transition-colors">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pt-12 pb-16 sm:pt-16 sm:pb-20 border-b border-slate-300 bg-white/75">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-orange-50 border border-orange-200 text-orange-800 font-mono text-xs mb-6">
+            <span class="w-2 h-2 rounded-full bg-orange-600 animate-pulse"></span>
+            ASST. GENERAL MANAGER — DESIGN @ SHARK SHOPFITS PVT. LTD.
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-bold text-slate-900 tracking-tight leading-[1.08] mb-6">
+            Engineering retail fixtures &amp; furniture from <span class="text-orange-700">CAD intent</span> to factory dispatch.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl">
+            Design and manufacturing leader with <strong class="text-slate-900 font-semibold">12+ years</strong> of hands-on experience across sheet metal engineering, joinery, DFM, costing, and ERPNext—pioneering <strong class="text-slate-900 font-semibold">12+ AI-driven engineering workflows</strong> that automate BOMs, laser cutting files, and production drawings across two manufacturing plants.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 mb-10">
+            <a href="#projects" class="px-6 py-3 bg-slate-900 hover:bg-orange-700 text-white font-mono text-xs uppercase tracking-wider transition-colors">
+              Explore 600+ Products &amp; Projects →
+            </a>
+            <a href="#ai-automation" class="px-6 py-3 bg-white hover:bg-slate-100 text-slate-900 border border-slate-900 font-mono text-xs uppercase tracking-wider transition-colors">
+              Inspect AI Engineering Suite
+            </a>
+          </div>
+
+          <!-- Key Metrics Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-slate-200">
+            <div>
+              <div class="font-display text-2xl sm:text-3xl font-bold text-slate-900">12+</div>
+              <div class="font-mono text-[11px] text-slate-500 uppercase">Years Leadership</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl sm:text-3xl font-bold text-slate-900">600+</div>
+              <div class="font-mono text-[11px] text-slate-500 uppercase">Products Engineered</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl sm:text-3xl font-bold text-orange-700">567</div>
+              <div class="font-mono text-[11px] text-slate-500 uppercase">Digital Kiosk Rollout</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl sm:text-3xl font-bold text-slate-900">12+</div>
+              <div class="font-mono text-[11px] text-slate-500 uppercase">AI CAD/ERP Tools</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: CAD Assembly Visual + Spec Card -->
+        <div class="lg:col-span-5">
+          <div class="cad-card corner-tick overflow-hidden">
+            <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between font-mono text-[11px]">
+              <span>FIG 01. MODULAR FIXTURE ASSEMBLY</span>
+              <span class="text-orange-400">SOLIDWORKS // DFM</span>
+            </div>
+            <div class="relative aspect-[16/10] bg-slate-100 overflow-hidden border-b border-slate-200">
+              <img src="images/cad-assembly.png" alt="Exploded 3D CAD Assembly of Modular Retail Fixture" class="w-full h-full object-cover card-img" />
+            </div>
+            <div class="p-5 bg-white">
+              <div class="grid grid-cols-2 gap-3 text-xs font-mono mb-4 pb-4 border-b border-slate-200">
+                <div>
+                  <span class="text-slate-400 block text-[10px]">PLANTS MANAGED</span>
+                  <span class="text-slate-900 font-semibold">Greater Noida &amp; Bhopal</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">GLOBAL EXPORTS</span>
+                  <span class="text-slate-900 font-semibold">India, UAE, Qatar, EU, USA</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">CORE STACK</span>
+                  <span class="text-slate-900 font-semibold">SolidWorks 2025 + ERPNext</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block text-[10px]">AUTHORED</span>
+                  <span class="text-slate-900 font-semibold">The Simple Guide to AI</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 bg-slate-100 text-slate-700 font-mono text-[10px]">Apple</span>
+                <span class="px-2 py-0.5 bg-slate-100 text-slate-700 font-mono text-[10px]">Adidas</span>
+                <span class="px-2 py-0.5 bg-slate-100 text-slate-700 font-mono text-[10px]">Samsung</span>
+                <span class="px-2 py-0.5 bg-slate-100 text-slate-700 font-mono text-[10px]">Amazon</span>
+                <span class="px-2 py-0.5 bg-slate-100 text-slate-700 font-mono text-[10px]">Puma</span>
+                <span class="px-2 py-0.5 bg-slate-100 text-slate-700 font-mono text-[10px]">Burger King</span>
+                <span class="px-2 py-0.5 bg-slate-100 text-slate-700 font-mono text-[10px]">Spin</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects & Visual Case Studies -->
+  <section id="projects" class="py-16 sm:py-20 border-b border-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="font-mono text-xs text-orange-700 uppercase tracking-widest block mb-2">// 01. SELECTED ENGINEERING &amp; DESIGN PORTFOLIO</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900">Production Case Studies</h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap gap-2 font-mono text-xs" id="project-filters">
+          <button data-filter="all" class="filter-btn active px-3.5 py-2 bg-slate-900 text-white border border-slate-900 transition-colors">All (04)</button>
+          <button data-filter="digital" class="filter-btn px-3.5 py-2 bg-white text-slate-700 border border-slate-300 hover:border-slate-900 transition-colors">Digital Fixtures</button>
+          <button data-filter="furniture" class="filter-btn px-3.5 py-2 bg-white text-slate-700 border border-slate-300 hover:border-slate-900 transition-colors">Modular Furniture</button>
+          <button data-filter="retail" class="filter-btn px-3.5 py-2 bg-white text-slate-700 border border-slate-300 hover:border-slate-900 transition-colors">Global Retail</button>
+        </div>
+      </div>
+
+      <!-- 4 Visual Case Study Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="projects-grid">
+        
+        <!-- Card 1: 567-Unit Digital Display Programme -->
+        <article class="cad-card project-item group cursor-pointer flex flex-col" data-category="digital" onclick="openModal('digital-kiosk')">
+          <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden border-b border-slate-300">
+            <img src="images/digital-display.png" alt="567-Unit CRCA Sheet Metal Digital Display Easel" class="w-full h-full object-cover card-img" />
+            <div class="absolute top-3 left-3 px-2.5 py-1 bg-slate-900/90 text-white font-mono text-[10px] uppercase tracking-wider">
+              2026 // FLAGSHIP PROGRAMME
+            </div>
+            <div class="absolute bottom-3 right-3 px-2.5 py-1 bg-orange-700 text-white font-mono text-[10px]">
+              567 UNITS • 5-YR WARRANTY
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="font-mono text-xs text-slate-500 mb-1">GLOBAL RETAIL BRAND (CONFIDENTIAL) • INDIA</div>
+              <h3 class="font-display text-xl font-bold text-slate-900 group-hover:text-orange-700 transition-colors mb-3">
+                567-Unit Digital Display Easel, 43" Endcap &amp; Tabletop Frames
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Engineered CRCA sheet-metal structures with V-grooved uprights replacing costly aluminum profiles. Developed a one-person TV mounting system, electrical integration, and a phased dispatch cadence of 100 units every 10 days.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between font-mono text-xs">
+              <span class="text-slate-500">CRCA Sheet Metal • V-Grooving • DFM</span>
+              <span class="text-orange-700 font-semibold group-hover:translate-x-1 transition-transform">Inspect Specs →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Spin Furniture Range & Infinity Kitchen -->
+        <article class="cad-card project-item group cursor-pointer flex flex-col" data-category="furniture" onclick="openModal('spin-furniture')">
+          <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden border-b border-slate-300">
+            <img src="images/kitchen-module.png" alt="Spin Modular Kitchen Island and Oak-Steel Shelving" class="w-full h-full object-cover card-img" />
+            <div class="absolute top-3 left-3 px-2.5 py-1 bg-slate-900/90 text-white font-mono text-[10px] uppercase tracking-wider">
+              2017–PRESENT // BRAND SCALING
+            </div>
+            <div class="absolute bottom-3 right-3 px-2.5 py-1 bg-slate-900 text-white font-mono text-[10px]">
+              600+ SKUs • INDIA &amp; EXPORT
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="font-mono text-xs text-slate-500 mb-1">SPIN (MADEWITHSPIN.COM) • DHAN MILL &amp; GLOBAL</div>
+              <h3 class="font-display text-xl font-bold text-slate-900 group-hover:text-orange-700 transition-colors mb-3">
+                Spin Furniture Range &amp; Infinity Kitchen Module
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Scaled the contemporary furniture catalog to 600+ production-ready products with full drawings, BOMs, and export flat-pack solutions. Originated signature concepts including Infinity Kitchen Module, Nyx, Cora, and Cole.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between font-mono text-xs">
+              <span class="text-slate-500">Solid Oak • Powder-Coated Steel • Joinery</span>
+              <span class="text-orange-700 font-semibold group-hover:translate-x-1 transition-transform">Inspect Specs →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: International Retail Flagships -->
+        <article class="cad-card project-item group cursor-pointer flex flex-col" data-category="retail" onclick="openModal('global-retail')">
+          <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden border-b border-slate-300">
+            <img src="images/retail-store.png" alt="Global Sportswear Flagship Retail Fixtures" class="w-full h-full object-cover card-img" />
+            <div class="absolute top-3 left-3 px-2.5 py-1 bg-slate-900/90 text-white font-mono text-[10px] uppercase tracking-wider">
+              MIDDLE EAST &amp; INDIA // ROLLOUTS
+            </div>
+            <div class="absolute bottom-3 right-3 px-2.5 py-1 bg-slate-900 text-white font-mono text-[10px]">
+              QATAR • UAE • INDIA
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="font-mono text-xs text-slate-500 mb-1">SSS, DROPKICK, ADIDAS, PUMA, BOROSIL &amp; BABYSHOP</div>
+              <h3 class="font-display text-xl font-bold text-slate-900 group-hover:text-orange-700 transition-colors mb-3">
+                International Retail Fixture Packages &amp; Flagship Stores
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Delivered turnkey retail fixture packages for Vendome Mall (Qatar), Yas Mall (UAE), Babyshop (Dubai), Borosil (2025), and Sportsyard (2024)—complete with container stuffing plans and site installation detailing.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between font-mono text-xs">
+              <span class="text-slate-500">Shopfitting • Container Stuffing • BOQ</span>
+              <span class="text-orange-700 font-semibold group-hover:translate-x-1 transition-transform">Inspect Specs →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Apple Backstage & Precision Sheet Metal -->
+        <article class="cad-card project-item group cursor-pointer flex flex-col" data-category="retail" onclick="openModal('apple-sheetmetal')">
+          <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden border-b border-slate-300">
+            <img src="images/sheet-metal.png" alt="CNC Laser Cut Sheet Metal Components and Blueprints" class="w-full h-full object-cover card-img" />
+            <div class="absolute top-3 left-3 px-2.5 py-1 bg-slate-900/90 text-white font-mono text-[10px] uppercase tracking-wider">
+              PRECISION ENGINEERING // DFM
+            </div>
+            <div class="absolute bottom-3 right-3 px-2.5 py-1 bg-orange-700 text-white font-mono text-[10px]">
+              SALVAGNINI • EXTRUSIONS
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="font-mono text-xs text-slate-500 mb-1">APPLE INDIA ROLLOUT, AMAZON &amp; IN-HOUSE TOOLING</div>
+              <h3 class="font-display text-xl font-bold text-slate-900 group-hover:text-orange-700 transition-colors mb-3">
+                Modular Backstage Systems &amp; Custom Extrusion Tooling
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Engineered rapid-assembly modular backstage furniture for the Apple India rollout alongside custom aluminum extrusions and die-cast hardware, replacing expensive bought-out components with in-house fabricated assemblies.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between font-mono text-xs">
+              <span class="text-slate-500">Laser Cutting • Custom Dies • Tooling</span>
+              <span class="text-orange-700 font-semibold group-hover:translate-x-1 transition-transform">Inspect Specs →</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Complete Project Archive Table -->
+      <div class="mt-14 cad-card p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-6 border-b border-slate-200">
+          <div>
+            <h3 class="font-display text-xl font-bold text-slate-900">Additional Rollouts &amp; Commercial Engagements</h3>
+            <p class="text-xs text-slate-500 font-mono mt-0.5">SELECTED TRACK RECORD ACROSS RETAIL, QSR, CORPORATE &amp; INSTITUTIONAL SECTORS</p>
+          </div>
+          <span class="font-mono text-xs px-3 py-1 bg-slate-100 text-slate-700 self-start">2014 – 2026</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-slate-300 font-mono text-[11px] text-slate-500 uppercase">
+                <th class="py-2.5 pr-4">Year</th>
+                <th class="py-2.5 pr-4">Client / Brand</th>
+                <th class="py-2.5 pr-4">Location</th>
+                <th class="py-2.5">Engineering &amp; Design Scope</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-slate-700">
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2026</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Burger King India</td>
+                <td class="py-3 pr-4 text-xs">Pan-India</td>
+                <td class="py-3">Restaurant rollout fixture costing &amp; BOQ linked to live ERPNext item master</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2026</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Bata Flagship</td>
+                <td class="py-3 pr-4 text-xs">Vegas Mall, New Delhi</td>
+                <td class="py-3">Complete store fixture costing &amp; BOQ derived directly from production drawings</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2025</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Borosil</td>
+                <td class="py-3 pr-4 text-xs">India</td>
+                <td class="py-3">End-to-end retail store design, detailing, factory fabrication &amp; site installation</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2024</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Sportsyard</td>
+                <td class="py-3 pr-4 text-xs">India</td>
+                <td class="py-3">Turnkey sports retail store fixtures from concept detailing to site handover</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2023</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Modular House (Internal)</td>
+                <td class="py-3 pr-4 text-xs">Greater Noida</td>
+                <td class="py-3">Structural design, factory fabrication &amp; on-site assembly of a prefabricated modular house</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2020</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Jaipuria Institutes</td>
+                <td class="py-3 pr-4 text-xs">India</td>
+                <td class="py-3">Campus-wide custom institutional furniture executed in collaboration with LTDF Architects</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2018–19</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Amazon, Samsung &amp; Flipkart</td>
+                <td class="py-3 pr-4 text-xs">India &amp; Global</td>
+                <td class="py-3">Retail display units and corporate workspace furniture (Bangalore &amp; international sites)</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-mono text-xs text-slate-500">2014–16</td>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Airtel, Vodafone &amp; Genpact</td>
+                <td class="py-3 pr-4 text-xs">India</td>
+                <td class="py-3">CNC-ready shop drawings, material sourcing &amp; installation for corporate office rollouts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Engineering Automation Suite -->
+  <section id="ai-automation" class="py-16 sm:py-20 bg-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="font-mono text-xs text-orange-400 uppercase tracking-widest block mb-2">// 02. AI-DRIVEN ENGINEERING AUTOMATION</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">
+          12+ Custom AI Workflows Built for the Factory Floor
+        </h2>
+        <p class="text-slate-300 text-base leading-relaxed">
+          Without a traditional software programming background, I architected and deployed a production suite of custom AI skills and SolidWorks macros encoding Shark Shopfits' exact bend rules, ERP code formats, welding standards, and live costing logic—adopted across the wider engineering team.
+        </p>
+      </div>
+
+      <!-- Pipeline Flow Banner -->
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 mb-10 font-mono text-xs">
+        <div class="p-3.5 bg-slate-800/80 border border-slate-700">
+          <span class="text-orange-400 block text-[10px]">INPUT 01</span>
+          SolidWorks STEP &amp; PDFs
+        </div>
+        <div class="p-3.5 bg-slate-800/80 border border-slate-700">
+          <span class="text-orange-400 block text-[10px]">STEP 02</span>
+          DXF Blanks &amp; V-Groove
+        </div>
+        <div class="p-3.5 bg-slate-800/80 border border-slate-700">
+          <span class="text-orange-400 block text-[10px]">STEP 03</span>
+          ERP-Ready Multi-Level BOM
+        </div>
+        <div class="p-3.5 bg-slate-800/80 border border-slate-700">
+          <span class="text-orange-400 block text-[10px]">STEP 04</span>
+          Live Stock &amp; BOQ Costing
+        </div>
+        <div class="p-3.5 bg-slate-800/80 border border-orange-500/60 col-span-2 sm:col-span-1">
+          <span class="text-orange-400 block text-[10px]">OUTPUT 05</span>
+          ERPNext Import &amp; Dispatch
+        </div>
+      </div>
+
+      <!-- 10 Workflow Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">01 // BOM BUILDER</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Zero-Miss ERP BOM Generator</h3>
+          <p class="text-sm text-slate-300">Builds complete ERP-ready BOMs, Summary sheets, Planning BOMs, and missing code lists from drawings and cutting lists—capturing every screw, magnet, and leveller.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">02 // METAL CUTTING LIST</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Automated Blank &amp; Coating Extractor</h3>
+          <p class="text-sm text-slate-300">Calculates sheet-metal blank sizes, pipe cut lengths, holes, slots, and powder-coating surface area directly from manufacturing drawing PDFs.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">03 // LASER CUTTING FILES</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">STEP-to-DXF &amp; Pipe IGS Pipeline</h3>
+          <p class="text-sm text-slate-300">Generates flat-pattern DXF laser files and tube IGS files directly from SolidWorks STEP assemblies while syncing folder structures with cutting lists.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">04 // V-GROOVING PACK</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Shop-Floor Groove Documentation</h3>
+          <p class="text-sm text-slate-300">Produces dedicated V-grooving PDFs and Excel sheets with marked groove lines, bend allowances, and blank dimensions for CNC operators.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">05 // FIXTURE DRAWINGS &amp; MACROS</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">"Shark Tools" SolidWorks Automation</h3>
+          <p class="text-sm text-slate-300">Custom SolidWorks drafting macros that generate standardized A4 manufacturing drawing sets complete with title blocks, welder-friendly callouts, and BOMs.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">06 // PRODUCT COSTING</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Linked BOQ &amp; Cost Break-Up Engine</h3>
+          <p class="text-sm text-slate-300">Generates a unified Excel workbook linking live rate masters, client BOQs, and color-coded per-product cost break-ups with dynamic formulas.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">07 // ERP UPLOAD</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">ERPNext Item &amp; BOM Data Importer</h3>
+          <p class="text-sm text-slate-300">Automates creation of new item codes, sub-assemblies, and programme hierarchies in ERPNext for seamless bulk Data Import.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">08 // LIVE ITEM MASTER &amp; STOCK</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Free-Stock Alternate Optimizer</h3>
+          <p class="text-sm text-slate-300">Syncs daily ERP item rates and inventory levels to suggest available factory stock alternates during design—cutting unnecessary procurement.</p>
+        </div>
+
+        <div class="p-5 bg-slate-800/50 border border-slate-700 hover:border-orange-500 transition-colors">
+          <div class="font-mono text-xs text-orange-400 mb-1">09 // PROJECT BOM REBUILD &amp; DISPATCH</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Old-vs-New Audit &amp; Visual Dispatch</h3>
+          <p class="text-sm text-slate-300">Rebuilds legacy ERP BOMs to highlight old-vs-new cost variances for management, and generates visual dispatch lists with product thumbnails.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Progression Timeline -->
+  <section id="experience" class="py-16 sm:py-20 border-b border-slate-300 bg-white/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="font-mono text-xs text-orange-700 uppercase tracking-widest block mb-2">// 03. LEADERSHIP &amp; CAREER PROGRESSION</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900">12+ Years in Design &amp; Manufacturing</h2>
+      </div>
+
+      <div class="space-y-8 border-l-2 border-slate-900 ml-3 pl-6 sm:pl-8">
+        
+        <!-- Role 1 -->
+        <div class="relative">
+          <span class="w-3.5 h-3.5 bg-orange-700 border-2 border-white ring-2 ring-slate-900 absolute -left-[31px] sm:-left-[39px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h3 class="font-display text-xl font-bold text-slate-900">Asst. General Manager — Design</h3>
+            <span class="font-mono text-xs px-2.5 py-1 bg-orange-50 text-orange-800 border border-orange-200 self-start">AUG 2026 – PRESENT</span>
+          </div>
+          <div class="font-mono text-xs text-slate-500 mb-3">SHARK SHOPFITS PVT. LTD. • GREATER NOIDA &amp; BHOPAL FACTORIES</div>
+          <ul class="space-y-2 text-sm text-slate-600 list-disc ml-4">
+            <li>Lead the design and engineering function from RFP and concept to production across two factories equipped with Salvagnini laser cutting/bending, turret punching, V-grooving, TIG/laser welding, powder coating, joinery, and upholstery.</li>
+            <li>Review and release all 3D models, manufacturing drawings, BOMs, and cutting lists prior to ERP release; established company-wide standards for ERP codes, SolidWorks drafting, weld callouts, and costing.</li>
+            <li>Head engineering for a 567-unit digital display fixture programme and introduced illustrated shop-floor assembly guides to minimize assembly errors.</li>
+          </ul>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="relative">
+          <span class="w-3.5 h-3.5 bg-slate-900 border-2 border-white ring-2 ring-slate-900 absolute -left-[31px] sm:-left-[39px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h3 class="font-display text-xl font-bold text-slate-900">Manager — Planning &amp; Development</h3>
+            <span class="font-mono text-xs px-2.5 py-1 bg-slate-100 text-slate-700 self-start">JUL 2021 – AUG 2026</span>
+          </div>
+          <div class="font-mono text-xs text-slate-500 mb-3">SHARK SHOPFITS PVT. LTD. • TEAM OF 25 ACROSS DESIGN, PRODUCTION &amp; OPS</div>
+          <ul class="space-y-2 text-sm text-slate-600 list-disc ml-4">
+            <li>Scaled the Spin (madewithspin.com) furniture range to 600+ products with full production drawings, cutting lists, BOMs, and flat-pack solutions.</li>
+            <li>Delivered full international retail fixture packages for Dropkick and SSS (Vendome Mall Qatar, Yas Mall UAE), Babyshop (Dubai), Borosil (2025), and Sportsyard (2024), including export container stuffing plans.</li>
+            <li>Developed custom aluminum extrusions and die-cast hardware with vendors, favoring in-house fabricated assemblies over costly bought-out components.</li>
+          </ul>
+        </div>
+
+        <!-- Role 3 -->
+        <div class="relative">
+          <span class="w-3.5 h-3.5 bg-slate-900 border-2 border-white ring-2 ring-slate-900 absolute -left-[31px] sm:-left-[39px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h3 class="font-display text-xl font-bold text-slate-900">Engineer — Planning</h3>
+            <span class="font-mono text-xs px-2.5 py-1 bg-slate-100 text-slate-700 self-start">MAR 2017 – JUL 2021</span>
+          </div>
+          <div class="font-mono text-xs text-slate-500 mb-3">SHARK SHOPFITS PVT. LTD. • GREATER NOIDA</div>
+          <ul class="space-y-2 text-sm text-slate-600 list-disc ml-4">
+            <li>Designed retail and workspace fixtures for Adidas, Samsung, Amazon (India &amp; abroad), Flipkart Bangalore, Puma, and Jaipuria Institutes.</li>
+            <li>Engineered modular backstage furniture for the Apple India rollout (2020) and created Spin's signature Infinity Kitchen Module (2018) and Nyx (2019) concepts.</li>
+          </ul>
+        </div>
+
+        <!-- Role 4 -->
+        <div class="relative">
+          <span class="w-3.5 h-3.5 bg-slate-400 border-2 border-white ring-2 ring-slate-900 absolute -left-[31px] sm:-left-[39px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h3 class="font-display text-xl font-bold text-slate-900">Planning Engineer &amp; Production Engineer</h3>
+            <span class="font-mono text-xs px-2.5 py-1 bg-slate-100 text-slate-700 self-start">JUL 2014 – MAR 2017</span>
+          </div>
+          <div class="font-mono text-xs text-slate-500 mb-3">HARMONY SYSTEMS &amp; ASK MODULAR SYSTEMS • NOIDA / GREATER NOIDA</div>
+          <ul class="space-y-2 text-sm text-slate-600 list-disc ml-4">
+            <li>Managed a 15-member design and production team delivering custom office fixtures for Airtel, Vodafone, and Genpact; reduced shop-floor scrap and rework through lean workflow practices.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Capabilities Matrix -->
+  <section id="capabilities" class="py-16 sm:py-20 border-b border-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="font-mono text-xs text-orange-700 uppercase tracking-widest block mb-2">// 04. TECHNICAL &amp; MANUFACTURING STACK</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900">Core Competencies</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="cad-card p-6">
+          <div class="font-mono text-xs text-orange-700 font-semibold mb-3">01 // CAD &amp; DESIGN</div>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li>• SolidWorks 2025 (Sheet Metal, Assemblies, Drafting)</li>
+            <li>• SolidWorks VBA / API Macros</li>
+            <li>• AutoCAD &amp; SketchUp</li>
+            <li>• Zund Design Center &amp; AP100</li>
+            <li>• Design for Manufacturing (DFM)</li>
+          </ul>
+        </div>
+
+        <div class="cad-card p-6">
+          <div class="font-mono text-xs text-orange-700 font-semibold mb-3">02 // FACTORY &amp; FABRICATION</div>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li>• Salvagnini Laser Cutting &amp; Bending</li>
+            <li>• CNC Turret Punching &amp; V-Grooving</li>
+            <li>• TIG &amp; Laser Welding Standards</li>
+            <li>• Powder Coating &amp; Surface Finishes</li>
+            <li>• Architectural Joinery &amp; Upholstery</li>
+          </ul>
+        </div>
+
+        <div class="cad-card p-6">
+          <div class="font-mono text-xs text-orange-700 font-semibold mb-3">03 // COSTING &amp; ERP</div>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li>• Multi-Level BOM &amp; Planning BOMs</li>
+            <li>• ERPNext Item Master &amp; Data Import</li>
+            <li>• Client BOQs &amp; Cost Break-Up</li>
+            <li>• Export Container Stuffing Plans</li>
+            <li>• Vendor &amp; Extrusion Tooling Dev</li>
+          </ul>
+        </div>
+
+        <div class="cad-card p-6">
+          <div class="font-mono text-xs text-orange-700 font-semibold mb-3">04 // AI &amp; LEADERSHIP</div>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li>• Custom AI Skills &amp; Agent Workflows</li>
+            <li>• Claude, Cowork &amp; Prompt Architecture</li>
+            <li>• Cross-Functional Team Leadership (25+)</li>
+            <li>• Client RFP &amp; Prototype Validation</li>
+            <li>• Technical Training &amp; SOP Creation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education, Publication & Certifications -->
+  <section id="credentials" class="py-16 sm:py-20 border-b border-slate-300 bg-white/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="font-mono text-xs text-orange-700 uppercase tracking-widest block mb-2">// 05. EDUCATION, PUBLICATION &amp; CREDENTIALS</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900">Academic &amp; Published Work</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Education & Certifications -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="cad-card p-6">
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-4 pb-2 border-b border-slate-200">Academic Degrees</h3>
+            <div class="space-y-4 text-sm">
+              <div class="flex justify-between items-start gap-4">
+                <div>
+                  <div class="font-semibold text-slate-900">PGDM (Executive) — Operations Management</div>
+                  <div class="text-slate-600">Institute of Management Technology (IMT), Ghaziabad</div>
+                </div>
+                <span class="font-mono text-xs bg-slate-100 px-2 py-1 text-slate-700 shrink-0">2024</span>
+              </div>
+              <div class="flex justify-between items-start gap-4">
+                <div>
+                  <div class="font-semibold text-slate-900">Diploma in Interior Design</div>
+                  <div class="text-slate-600">Indian Institute of Skill Development Training, Indore</div>
+                </div>
+                <span class="font-mono text-xs bg-slate-100 px-2 py-1 text-slate-700 shrink-0">2022</span>
+              </div>
+              <div class="flex justify-between items-start gap-4">
+                <div>
+                  <div class="font-semibold text-slate-900">B.Tech — Mechanical Engineering</div>
+                  <div class="text-slate-600">Uttar Pradesh Technical University, Lucknow</div>
+                </div>
+                <span class="font-mono text-xs bg-slate-100 px-2 py-1 text-slate-700 shrink-0">2014</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cad-card p-6">
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-4 pb-2 border-b border-slate-200">Certifications</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+              <div class="p-3 bg-slate-50 border border-slate-200">
+                <div class="font-semibold text-slate-900">Google Project Management</div>
+                <div class="font-mono text-[11px] text-slate-500">Google / Coursera (7 Courses) • 2026</div>
+              </div>
+              <div class="p-3 bg-slate-50 border border-slate-200">
+                <div class="font-semibold text-slate-900">AI Tools &amp; Claude Workshop</div>
+                <div class="font-mono text-[11px] text-slate-500">Be10x • 2026</div>
+              </div>
+              <div class="p-3 bg-slate-50 border border-slate-200">
+                <div class="font-semibold text-slate-900">EF SET English — C2 Proficient</div>
+                <div class="font-mono text-[11px] text-slate-500">Score: 80/100 • 2026</div>
+              </div>
+              <div class="p-3 bg-slate-50 border border-slate-200">
+                <div class="font-semibold text-slate-900">AutoCAD Engineering</div>
+                <div class="font-mono text-[11px] text-slate-500">CETPA Infotech, Noida • 2012</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Published Book Feature Card -->
+        <div class="lg:col-span-5">
+          <div class="cad-card corner-tick p-7 h-full flex flex-col justify-between bg-slate-50">
+            <div>
+              <div class="inline-block px-2.5 py-1 bg-orange-700 text-white font-mono text-[10px] uppercase tracking-wider mb-4">
+                PUBLISHED AUTHOR // AMAZON KINDLE (2024)
+              </div>
+              <h3 class="font-display text-2xl font-bold text-slate-900 leading-snug mb-3">
+                The Simple Guide to AI: Practical Uses for Creativity &amp; Business
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                Authored a practical handbook translating artificial intelligence into repeatable daily workflows for productivity, content creation, and business operations—rooted in real-world engineering and manufacturing automation rather than abstract theory.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between font-mono text-xs text-slate-600">
+              <span>FORMAT: KINDLE EDITION</span>
+              <span>LANGUAGES: ENGLISH (C2) &amp; HINDI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="py-16 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        <div class="md:col-span-7">
+          <span class="font-mono text-xs text-orange-400 uppercase tracking-widest block mb-2">// 06. DIRECT CONTACT</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">
+            Let’s discuss design leadership, retail rollouts, or engineering automation.
+          </h2>
+          <p class="text-slate-400 text-sm max-w-xl">
+            Based in Greater Noida, Uttar Pradesh — leading projects across India, the Middle East, Europe, and North America.
+          </p>
+        </div>
+
+        <div class="md:col-span-5 flex flex-col justify-center space-y-3 font-mono text-sm">
+          <a href="mailto:kjeetpathak@gmail.com" class="p-3.5 bg-slate-800 hover:bg-orange-700 border border-slate-700 transition-colors flex items-center justify-between">
+            <span>kjeetpathak@gmail.com</span>
+            <span>EMAIL →</span>
+          </a>
+          <a href="tel:+918010682838" class="p-3.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-colors flex items-center justify-between">
+            <span>+91 80106 82838</span>
+            <span>CALL →</span>
+          </a>
+          <a href="https://linkedin.com/in/kjeetpathak" target="_blank" rel="noopener" class="p-3.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-colors flex items-center justify-between">
+            <span>linkedin.com/in/kjeetpathak</span>
+            <span>LINKEDIN →</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-slate-500">
+        <div>© 2026 VISHWAJEET PATHAK • PATHAKV.COM</div>
+        <div>ENGINEERED FOR PRECISION &amp; MANUFACTURABILITY</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Detail Modal -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event)">
+    <div class="bg-white border-2 border-slate-900 max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-slate-900 text-white px-6 py-4 flex items-center justify-between z-10">
+        <span id="modal-tag" class="font-mono text-xs text-orange-400 uppercase">CASE STUDY SPECIFICATION</span>
+        <button onclick="closeModal()" class="font-mono text-xs px-2.5 py-1 bg-slate-800 hover:bg-orange-700 text-white">ESC / CLOSE ✕</button>
+      </div>
+      <div class="aspect-[16/9] bg-slate-100 border-b border-slate-300 overflow-hidden">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+      <div class="p-6 sm:p-8">
+        <h3 id="modal-title" class="font-display text-2xl sm:text-3xl font-bold text-slate-900 mb-2"></h3>
+        <div id="modal-meta" class="font-mono text-xs text-slate-500 mb-6 pb-4 border-b border-slate-200"></div>
+        <div class="space-y-4 text-sm text-slate-700 leading-relaxed" id="modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Filter functionality
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectItems = document.querySelectorAll('.project-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-slate-900', 'text-white', 'border-slate-900');
+          b.classList.add('bg-white', 'text-slate-700', 'border-slate-300');
+        });
+        btn.classList.add('bg-slate-900', 'text-white', 'border-slate-900');
+        btn.classList.remove('bg-white', 'text-slate-700', 'border-slate-300');
+
+        const filter = btn.getAttribute('data-filter');
+        projectItems.forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Modal Case Study Data
+    const caseStudies = {
+      'digital-kiosk': {
+        tag: '2026 // FLAGSHIP ROLLOUT PROGRAMME',
+        title: '567-Unit Digital Display Easel, 43" Endcap & Tabletop Frames',
+        meta: 'CLIENT: GLOBAL RETAIL BRAND (INDIA) • ROLE: ENGINEERING & PROGRAMME LEAD',
+        img: 'images/digital-display.png',
+        body: `
+          <p><strong>Engineering Challenge:</strong> Deliver 567 freestanding single-sided digital display easels alongside 43" digital endcaps and tabletop graphic frames meeting strict global design-intent aesthetics while optimizing structural cost and installation speed.</p>
+          <p><strong>DFM &amp; Structural Solution:</strong> Re-engineered the primary upright structure using precision V-grooved CRCA sheet metal in place of expensive custom aluminum profiles. Iterated base stability, rear service access, and a proprietary one-person TV mounting bracket across multiple client CAD reviews (SolidWorks, STEP, PDF, and wiring schematics).</p>
+          <p><strong>Production &amp; Rollout Execution:</strong> Managed screen and media-player procurement, prototype validation, client factory audits, and a phased dispatch schedule of 100 units every 10 days—backed by a 5-year structural warranty on Shark-manufactured components.</p>
+        `
+      },
+      'spin-furniture': {
+        tag: '2017–PRESENT // FURNITURE & PRODUCT DEVELOPMENT',
+        title: 'Spin (madewithspin.com) Range & Infinity Kitchen Module',
+        meta: 'SCALE: 600+ PRODUCTS • MARKETS: INDIA, EUROPE & NORTH AMERICA',
+        img: 'images/kitchen-module.png',
+        body: `
+          <p><strong>Scope &amp; Product Architecture:</strong> Led technical development, DFM, and production documentation to scale the Spin furniture portfolio past 600 active products—spanning tables, shelving, storage systems, and modular kitchen architecture.</p>
+          <p><strong>Signature Concepts:</strong> Originated and engineered the <em>Infinity Kitchen Module (2018)</em>, <em>Nyx (2019)</em>, <em>Cora</em>, and <em>Cole</em> collections, balancing minimalist architectural joinery with repeatable CNC metal-wood tolerances.</p>
+          <p><strong>Export &amp; ERP Standardization:</strong> Built master ERPNext BOMs, knockdown flat-pack packaging solutions, and container stuffing plans for international shipments.</p>
+        `
+      },
+      'global-retail': {
+        tag: '2022–2025 // INTERNATIONAL & DOMESTIC RETAIL PACKAGES',
+        title: 'Flagship Retail Fixtures — Vendome Mall, Yas Mall, Borosil & Sportsyard',
+        meta: 'CLIENTS: SSS, DROPKICK, BABYSHOP, ADIDAS, PUMA, BOROSIL • QATAR, UAE & INDIA',
+        img: 'images/retail-store.png',
+        body: `
+          <p><strong>Turnkey Store Engineering:</strong> Translated architectural brand guidelines into factory-ready shop drawings, steel-and-wood merchandising systems, and integrated lighting fixtures for flagship stores across Qatar (Vendome Mall), UAE (Yas Mall, Dubai), and India.</p>
+          <p><strong>Export Logistics &amp; Site Execution:</strong> Engineered modular knock-down sub-assemblies with site-wise hardware store lists and illustrated assembly manuals, minimizing transit volume and on-site installation timelines.</p>
+        `
+      },
+      'apple-sheetmetal': {
+        tag: 'DFM & TOOLING // PRECISION SHEET METAL',
+        title: 'Apple India Backstage Systems & Custom Extrusion Tooling',
+        meta: 'CAPABILITIES: SALVAGNINI LASER/BENDING • CUSTOM ALUMINUM EXTRUSIONS & DIE-CASTING',
+        img: 'images/sheet-metal.png',
+        body: `
+          <p><strong>Modular Backstage Rollout:</strong> Engineered high-durability modular backstage storage and operational furniture for the Apple India retail rollout, prioritizing tool-free modularity and rapid store deployment.</p>
+          <p><strong>In-House Tooling &amp; Value Engineering:</strong> Collaborated with extrusion and die-casting vendors to develop proprietary aluminum profiles and hardware components—replacing high-cost imported fittings with in-house fabricated sheet-metal alternatives.</p>
+        `
+      }
+    };
+
+    function openModal(id) {
+      const data = caseStudies[id];
+      if (!data) return;
+      document.getElementById('modal-tag').textContent = data.tag;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-meta').textContent = data.meta;
+      document.getElementById('modal-img').src = data.img;
+      document.getElementById('modal-body').innerHTML = data.body;
+      document.getElementById('case-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('case-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'case-modal') closeModal();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+  </script>
+</body>
+</html>
