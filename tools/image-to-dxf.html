@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Image to DXF Outline Converter | Vishwajeet Pathak (pathakv.com)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background: #090D16; color: #F8FAFC; }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Bar -->
+  <header class="bg-slate-950 border-b border-slate-800 px-4 sm:px-8 h-16 flex items-center justify-between">
+    <a href="../index.html" class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded bg-amber-500 text-slate-950 font-mono font-bold text-sm flex items-center justify-center">VP</div>
+      <div>
+        <span class="font-display font-bold text-white block leading-none">IMAGE → DXF CONVERTER</span>
+        <span class="font-mono text-[10px] text-amber-400">FREE CAD UTILITY BY VISHWAJEET PATHAK</span>
+      </div>
+    </a>
+    <a href="../index.html#free-tools" class="px-3.5 py-1.5 rounded border border-slate-700 hover:border-amber-400 font-mono text-xs text-slate-200">
+      ← BACK TO PATHAKV.COM
+    </a>
+  </header>
+
+  <!-- Main Converter Workspace -->
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-8 py-8 flex-1">
+    <div class="grid lg:grid-cols-12 gap-8">
+      
+      <!-- Controls Panel -->
+      <div class="lg:col-span-4 space-y-5 bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <div>
+          <span class="font-mono text-xs text-teal-400 font-bold">TOOL #01 // 100% BROWSER-SIDE</span>
+          <h1 class="font-display text-2xl font-bold mt-1">Raster Image to DXF Outline</h1>
+          <p class="text-xs text-slate-400 mt-1">Convert logos, sketches, silhouettes, or part photos into clean AutoCAD R12 `.dxf` polylines for laser cutting &amp; SolidWorks.</p>
+        </div>
+
+        <!-- Upload Box -->
+        <label class="block border-2 border-dashed border-slate-700 hover:border-amber-500 rounded-lg p-5 text-center cursor-pointer bg-slate-950/60 transition-colors">
+          <input id="imgInput" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" class="hidden" onchange="handleUpload(event)" />
+          <div class="font-mono text-xs text-amber-400 font-bold">CLICK TO UPLOAD IMAGE</div>
+          <div class="text-[11px] text-slate-400 mt-1">PNG, JPG, WebP or SVG (High contrast works best)</div>
+        </label>
+
+        <button onclick="loadSampleGear()" class="w-full py-2 rounded border border-slate-700 hover:border-teal-400 font-mono text-xs text-teal-300">
+          OR LOAD SAMPLE CAD BRACKET SHAPE
+        </button>
+
+        <!-- Sliders -->
+        <div class="space-y-4 pt-2 border-t border-slate-800">
+          <div>
+            <div class="flex justify-between font-mono text-xs mb-1">
+              <span class="text-slate-300">Edge Threshold</span>
+              <span id="lblThresh" class="text-amber-400">128</span>
+            </div>
+            <input id="rngThresh" type="range" min="20" max="235" value="128" oninput="processImage()" class="w-full accent-amber-500" />
+          </div>
+
+          <div>
+            <div class="flex justify-between font-mono text-xs mb-1">
+              <span class="text-slate-300">Curve Simplification (RDP)</span>
+              <span id="lblSimp" class="text-amber-400">1.5 px</span>
+            </div>
+            <input id="rngSimp" type="range" min="0.5" max="6.0" step="0.5" value="1.5" oninput="processImage()" class="w-full accent-amber-500" />
+          </div>
+
+          <div>
+            <div class="flex justify-between font-mono text-xs mb-1">
+              <span class="text-slate-300">Target Output Width (mm)</span>
+              <span id="lblWidthMm" class="text-teal-400">200 mm</span>
+            </div>
+            <input id="numWidthMm" type="number" value="200" min="10" max="5000" oninput="processImage()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" />
+          </div>
+
+          <label class="flex items-center gap-2 font-mono text-xs text-slate-300 cursor-pointer">
+            <input id="chkInvert" type="checkbox" onchange="processImage()" class="accent-amber-500" />
+            Invert Dark / Light Silhouette
+          </label>
+        </div>
+
+        <button onclick="downloadDXF()" class="w-full py-3.5 rounded-lg bg-gradient-to-r from-amber-500 to-orange-600 text-slate-950 font-mono text-xs font-bold uppercase tracking-wider hover:from-amber-400 hover:to-orange-500 shadow-lg">
+          ⬇ DOWNLOAD .DXF FILE (R12 ASCII)
+        </button>
+
+        <div id="statsBar" class="font-mono text-[11px] text-slate-400 text-center">
+          Contours: 0 | Total Vertices: 0
+        </div>
+      </div>
+
+      <!-- Live CAD Vector Canvas -->
+      <div class="lg:col-span-8 bg-slate-900 border border-slate-800 rounded-xl p-4 flex flex-col">
+        <div class="flex items-center justify-between px-2 pb-3 border-b border-slate-800 font-mono text-xs">
+          <span class="text-amber-400 font-bold">LIVE VECTOR PREVIEW (DXF POLYLINE OUTPUT)</span>
+          <span class="text-slate-400">1:1 MM SCALE • LAYER: CUT_OUTLINE</span>
+        </div>
+        <div class="flex-1 flex items-center justify-center bg-slate-950 rounded-lg mt-3 border border-slate-800 overflow-hidden min-h-[420px]">
+          <canvas id="previewCanvas" class="max-w-full max-h-[540px]"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    let sourceImg = null;
+    let extractedPolylines = [];
+    let imgW = 300, imgH = 300;
+
+    function handleUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        const img = new Image();
+        img.onload = () => { sourceImg = img; processImage(); };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function loadSampleGear() {
+      const c = document.createElement('canvas');
+      c.width = 360; c.height = 360;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(0, 0, 360, 360);
+      ctx.fillStyle = '#000000';
+      ctx.beginPath();
+      ctx.roundRect(50, 80, 260, 200, 24);
+      ctx.fill();
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.beginPath(); ctx.arc(180, 180, 52, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(85, 115, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(275, 115, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(85, 245, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(275, 245, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.globalCompositeOperation = 'source-over';
+      const img = new Image();
+      img.onload = () => { sourceImg = img; processImage(); };
+      img.src = c.toDataURL();
+    }
+
+    // Ramer-Douglas-Peucker simplification
+    function simplifyRDP(pts, eps) {
+      if (pts.length < 3) return pts;
+      let maxD = 0, idx = 0;
+      const [x1, y1] = pts[0], [x2, y2] = pts[pts.length - 1];
+      const dx = x2 - x1, dy = y2 - y1, lenSq = dx * dx + dy * dy;
+      for (let i = 1; i < pts.length - 1; i++) {
+        const [x0, y0] = pts[i];
+        let d = lenSq === 0 ? Math.hypot(x0 - x1, y0 - y1) : Math.abs(dy * x0 - dx * y0 + x2 * y1 - y2 * x1) / Math.sqrt(lenSq);
+        if (d > maxD) { maxD = d; idx = i; }
+      }
+      if (maxD > eps) {
+        const left = simplifyRDP(pts.slice(0, idx + 1), eps);
+        const right = simplifyRDP(pts.slice(idx), eps);
+        return left.slice(0, -1).concat(right);
+      }
+      return [pts[0], pts[pts.length - 1]];
+    }
+
+    function processImage() {
+      if (!sourceImg) return;
+      const thresh = parseInt(document.getElementById('rngThresh').value, 10);
+      const simp = parseFloat(document.getElementById('rngSimp').value);
+      const widthMm = parseFloat(document.getElementById('numWidthMm').value) || 200;
+      const invert = document.getElementById('chkInvert').checked;
+
+      document.getElementById('lblThresh').innerText = thresh;
+      document.getElementById('lblSimp').innerText = simp.toFixed(1) + ' px';
+      document.getElementById('lblWidthMm').innerText = widthMm + ' mm';
+
+      const maxDim = 420;
+      const scale = Math.min(1, maxDim / Math.max(sourceImg.width, sourceImg.height));
+      imgW = Math.round(sourceImg.width * scale);
+      imgH = Math.round(sourceImg.height * scale);
+
+      const off = document.createElement('canvas');
+      off.width = imgW; off.height = imgH;
+      const octx = off.getContext('2d');
+      octx.fillStyle = '#FFFFFF';
+      octx.fillRect(0, 0, imgW, imgH);
+      octx.drawImage(sourceImg, 0, 0, imgW, imgH);
+      const data = octx.getImageData(0, 0, imgW, imgH).data;
+
+      // Binary grid
+      const grid = Array.from({ length: imgH }, () => new Uint8Array(imgW));
+      for (let y = 0; y < imgH; y++) {
+        for (let x = 0; x < imgW; x++) {
+          const i = (y * imgW + x) * 4;
+          const lum = 0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2];
+          const isDark = lum < thresh;
+          grid[y][x] = (invert ? !isDark : isDark) ? 1 : 0;
+        }
+      }
+
+      // Marching squares boundary segments
+      const segs = [];
+      for (let y = 0; y < imgH - 1; y++) {
+        for (let x = 0; x < imgW - 1; x++) {
+          const c = (grid[y][x] << 3) | (grid[y][x + 1] << 2) | (grid[y + 1][x + 1] << 1) | grid[y + 1][x];
+          if (c === 0 || c === 15) continue;
+          const top = [x + 0.5, y], right = [x + 1, y + 0.5], bot = [x + 0.5, y + 1], left = [x, y + 0.5];
+          const map = {
+            1: [[left, bot]], 2: [[bot, right]], 3: [[left, right]], 4: [[top, right]],
+            5: [[left, top], [bot, right]], 6: [[top, bot]], 7: [[left, top]], 8: [[top, left]],
+            9: [[bot, top]], 10: [[top, right], [bot, left]], 11: [[top, right]], 12: [[right, left]],
+            13: [[right, bot]], 14: [[bot, left]]
+          };
+          if (map[c]) map[c].forEach(s => segs.push(s));
+        }
+      }
+
+      // Chain segments into polylines
+      const key = p => `${p[0].toFixed(1)},${p[1].toFixed(1)}`;
+      const adj = new Map();
+      segs.forEach(([a, b]) => {
+        const ka = key(a), kb = key(b);
+        if (!adj.has(ka)) adj.set(ka, []);
+        if (!adj.has(kb)) adj.set(kb, []);
+        adj.get(ka).push(b);
+        adj.get(kb).push(a);
+      });
+
+      const visited = new Set();
+      extractedPolylines = [];
+      adj.forEach((_, startKey) => {
+        if (visited.has(startKey)) return;
+        const poly = [];
+        let curr = startKey;
+        while (curr && !visited.has(curr)) {
+          visited.add(curr);
+          const [cx, cy] = curr.split(',').map(Number);
+          poly.push([cx, cy]);
+          const nexts = adj.get(curr) || [];
+          const nxt = nexts.find(p => !visited.has(key(p)));
+          curr = nxt ? key(nxt) : null;
+        }
+        if (poly.length > 4) {
+          extractedPolylines.push(simplifyRDP(poly, simp));
+        }
+      });
+
+      // Draw preview
+      const canvas = document.getElementById('previewCanvas');
+      canvas.width = imgW * 1.5;
+      canvas.height = imgH * 1.5;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#050811';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Subtle CAD grid
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.1)';
+      ctx.lineWidth = 1;
+      for (let gx = 0; gx < canvas.width; gx += 24) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, canvas.height); ctx.stroke(); }
+      for (let gy = 0; gy < canvas.height; gy += 24) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(canvas.width, gy); ctx.stroke(); }
+
+      ctx.strokeStyle = '#2DD4BF';
+      ctx.lineWidth = 2;
+      let totalVerts = 0;
+      extractedPolylines.forEach(poly => {
+        totalVerts += poly.length;
+        ctx.beginPath();
+        poly.forEach(([px, py], i) => {
+          const sx = px * 1.5, sy = py * 1.5;
+          if (i === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+        });
+        ctx.closePath();
+        ctx.stroke();
+      });
+
+      document.getElementById('statsBar').innerText = `Contours: ${extractedPolylines.length} | Total Vertices: ${totalVerts}`;
+    }
+
+    function downloadDXF() {
+      if (!extractedPolylines.length) { alert('Please upload an image or load the sample shape first.'); return; }
+      const widthMm = parseFloat(document.getElementById('numWidthMm').value) || 200;
+      const scaleMm = widthMm / imgW;
+
+      let dxf = "0\nSECTION\n2\nHEADER\n9\n$INSUNITS\n70\n4\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n";
+      extractedPolylines.forEach(poly => {
+        dxf += "0\nPOLYLINE\n8\nCUT_OUTLINE\n66\n1\n70\n1\n";
+        poly.forEach(([px, py]) => {
+          const xMm = (px * scaleMm).toFixed(3);
+          const yMm = ((imgH - py) * scaleMm).toFixed(3);
+          dxf += `0\nVERTEX\n8\nCUT_OUTLINE\n10\n${xMm}\n20\n${yMm}\n30\n0.0\n`;
+        });
+        dxf += "0\nSEQEND\n";
+      });
+      dxf += "0\nENDSEC\n0\nEOF\n";
+
+      const blob = new Blob([dxf], { type: 'application/dxf' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'pathakv_outline_' + widthMm + 'mm.dxf';
+      a.click();
+    }
+
+    loadSampleGear();
+  </script>
+</body>
+</html>
