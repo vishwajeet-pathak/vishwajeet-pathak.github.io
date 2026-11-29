@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vishwajeet Pathak | Asst. General Manager – Design & AI Engineering Automation</title>
-  <meta name="description" content="Interactive Engineering & Design Portfolio of Vishwajeet Pathak — Retail Fixtures, Sheet Metal DFM, Furniture Systems, and AI-Driven ERP/CAD Automation." />
+  <meta name="description" content="Interactive Engineering & Design Portfolio of Vishwajeet Pathak — Retail Fixtures, Sheet Metal DFM, Furniture Systems, and AI-Driven CAD/Costing Automation." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -165,7 +165,7 @@
           </p>
 
           <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
-            Design and manufacturing leader with <strong class="text-white font-semibold">12+ years</strong> turning RFPs and architectural concepts into factory-ready reality—spanning SolidWorks DFM, Salvagnini sheet metal, joinery, costing, ERPNext, and <span class="text-amber-400 font-medium">12+ proprietary AI engineering workflows</span> across Greater Noida and Bhopal plants.
+            Design and manufacturing leader with <strong class="text-white font-semibold">12+ years</strong> turning RFPs and architectural concepts into factory-ready reality—spanning SolidWorks DFM, Salvagnini sheet metal, joinery, costing, production planning, and <span class="text-amber-400 font-medium">12+ proprietary AI engineering workflows</span> across Greater Noida and Bhopal plants.
           </p>
 
           <div class="flex flex-wrap gap-3.5 mb-12 no-print">
@@ -189,7 +189,7 @@
             </div>
             <div class="glass-dark p-3.5 rounded">
               <div class="font-display text-2xl sm:text-3xl font-bold text-teal-400">12+ Tools</div>
-              <div class="font-mono text-[11px] text-slate-400 uppercase mt-0.5">AI CAD/ERP Suites</div>
+              <div class="font-mono text-[11px] text-slate-400 uppercase mt-0.5">AI CAD &amp; Costing Suites</div>
             </div>
             <div class="glass-dark p-3.5 rounded">
               <div class="font-display text-2xl sm:text-3xl font-bold text-white">40+ Team</div>
@@ -256,7 +256,7 @@
           </div>
           <h2 class="font-display text-3xl sm:text-4xl font-bold">Engineering Tools Built for Designers &amp; Fabricators</h2>
           <p class="text-slate-300 text-sm sm:text-base mt-2">
-            Free, zero-login browser utilities built from real shop-floor needs—convert images into laser-ready DXF files, optimize sheet metal, and streamline CAD-to-ERP workflows.
+            Free, zero-login browser utilities built from real shop-floor needs—convert images into laser-ready DXF files, optimize sheet metal, and streamline CAD-to-costing workflows.
           </p>
         </div>
         <div class="font-mono text-xs text-slate-400">
@@ -276,7 +276,7 @@
           <span class="font-mono text-xs text-teal-400 font-semibold uppercase tracking-wider">01 // LIVE INTERACTIVE ENGINEERING WORKBENCH</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-3">Calculate Real Shop-Floor Specs &amp; See How My Tools Work</h2>
           <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-            These interactive calculators replicate the exact engineering logic encoded into my custom <strong class="text-amber-400">Claude AI Skills</strong> and <strong class="text-teal-400">SolidWorks VBA Macros</strong>. Type your own dimensions, quantities, or components below to compute live outputs and inspect the underlying formulas.
+            These interactive calculators replicate the exact engineering logic encoded into my custom <strong class="text-amber-400">AI Engineering Workflows</strong> and <strong class="text-teal-400">SolidWorks VBA Macros</strong>. Type your own dimensions, quantities, or components below to compute live outputs and inspect the underlying formulas.
           </p>
         </div>
         <div class="font-mono text-xs px-3.5 py-2 rounded bg-slate-900 border border-slate-700 text-amber-400 shrink-0">
@@ -295,7 +295,7 @@
           03. V-GROOVING BEND ALLOWANCE
         </button>
         <button onclick="switchCalc('bomgen')" data-calc="bomgen" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">
-          04. LIVE BOM &amp; ERPNEXT CSV BUILDER
+          04. LIVE BOM &amp; COSTING BUILDER
         </button>
         <button onclick="switchCalc('container')" data-calc="container" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">
           05. EXPORT CONTAINER STUFFING
@@ -383,7 +383,7 @@
             </div>
 
             <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-slate-300">
-              <div class="text-slate-400 mb-1">ERPNext CUTTING LINE PREVIEW:</div>
+              <div class="text-slate-400 mb-1">CUTTING SHEET LINE PREVIEW:</div>
               <div id="outSmLine" class="text-amber-300">BLANK: 1200x444.6x1.6mm | NET: 6.70 kg/pc | GROSS (+5%): 7.04 kg/pc</div>
             </div>
           </div>
@@ -431,14 +431,14 @@
             <div class="p-4 rounded-lg bg-slate-950/90 border border-teal-500/30 text-xs text-slate-300 space-y-1.5">
               <div class="font-mono text-teal-400 font-bold uppercase">HOW THIS CALCULATION WORKS:</div>
               <p>• <strong>Pieces Per 6m Bar:</strong> <code class="text-amber-300">FLOOR((BarLength - 20mm end trim) / (CutLength + Kerf))</code>.</p>
-              <p>• <strong>Full Bars to Issue:</strong> <code class="text-amber-300">CEILING(TotalPieces / PiecesPerBar)</code> so ERPNext issues exact full lengths.</p>
+              <p>• <strong>Full Bars to Issue:</strong> <code class="text-amber-300">CEILING(TotalPieces / PiecesPerBar)</code> so stores issue exact full lengths.</p>
               <p>• <strong>Offcut Drop:</strong> Calculates leftover drop per bar so lengths &gt; 600mm can be returned to Free Stock.</p>
             </div>
           </div>
 
           <div class="lg:col-span-6 flex flex-col justify-between bg-slate-950 rounded-lg border border-slate-800 p-6">
             <div>
-              <div class="font-mono text-xs text-amber-400 uppercase font-bold mb-4">TUBE NESTING &amp; ERP ISSUE SUMMARY:</div>
+              <div class="font-mono text-xs text-amber-400 uppercase font-bold mb-4">TUBE NESTING &amp; MATERIAL ISSUE SUMMARY:</div>
               <div class="grid grid-cols-2 gap-4 mb-6">
                 <div class="p-4 rounded bg-slate-900 border border-slate-800">
                   <div class="font-mono text-[11px] text-slate-400">PIECES PER 6M BAR</div>
@@ -529,7 +529,7 @@
         </div>
       </div>
 
-      <!-- CALCULATOR 04: Interactive BOM & ERPNext CSV Builder -->
+      <!-- CALCULATOR 04: Interactive Zero-Miss BOM & Costing Builder (No ERPNext, No SHK) -->
       <div id="panel-bomgen" class="calc-panel hidden rounded-xl border border-slate-700 bg-slate-900 p-6 sm:p-8 shadow-2xl">
         <div class="grid lg:grid-cols-12 gap-8">
           <div class="lg:col-span-7 space-y-4">
@@ -572,27 +572,34 @@
             </div>
 
             <div class="p-3.5 rounded bg-slate-950/90 border border-teal-500/30 text-xs text-slate-300">
-              <strong class="text-teal-400 font-mono">HOW IT WORKS:</strong> Edit any quantity/rate or add rows above. The engine computes Raw Material Cost, adds <strong>18% Fabrication &amp; Overhead</strong>, and auto-formats a ready-to-import <strong>ERPNext BOM CSV</strong>.
+              <strong class="text-teal-400 font-mono">HOW IT WORKS:</strong> Edit any quantity or unit rate above, or click <strong>+ Add Component</strong>. The engine sums Direct Material Cost, applies <strong>18% Fabrication &amp; Shop Overhead</strong>, and generates a clean itemized BOM summary.
             </div>
           </div>
 
           <div class="lg:col-span-5 bg-slate-950 rounded-lg border border-slate-800 p-5 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="font-mono text-xs text-amber-400 font-bold">LIVE COST &amp; ERPNEXT CSV</span>
-                <button onclick="copyErpCsv()" id="copyCsvBtn" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-amber-500 hover:text-slate-950 font-mono text-[11px] transition-colors">COPY CSV</button>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-xs text-amber-400 font-bold">LIVE BOM COST BREAKDOWN</span>
+                <button onclick="copyBomSummary()" id="copyBomBtn" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-amber-500 hover:text-slate-950 font-mono text-[11px] transition-colors">COPY BOM</button>
               </div>
               <div class="grid grid-cols-2 gap-3 mb-4">
-                <div class="p-3 rounded bg-slate-900 border border-slate-800">
+                <div class="p-3.5 rounded bg-slate-900 border border-slate-800">
                   <div class="font-mono text-[10px] text-slate-400">DIRECT MATERIAL</div>
-                  <div id="bomMatTotal" class="font-display text-xl font-bold text-white">₹2,189</div>
+                  <div id="bomMatTotal" class="font-display text-2xl font-bold text-white mt-0.5">₹2,189</div>
                 </div>
-                <div class="p-3 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[10px] text-slate-400">EX-FACTORY (+18% OH)</div>
-                  <div id="bomFactoryTotal" class="font-display text-xl font-bold text-teal-400">₹2,583</div>
+                <div class="p-3.5 rounded bg-slate-900 border border-slate-800">
+                  <div class="font-mono text-[10px] text-slate-400">FAB &amp; OVERHEAD (18%)</div>
+                  <div id="bomOhTotal" class="font-display text-2xl font-bold text-amber-400 mt-0.5">₹394</div>
                 </div>
               </div>
-              <pre id="erpCsvPreview" class="font-mono text-[11px] text-slate-300 bg-slate-900 p-3 rounded border border-slate-800 overflow-x-auto whitespace-pre"></pre>
+              <div class="p-4 rounded bg-slate-900 border border-teal-500/40 mb-4 flex items-center justify-between">
+                <div>
+                  <div class="font-mono text-[10px] text-teal-400 uppercase font-bold">TOTAL EX-FACTORY UNIT COST</div>
+                  <div class="text-[11px] text-slate-400">Includes raw material, hardware &amp; finish</div>
+                </div>
+                <div id="bomFactoryTotal" class="font-display text-3xl font-bold text-teal-400">₹2,583</div>
+              </div>
+              <pre id="bomSummaryPreview" class="font-mono text-[11px] text-slate-300 bg-slate-900 p-3 rounded border border-slate-800 overflow-x-auto whitespace-pre-wrap"></pre>
             </div>
           </div>
         </div>
@@ -677,7 +684,7 @@
     </div>
   </section>
 
-  <!-- Featured Visual Case Studies (All 4 Project Images Preserved, Zero Digital Easel/Endcap/Apple) -->
+  <!-- Featured Visual Case Studies -->
   <section id="projects" class="py-20 light-grid border-b border-slate-300 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
@@ -696,7 +703,7 @@
 
       <div class="grid md:grid-cols-2 gap-8" id="project-grid">
         
-        <!-- Card 1 (Uses images/digital-display.png) -->
+        <!-- Card 1 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="retail sheetmetal">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
@@ -724,7 +731,7 @@
           </div>
         </article>
 
-        <!-- Card 2 (Uses images/kitchen-module.png) -->
+        <!-- Card 2 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="furniture">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
@@ -752,7 +759,7 @@
           </div>
         </article>
 
-        <!-- Card 3 (Uses images/retail-store.png) -->
+        <!-- Card 3 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="retail">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
@@ -780,7 +787,7 @@
           </div>
         </article>
 
-        <!-- Card 4 (Uses images/sheet-metal.png) -->
+        <!-- Card 4 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="sheetmetal">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
@@ -858,7 +865,7 @@
           <div class="p-5 rounded-lg bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-800">
             <div class="font-mono text-xs text-slate-500 uppercase">TOTAL BATCH VALUE</div>
             <div id="bomBatchTotal" class="font-display text-3xl font-bold text-slate-950 dark:text-white mt-1">₹43,50,000</div>
-            <p class="text-xs text-slate-500 mt-1.5">Reconciled against live ERPNext item master rates.</p>
+            <p class="text-xs text-slate-500 mt-1.5">Reconciled against live inventory &amp; material rates.</p>
           </div>
 
           <div class="p-5 rounded-lg bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-800">
@@ -876,14 +883,14 @@
           <div class="p-5 rounded-lg bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-800">
             <div class="font-mono text-xs text-slate-500 uppercase">ENGINEERING HOURS SAVED</div>
             <div id="bomTimeStat" class="font-display text-3xl font-bold text-slate-950 dark:text-white mt-1">~42 Hrs</div>
-            <p class="text-xs text-slate-500 mt-1.5">Via automated BOM, DXF &amp; ERP upload skills.</p>
+            <p class="text-xs text-slate-500 mt-1.5">Via automated BOM, DXF &amp; costing workflows.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- INTERACTIVE MODULE 3: Two-Plant Manufacturing & CAD Assembly Showcase (Uses images/cad-assembly.png) -->
+  <!-- INTERACTIVE MODULE 3: Two-Plant Manufacturing & CAD Assembly Showcase -->
   <section id="factory" class="py-20 light-grid border-b border-slate-300 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-8 items-center mb-12">
@@ -968,15 +975,15 @@
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-950">
-              <tr><td class="py-3 px-5 font-mono text-xs font-bold text-amber-600 dark:text-amber-400">2026</td><td class="py-3 px-5 font-semibold">Burger King India</td><td class="py-3 px-5 text-slate-500">India</td><td class="py-3 px-5">Prepared restaurant rollout fixture costing and BOQ linked to live ERPNext item master</td></tr>
+              <tr><td class="py-3 px-5 font-mono text-xs font-bold text-amber-600 dark:text-amber-400">2026</td><td class="py-3 px-5 font-semibold">Burger King India</td><td class="py-3 px-5 text-slate-500">India</td><td class="py-3 px-5">Prepared restaurant rollout fixture costing and BOQ linked to live item master</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold text-amber-600 dark:text-amber-400">2026</td><td class="py-3 px-5 font-semibold">Bata</td><td class="py-3 px-5 text-slate-500">Vegas Mall, New Delhi</td><td class="py-3 px-5">Prepared exact-to-drawing store fixture costing and material BOQ</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2025</td><td class="py-3 px-5 font-semibold">Borosil</td><td class="py-3 px-5 text-slate-500">India</td><td class="py-3 px-5">Led store design and execution from concept and detailing through production to site installation</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2024</td><td class="py-3 px-5 font-semibold">Sportsyard</td><td class="py-3 px-5 text-slate-500">India</td><td class="py-3 px-5">Led retail store design, engineering detailing, factory production, and installation</td></tr>
-              <tr><td class="py-3 px-5 font-mono text-xs font-bold">2023</td><td class="py-3 px-5 font-semibold">Prefabricated Modular House</td><td class="py-3 px-5 text-slate-500">Shark Shopfits</td><td class="py-3 px-5">Designed and executed an internal modular house from structural fabrication to on-site assembly</td></tr>
+              <tr><td class="py-3 px-5 font-mono text-xs font-bold">2023</td><td class="py-3 px-5 font-semibold">Prefabricated Modular House</td><td class="py-3 px-5 text-slate-500">Greater Noida</td><td class="py-3 px-5">Designed and executed an internal modular house from structural fabrication to on-site assembly</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2022</td><td class="py-3 px-5 font-semibold">Dropkick &amp; Sun &amp; Sand Sports (SSS)</td><td class="py-3 px-5 text-slate-500">Qatar &amp; UAE</td><td class="py-3 px-5">Full retail fixture packages for Vendome Mall &amp; Yas Mall with export container stuffing plans</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2022</td><td class="py-3 px-5 font-semibold">Babyshop</td><td class="py-3 px-5 text-slate-500">Dubai, Middle East</td><td class="py-3 px-5">Planned and designed store fixtures for multiple Middle East retail locations</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2022</td><td class="py-3 px-5 font-semibold">Spin Experience Store</td><td class="py-3 px-5 text-slate-500">Dhan Mill, New Delhi</td><td class="py-3 px-5">Conceptualised and executed flagship store fixtures from design to installation</td></tr>
-              <tr><td class="py-3 px-5 font-mono text-xs font-bold">2022</td><td class="py-3 px-5 font-semibold">Shark Shopfits Corporate Office</td><td class="py-3 px-5 text-slate-500">Greater Noida</td><td class="py-3 px-5">Designed and executed custom office workstations, cabins, and architectural fixtures</td></tr>
+              <tr><td class="py-3 px-5 font-mono text-xs font-bold">2022</td><td class="py-3 px-5 font-semibold">Corporate Office Interiors</td><td class="py-3 px-5 text-slate-500">Greater Noida</td><td class="py-3 px-5">Designed and executed custom office workstations, cabins, and architectural fixtures</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2021</td><td class="py-3 px-5 font-semibold">MyTeaChappel</td><td class="py-3 px-5 text-slate-500">New Delhi</td><td class="py-3 px-5">Designed and delivered bespoke café seating, counters, and display furniture</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2020</td><td class="py-3 px-5 font-semibold">Jaipuria Institutes</td><td class="py-3 px-5 text-slate-500">India</td><td class="py-3 px-5">Delivered campus-wide custom institutional furniture in collaboration with LTDF Architects</td></tr>
               <tr><td class="py-3 px-5 font-mono text-xs font-bold">2020</td><td class="py-3 px-5 font-semibold">DLF Cyber Park &amp; Sovereign Infra</td><td class="py-3 px-5 text-slate-500">Gurugram &amp; Noida</td><td class="py-3 px-5">Designed compact, brand-led corporate café furniture</td></tr>
@@ -994,7 +1001,7 @@
     </div>
   </section>
 
-  <!-- Career Leadership Timeline -->
+  <!-- Career Leadership Timeline (Shark Shopfits mentioned ONLY here in Experience) -->
   <section id="experience" class="py-20 light-grid border-b border-slate-300 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-12">
@@ -1013,7 +1020,7 @@
           </div>
           <ul class="grid md:grid-cols-2 gap-3 text-sm text-slate-700 dark:text-slate-300 list-disc pl-5">
             <li>Lead design across two factories equipped with Salvagnini laser cutting &amp; bending, turret punching, V-grooving, TIG/laser welding, powder coating, joinery, and upholstery.</li>
-            <li>Approve and release all CAD models, drawings, BOMs, and cutting lists prior to ERPNext release; set company-wide drafting, weld callout, and costing standards.</li>
+            <li>Approve and release all CAD models, drawings, BOMs, and cutting lists prior to production release; set company-wide drafting, weld callout, and costing standards.</li>
             <li>Manage a 25-member multidisciplinary team across design, production, and operations; spearhead the company-wide BOM rebuild initiative.</li>
             <li>Introduced illustrated assembly guides for factory technicians and site-wise hardware store lists to cut shop-floor and site errors.</li>
           </ul>
@@ -1031,7 +1038,7 @@
             <li>Scaled the Spin product range to 600+ engineered items with drawings, cutting lists, BOMs, and export container stuffing plans for Middle East, Europe, and USA.</li>
             <li>Developed custom aluminium extrusions, die-cast parts, and hardware with vendors—favouring in-house fabricated parts over bought-out items.</li>
             <li>Delivered full retail fixture packages for Vendome Mall (Qatar), Yas Mall (UAE), Babyshop (Dubai), Borosil, and Sportsyard.</li>
-            <li>Managed ERPNext item codes, planning BOMs, and raw-material optimisation using free factory stock.</li>
+            <li>Managed ERP item codes, planning BOMs, and raw-material optimisation using free factory stock.</li>
           </ul>
         </div>
 
@@ -1070,7 +1077,7 @@
           <div class="flex flex-wrap gap-2 mb-5 no-print" id="skillTabs">
             <button onclick="switchSkillTab('cad')" data-tab="cad" class="skill-tab px-4 py-2 rounded font-mono text-xs font-bold bg-slate-900 text-amber-400">CAD &amp; DFM</button>
             <button onclick="switchSkillTab('mfg')" data-tab="mfg" class="skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">MANUFACTURING</button>
-            <button onclick="switchSkillTab('erp')" data-tab="erp" class="skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">COSTING &amp; ERP</button>
+            <button onclick="switchSkillTab('erp')" data-tab="erp" class="skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">COSTING &amp; BOQ</button>
             <button onclick="switchSkillTab('ai')" data-tab="ai" class="skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">AI &amp; LEADERSHIP</button>
           </div>
 
@@ -1294,7 +1301,7 @@
     }
     calcPipe();
 
-    // CALC 03: V-Grooving Bend Calculator
+    // CALC 03: V-Grooving Bend & Blank Calculator
     function calcVGroove() {
       const t = Math.max(0.5, parseFloat(document.getElementById('vgT').value) || 1.6);
       const pct = Math.min(80, Math.max(40, parseFloat(document.getElementById('vgPct').value) || 65));
@@ -1313,7 +1320,7 @@
     }
     calcVGroove();
 
-    // CALC 04: Interactive BOM & ERPNext CSV Builder
+    // CALC 04: Interactive Zero-Miss BOM & Costing Builder (No ERPNext, No SHK)
     function addBomRow() {
       const tbody = document.getElementById('bomRowsBody');
       const tr = document.createElement('tr');
@@ -1330,32 +1337,36 @@
     function recalcBomTable() {
       const rows = document.querySelectorAll('#bomRowsBody tr');
       let total = 0;
-      let csvLines = ['BOM_ID,ITEM_CODE,DESCRIPTION,QTY,RATE_INR,AMOUNT_INR'];
+      let summaryLines = ['ITEMISED BILL OF MATERIALS (BOM):'];
 
       rows.forEach((row, idx) => {
-        const desc = row.querySelector('input[type="text"]').value || 'Item';
+        const desc = row.querySelector('input[type="text"]').value || 'Component';
         const qty = parseFloat(row.querySelector('.bom-qty').value) || 0;
         const rate = parseFloat(row.querySelector('.bom-rate').value) || 0;
         const amt = qty * rate;
         total += amt;
         row.querySelector('.bom-amt').innerText = '₹' + Math.round(amt).toLocaleString('en-IN');
-        const code = 'SHK-ITM-' + String(idx + 101);
-        csvLines.push(`BOM-2026-01,${code},"${desc}",${qty},${rate},${amt.toFixed(2)}`);
+        summaryLines.push(`${idx + 1}. ${desc} | Qty: ${qty} × ₹${rate} = ₹${Math.round(amt).toLocaleString('en-IN')}`);
       });
 
-      const factoryCost = total * 1.18;
+      const overhead = total * 0.18;
+      const factoryCost = total + overhead;
+      summaryLines.push(`----------------------------------------`);
+      summaryLines.push(`Direct Material: ₹${Math.round(total).toLocaleString('en-IN')} | Overhead (18%): ₹${Math.round(overhead).toLocaleString('en-IN')} | Total Unit Cost: ₹${Math.round(factoryCost).toLocaleString('en-IN')}`);
+
       document.getElementById('bomMatTotal').innerText = '₹' + Math.round(total).toLocaleString('en-IN');
+      document.getElementById('bomOhTotal').innerText = '₹' + Math.round(overhead).toLocaleString('en-IN');
       document.getElementById('bomFactoryTotal').innerText = '₹' + Math.round(factoryCost).toLocaleString('en-IN');
-      document.getElementById('erpCsvPreview').innerText = csvLines.join('\n');
+      document.getElementById('bomSummaryPreview').innerText = summaryLines.join('\n');
     }
     recalcBomTable();
 
-    function copyErpCsv() {
-      const text = document.getElementById('erpCsvPreview').innerText;
+    function copyBomSummary() {
+      const text = document.getElementById('bomSummaryPreview').innerText;
       navigator.clipboard.writeText(text);
-      const btn = document.getElementById('copyCsvBtn');
+      const btn = document.getElementById('copyBomBtn');
       btn.innerText = 'COPIED ✓';
-      setTimeout(() => { btn.innerText = 'COPY CSV'; }, 1500);
+      setTimeout(() => { btn.innerText = 'COPY BOM'; }, 1500);
     }
 
     // CALC 05: Export Container Stuffing Calculator
@@ -1468,13 +1479,13 @@
       });
     });
 
-    // Skills Tabs
+    // Skills Tabs (No "Shark" branding in tools)
     const skillTabsData = {
       cad: {
         title: 'CAD Modelling, Sheet Metal & Drafting Automation',
         items: [
           'SolidWorks 2025 (Sheet Metal, Weldments, Large Assemblies, 2D Detailing, CSWP-SM Certified)',
-          'Custom "Shark Tools" SolidWorks VBA/API Macros for batch drawing & DXF generation',
+          'Custom SolidWorks VBA/API Macros for batch shop drawing & flat-pattern DXF generation',
           'AutoCAD, SketchUp, Zund Design Center, AP100 CNC Programming',
           'Strict DFM standards for bend deductions, tolerances, and welder-friendly callouts'
         ]
@@ -1489,10 +1500,10 @@
         ]
       },
       erp: {
-        title: 'Costing, BOQ Engineering & ERPNext Management',
+        title: 'Costing, BOQ Engineering & Inventory Planning',
         items: [
-          'Multi-level ERPNext BOMs, Planning BOMs, Item Master Coding & Data Imports',
-          'Formula-driven Excel Costing Workbooks linked to Live ERP Rates & Free Stock',
+          'Multi-level BOMs, Planning BOMs, Item Master Coding & Material Takeoffs',
+          'Formula-driven Excel Costing Workbooks linked to Live Inventory Rates & Free Stock',
           'Exact-to-drawing Retail Rollout BOQs (Burger King India, Bata, Borosil, Sportsyard)',
           'Export Container Stuffing Plans & Flat-Pack Packaging Optimization (Middle East, EU, USA)'
         ]
@@ -1500,9 +1511,9 @@
       ai: {
         title: 'Generative AI Workflows & Cross-Plant Leadership',
         items: [
-          '12+ Custom Claude AI Skills, Agents & Cowork Pipelines for Engineering & ERP',
+          '12+ Custom AI Skills, Agents & Automated Pipelines for Engineering & Costing',
           'Published Author: "The Simple Guide to AI: Practical Uses for Creativity & Business"',
-          'Led 25-member team at Shark Shopfits & 15-member team at Harmony Systems',
+          'Led 25-member multidisciplinary design & operations team across multiple plants',
           'Google Project Management Certified (2026) & EF SET English C2 Proficient (80/100)'
         ]
       }
@@ -1540,7 +1551,7 @@
         title: 'Spin (madewithspin.com) & Infinity Kitchen Module',
         challenge: 'Scaling a contemporary designer furniture line for both Indian retail and international container exports without inflating packaging volume or shop-floor assembly time.',
         solution: 'Standardised joinery tolerances, knock-down hardware, and flat-pack carton engineering across 600+ SKUs, including flagship modular concepts like Infinity Kitchen Module, Nyx, Cora, and Cole.',
-        impact: 'Maintained complete master product data, multi-level ERPNext BOMs, and container stuffing plans enabling seamless exports to the Middle East, Europe, and USA.'
+        impact: 'Maintained complete master product data, multi-level BOMs, and container stuffing plans enabling seamless exports to the Middle East, Europe, and USA.'
       },
       retail: {
         tag: 'INTERNATIONAL & DOMESTIC SHOPFITTING PACKAGES',
