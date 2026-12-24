@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free 2D Sheet Metal Nesting Planner | Vishwajeet Pathak (pathakv.com)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F59E0B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23090D16'%3EVP%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background: #090D16; color: #F8FAFC; }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="bg-slate-950 border-b border-slate-800 px-4 sm:px-8 h-16 flex items-center justify-between">
+    <a href="../index.html" class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded bg-amber-500 text-slate-950 font-mono font-bold text-sm flex items-center justify-center">VP</div>
+      <div><span class="font-display font-bold text-white block leading-none">2D SHEET METAL NESTING</span><span class="font-mono text-[10px] text-amber-400">FREE TOOL BY VISHWAJEET PATHAK</span></div>
+    </a>
+    <a href="../index.html#free-tools" class="px-3.5 py-1.5 rounded border border-slate-700 hover:border-amber-400 font-mono text-xs text-slate-200">← BACK TO PATHAKV.COM</a>
+  </header>
+
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-8 py-8 flex-1">
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-4 space-y-5 bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <div>
+          <span class="font-mono text-xs text-teal-400 font-bold">TOOL #02 // 100% BROWSER-SIDE</span>
+          <h1 class="font-display text-2xl font-bold mt-1">Sheet Metal Guillotine Nesting</h1>
+          <p class="text-xs text-slate-400 mt-1">Calculate how many rectangular blanks fit on a standard sheet (with optional 90° rotation) and visualize the cutting layout.</p>
+        </div>
+
+        <div class="space-y-3 pt-2 border-t border-slate-800">
+          <div>
+            <label class="block font-mono text-[11px] text-slate-400 mb-1">STANDARD SHEET SIZE (mm)</label>
+            <select id="sheetPreset" onchange="applyPreset()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white">
+              <option value="2500|1250">2500 × 1250 mm (Standard 8×4 ft)</option>
+              <option value="3000|1500">3000 × 1500 mm (Standard 10×5 ft)</option>
+              <option value="2440|1220">2440 × 1220 mm (Imperial 8×4 ft)</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Sheet L (mm)</label><input id="sL" type="number" value="2500" oninput="nest()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+            <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Sheet W (mm)</label><input id="sW" type="number" value="1250" oninput="nest()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+            <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Part L (mm)</label><input id="pL" type="number" value="600" oninput="nest()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+            <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Part W (mm)</label><input id="pW" type="number" value="380" oninput="nest()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+            <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Gap / Kerf (mm)</label><input id="kerf" type="number" value="5" oninput="nest()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+            <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Qty Needed</label><input id="qty" type="number" value="100" oninput="nest()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+          </div>
+          <label class="flex items-center gap-2 font-mono text-xs text-slate-300 cursor-pointer pt-1">
+            <input id="allowRot" type="checkbox" checked onchange="nest()" class="accent-amber-500" />
+            Auto-Rotate 90° for Best Yield
+          </label>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
+          <div class="p-3 rounded bg-slate-950 border border-slate-800"><div class="font-mono text-[10px] text-slate-400">PARTS / SHEET</div><div id="outPerSheet" class="font-display text-2xl font-bold text-white">12</div></div>
+          <div class="p-3 rounded bg-slate-950 border border-slate-800"><div class="font-mono text-[10px] text-slate-400">SHEETS NEEDED</div><div id="outSheets" class="font-display text-2xl font-bold text-amber-400">9</div></div>
+          <div class="p-3 rounded bg-slate-950 border border-slate-800"><div class="font-mono text-[10px] text-slate-400">UTILIZATION</div><div id="outUtil" class="font-display text-2xl font-bold text-teal-400">87.6%</div></div>
+          <div class="p-3 rounded bg-slate-950 border border-slate-800"><div class="font-mono text-[10px] text-slate-400">SCRAP %</div><div id="outScrap" class="font-display text-2xl font-bold text-white">12.4%</div></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8 bg-slate-900 border border-slate-800 rounded-xl p-4 flex flex-col">
+        <div class="flex items-center justify-between pb-3 border-b border-slate-800 font-mono text-xs">
+          <span class="text-amber-400 font-bold">LIVE SHEET LAYOUT PREVIEW</span>
+          <span id="outOrient" class="text-teal-300">Orientation: Standard</span>
+        </div>
+        <div class="flex-1 flex items-center justify-center bg-slate-950 rounded-lg mt-3 border border-slate-800 p-4 min-h-[420px]">
+          <canvas id="nestCanvas" class="max-w-full"></canvas>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function applyPreset() {
+      const [l, w] = document.getElementById('sheetPreset').value.split('|').map(Number);
+      document.getElementById('sL').value = l;
+      document.getElementById('sW').value = w;
+      nest();
+    }
+    function nest() {
+      const sL = Math.max(100, parseFloat(document.getElementById('sL').value) || 2500);
+      const sW = Math.max(100, parseFloat(document.getElementById('sW').value) || 1250);
+      const pL = Math.max(10, parseFloat(document.getElementById('pL').value) || 600);
+      const pW = Math.max(10, parseFloat(document.getElementById('pW').value) || 380);
+      const k = Math.max(0, parseFloat(document.getElementById('kerf').value) || 5);
+      const qty = Math.max(1, parseInt(document.getElementById('qty').value, 10) || 1);
+      const allowRot = document.getElementById('allowRot').checked;
+
+      const c1 = Math.floor((sL + k) / (pL + k));
+      const r1 = Math.floor((sW + k) / (pW + k));
+      const n1 = Math.max(0, c1 * r1);
+
+      const c2 = Math.floor((sL + k) / (pW + k));
+      const r2 = Math.floor((sW + k) / (pL + k));
+      const n2 = allowRot ? Math.max(0, c2 * r2) : 0;
+
+      const useRot = n2 > n1;
+      const cols = useRot ? c2 : c1;
+      const rows = useRot ? r2 : r1;
+      const perSheet = useRot ? n2 : n1;
+      const drawL = useRot ? pW : pL;
+      const drawW = useRot ? pL : pW;
+
+      const sheets = perSheet > 0 ? Math.ceil(qty / perSheet) : 0;
+      const util = perSheet > 0 ? ((perSheet * pL * pW) / (sL * sW)) * 100 : 0;
+
+      document.getElementById('outPerSheet').innerText = perSheet;
+      document.getElementById('outSheets').innerText = sheets || 'N/A';
+      document.getElementById('outUtil').innerText = util.toFixed(1) + '%';
+      document.getElementById('outScrap').innerText = (100 - util).toFixed(1) + '%';
+      document.getElementById('outOrient').innerText = `Orientation: ${useRot ? 'Rotated 90°' : 'Standard'} (${cols} × ${rows})`;
+
+      const canvas = document.getElementById('nestCanvas');
+      const scale = Math.min(720 / sL, 420 / sW);
+      canvas.width = sL * scale;
+      canvas.height = sW * scale;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#0F172A';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.strokeStyle = '#64748B';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(0, 0, canvas.width, canvas.height);
+
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const x = c * (drawL + k) * scale;
+          const y = r * (drawW + k) * scale;
+          ctx.fillStyle = 'rgba(45, 212, 191, 0.22)';
+          ctx.fillRect(x, y, drawL * scale, drawW * scale);
+          ctx.strokeStyle = '#2DD4BF';
+          ctx.lineWidth = 1;
+          ctx.strokeRect(x, y, drawL * scale, drawW * scale);
+        }
+      }
+    }
+    nest();
+  </script>
+</body>
+</html>
