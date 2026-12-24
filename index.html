@@ -3,8 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vishwajeet Pathak | Asst. General Manager – Design, Author & AI Engineering Automation</title>
-  <meta name="description" content="Portfolio & Free Engineering Tools by Vishwajeet Pathak — Retail Fixtures, Sheet Metal DFM, Furniture Systems, Published Author of 4 Books, and AI-Driven CAD/Costing Automation." />
+  <title>Vishwajeet Pathak | Asst. General Manager – Design, Author &amp; AI Engineering Automation</title>
+  <meta name="description" content="Portfolio &amp; Free Engineering Tools by Vishwajeet Pathak — Image to DXF Converter, Sheet Metal Nesting Planner, BOM Formatter, Retail Fixtures, Published Author of 4 Books, and AI-Driven CAD/Costing Automation." />
+
+  <!-- Open Graph / LinkedIn / WhatsApp Preview Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pathakv.com/" />
+  <meta property="og:title" content="Vishwajeet Pathak | Design Leadership &amp; Free CAD/Manufacturing Tools" />
+  <meta property="og:description" content="12+ years in retail fixtures, sheet metal DFM, and AI engineering automation. Try free browser-based DXF, nesting, and BOM tools plus 5 live calculators." />
+  <meta property="og:image" content="https://pathakv.com/images/cad-workstation.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vishwajeet Pathak | Design Leadership &amp; Free CAD Tools" />
+  <meta name="twitter:description" content="Free Image-to-DXF Converter, Sheet Metal Nesting Planner, BOM Formatter, and 5 live engineering calculators." />
+  <meta name="twitter:image" content="https://pathakv.com/images/cad-workstation.png" />
+
+  <!-- Inline VP SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F59E0B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23090D16'%3EVP%3C/text%3E%3C/svg%3E" />
+
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,20 +38,15 @@
             obsidian: '#090D16',
             panel: '#111827',
             steel: '#1E293B',
-            copper: {
-              400: '#FBBF24',
-              500: '#F59E0B',
-              600: '#D97706',
-              700: '#B45309',
-            },
-            tealeng: {
-              400: '#2DD4BF',
-              500: '#14B8A6',
-              600: '#0D9488',
-            }
+            copper: { 400: '#FBBF24', 500: '#F59E0B', 600: '#D97706', 700: '#B45309' },
+            tealeng: { 400: '#2DD4BF', 500: '#14B8A6', 600: '#0D9488' }
           }
         }
       }
+    };
+    // Apply saved theme immediately to avoid flash
+    if (localStorage.getItem('vp_theme') === 'dark') {
+      document.documentElement.classList.add('dark');
     }
   </script>
   <style>
@@ -62,9 +72,7 @@
         linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
       background-size: 32px 32px;
     }
-    .eng-card {
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
+    .eng-card { transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
     .eng-card:hover {
       transform: translateY(-4px);
       box-shadow: 0 20px 35px -10px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(217, 119, 6, 0.5);
@@ -72,28 +80,16 @@
     .dark .eng-card:hover {
       box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(245, 158, 11, 0.6);
     }
-    .img-zoom {
-      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .eng-card:hover .img-zoom {
-      transform: scale(1.05);
-    }
+    .img-zoom { transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+    .eng-card:hover .img-zoom { transform: scale(1.05); }
     .glass-dark {
       background: rgba(17, 24, 39, 0.78);
       backdrop-filter: blur(12px);
       border: 1px solid rgba(148, 163, 184, 0.18);
     }
-    @keyframes scanline {
-      0% { transform: translateY(-100%); }
-      100% { transform: translateY(300%); }
-    }
-    .scan-bar {
-      animation: scanline 3.5s linear infinite;
-    }
-    @media print {
-      .no-print { display: none !important; }
-      body { background: #FFF !important; color: #000 !important; }
-    }
+    @keyframes scanline { 0% { transform: translateY(-100%); } 100% { transform: translateY(300%); } }
+    .scan-bar { animation: scanline 3.5s linear infinite; }
+    @media print { .no-print { display: none !important; } body { background: #FFF !important; color: #000 !important; } }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 antialiased selection:bg-amber-500 selection:text-slate-950 transition-colors duration-300">
@@ -132,14 +128,19 @@
           <svg id="moonIcon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
         </button>
 
-        <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded text-xs font-mono border border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400 hover:text-amber-400 transition-colors">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+                <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded text-xs font-mono border border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400 hover:text-amber-400 transition-colors">
           PRINT
         </button>
+
+        <a href="resume/Vishwajeet_Pathak_Resume.pdf" download="Vishwajeet_Pathak_Resume.pdf" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded text-xs font-mono font-bold border border-teal-400 bg-teal-500/15 text-teal-300 hover:bg-teal-400 hover:text-slate-950 transition-colors">
+          <span>RESUME</span>
+          <span>↓</span>
+        </a>
 
         <a href="#contact" class="px-4 py-2 rounded text-xs font-mono font-bold bg-amber-500 text-slate-950 hover:bg-amber-400 transition-colors">
           CONTACT
         </a>
+
       </div>
     </div>
   </header>
@@ -164,19 +165,18 @@
           </p>
 
           <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
-            Design and manufacturing leader with <strong class="text-white font-semibold">12+ years</strong> turning RFPs and architectural concepts into factory-ready reality—spanning SolidWorks DFM, Salvagnini sheet metal, joinery, costing, production planning, and <span class="text-amber-400 font-medium">12+ proprietary AI engineering workflows</span> across Greater Noida and Bhopal plants.
+            Design and manufacturing leader with <strong class="text-white font-semibold">12+ years</strong> turning RFPs and architectural concepts into factory-ready reality—spanning SolidWorks DFM, Salvagnini sheet metal, joinery, costing, production planning, and <span class="text-amber-400 font-medium">3 free public CAD &amp; manufacturing tools</span> built for designers and shop-floor engineers.
           </p>
 
           <div class="flex flex-wrap gap-3.5 mb-12 no-print">
             <a href="#free-tools" class="px-6 py-3.5 rounded bg-gradient-to-r from-teal-400 to-emerald-500 text-slate-950 font-mono text-xs font-bold tracking-wider uppercase hover:from-teal-300 hover:to-emerald-400 shadow-lg shadow-teal-500/20 transition-all">
-              Explore Free CAD Tools ⚡
+              Launch 3 Free CAD Tools ⚡
             </a>
             <a href="#books" class="px-6 py-3.5 rounded bg-slate-900/90 text-white border border-slate-600 font-mono text-xs font-semibold tracking-wider uppercase hover:border-amber-400 hover:text-amber-300 transition-colors">
               View Published Books (4) →
             </a>
           </div>
 
-          <!-- KPI Counters -->
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-7 border-t border-slate-800">
             <div class="glass-dark p-3.5 rounded">
               <div class="font-display text-2xl sm:text-3xl font-bold text-white">12+ Yrs</div>
@@ -197,7 +197,6 @@
           </div>
         </div>
 
-        <!-- Portrait Card -->
         <div class="lg:col-span-4 max-w-sm mx-auto w-full">
           <div class="glass-dark p-3.5 rounded-lg shadow-2xl relative group">
             <div class="flex items-center justify-between px-3 py-2 rounded bg-slate-950/90 border border-slate-800 font-mono text-[11px] mb-3">
@@ -245,7 +244,7 @@
     </div>
   </section>
 
-  <!-- FREE TOOLS HUB (Loaded dynamically from tools-registry.js) -->
+  <!-- FREE TOOLS HUB (All 3 Tools Live + Suggest Next Tool link) -->
   <section id="free-tools" class="py-16 bg-gradient-to-b from-slate-950 to-slate-900 text-white border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
@@ -255,11 +254,12 @@
           </div>
           <h2 class="font-display text-3xl sm:text-4xl font-bold">Engineering Tools Built for Designers &amp; Fabricators</h2>
           <p class="text-slate-300 text-sm sm:text-base mt-2">
-            Free, zero-login browser utilities built from real shop-floor needs—convert images into laser-ready DXF files, optimize sheet metal, and streamline CAD-to-costing workflows.
+            Free, zero-login browser utilities built from real shop-floor needs—convert images into laser-ready DXF files, nest sheet metal parts, and clean CAD bill-of-materials exports.
           </p>
         </div>
-        <div class="font-mono text-xs text-slate-400">
-          100% FREE • NO SIGN-UP REQUIRED
+        <div class="flex flex-col items-start md:items-end gap-1 font-mono text-xs">
+          <span class="text-slate-400">100% FREE • NO SIGN-UP REQUIRED</span>
+          <a href="#contact" class="text-amber-400 hover:text-amber-300 underline underline-offset-4">Suggest the next tool →</a>
         </div>
       </div>
 
@@ -281,7 +281,7 @@
         <div class="lg:col-span-5">
           <div class="rounded-xl overflow-hidden border border-slate-700 bg-slate-900 p-2.5 shadow-xl">
             <div class="aspect-[16/9] overflow-hidden rounded border border-slate-800">
-              <img src="images/cad-workstation.png" alt="Mechanical Design Engineer inspecting sheet metal bracket with digital calipers at CAD workstation" class="w-full h-full object-cover" />
+              <img src="images/cad-workstation.png" loading="lazy" alt="Mechanical Design Engineer inspecting sheet metal bracket with digital calipers at CAD workstation" class="w-full h-full object-cover" />
             </div>
             <div class="pt-2 px-1 flex justify-between font-mono text-[10px] text-slate-400">
               <span>3D CAD MODELLING + FIRST-ARTICLE CALIPER QC</span>
@@ -292,24 +292,14 @@
       </div>
 
       <div class="flex flex-wrap gap-2.5 mb-8 no-print" id="calcTabs">
-        <button onclick="switchCalc('sheet')" data-calc="sheet" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-bold bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 transition-all">
-          01. SHEET METAL BLANK &amp; COATING
-        </button>
-        <button onclick="switchCalc('pipe')" data-calc="pipe" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">
-          02. PIPE CUTTING &amp; 6M BAR NESTING
-        </button>
-        <button onclick="switchCalc('vgroove')" data-calc="vgroove" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">
-          03. V-GROOVING BEND ALLOWANCE
-        </button>
-        <button onclick="switchCalc('bomgen')" data-calc="bomgen" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">
-          04. LIVE BOM &amp; COSTING BUILDER
-        </button>
-        <button onclick="switchCalc('container')" data-calc="container" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">
-          05. EXPORT CONTAINER STUFFING
-        </button>
+        <button onclick="switchCalc('sheet')" data-calc="sheet" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-bold bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 transition-all">01. SHEET METAL BLANK &amp; COATING</button>
+        <button onclick="switchCalc('pipe')" data-calc="pipe" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">02. PIPE CUTTING &amp; 6M BAR NESTING</button>
+        <button onclick="switchCalc('vgroove')" data-calc="vgroove" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">03. V-GROOVING BEND ALLOWANCE</button>
+        <button onclick="switchCalc('bomgen')" data-calc="bomgen" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">04. LIVE BOM &amp; COSTING BUILDER</button>
+        <button onclick="switchCalc('container')" data-calc="container" class="calc-tab px-4 py-2.5 rounded-lg font-mono text-xs font-medium bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition-all">05. EXPORT CONTAINER STUFFING</button>
       </div>
 
-      <!-- CALCULATOR 01: Sheet Metal Blank, Weight & Powder Coating -->
+      <!-- CALCULATOR 01 -->
       <div id="panel-sheet" class="calc-panel rounded-xl border border-slate-700 bg-slate-900 p-6 sm:p-8 shadow-2xl">
         <div class="grid lg:grid-cols-12 gap-8">
           <div class="lg:col-span-6 space-y-5">
@@ -317,47 +307,14 @@
               <h3 class="font-display text-xl font-bold text-white">Sheet Metal Blank, Weight &amp; Powder-Coat Calculator</h3>
               <span class="font-mono text-[11px] text-teal-400">DFM RULE ENGINE</span>
             </div>
-
             <div class="grid grid-cols-2 gap-4">
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Flange / Length L (mm)</label>
-                <input id="smL" type="number" value="1200" min="10" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Flange / Width W (mm)</label>
-                <input id="smW" type="number" value="450" min="10" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Thickness t (mm)</label>
-                <select id="smT" onchange="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none">
-                  <option value="0.8">0.8 mm</option>
-                  <option value="1.0">1.0 mm</option>
-                  <option value="1.2">1.2 mm</option>
-                  <option value="1.6" selected>1.6 mm (Standard CRCA)</option>
-                  <option value="2.0">2.0 mm</option>
-                  <option value="2.5">2.5 mm</option>
-                  <option value="3.0">3.0 mm</option>
-                </select>
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Material Grade</label>
-                <select id="smMat" onchange="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none">
-                  <option value="7.85|72">CRCA Steel (7.85 g/cm³ • ₹72/kg)</option>
-                  <option value="7.85|78">GI Sheet (7.85 g/cm³ • ₹78/kg)</option>
-                  <option value="7.93|215">SS 304 (7.93 g/cm³ • ₹215/kg)</option>
-                  <option value="2.70|265">Aluminium 5052 (2.70 g/cm³ • ₹265/kg)</option>
-                </select>
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">90° Bends Along Width</label>
-                <input id="smBends" type="number" value="2" min="0" max="12" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Batch Quantity (Nos)</label>
-                <input id="smQty" type="number" value="50" min="1" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Flange / Length L (mm)</label><input id="smL" type="number" value="1200" min="10" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Flange / Width W (mm)</label><input id="smW" type="number" value="450" min="10" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Thickness t (mm)</label><select id="smT" onchange="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none"><option value="0.8">0.8 mm</option><option value="1.0">1.0 mm</option><option value="1.2">1.2 mm</option><option value="1.6" selected>1.6 mm (Standard CRCA)</option><option value="2.0">2.0 mm</option><option value="2.5">2.5 mm</option><option value="3.0">3.0 mm</option></select></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Material Grade</label><select id="smMat" onchange="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none"><option value="7.85|72">CRCA Steel (7.85 g/cm³ • ₹72/kg)</option><option value="7.85|78">GI Sheet (7.85 g/cm³ • ₹78/kg)</option><option value="7.93|215">SS 304 (7.93 g/cm³ • ₹215/kg)</option><option value="2.70|265">Aluminium 5052 (2.70 g/cm³ • ₹265/kg)</option></select></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">90° Bends Along Width</label><input id="smBends" type="number" value="2" min="0" max="12" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Batch Quantity (Nos)</label><input id="smQty" type="number" value="50" min="1" oninput="calcSheetMetal()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
             </div>
-
             <div class="p-4 rounded-lg bg-slate-950/90 border border-teal-500/30 text-xs text-slate-300 space-y-1.5">
               <div class="font-mono text-teal-400 font-bold uppercase">HOW THIS CALCULATION WORKS:</div>
               <p>• <strong>Developed Blank Width:</strong> Deducts <code class="text-amber-300">1.7 × t</code> per 90° CNC air-bend (<code class="text-amber-300">W_blank = W - (Bends × 1.7 × t)</code>).</p>
@@ -365,30 +322,16 @@
               <p>• <strong>Powder Coat Area:</strong> Both sides in Sq.Ft (<code class="text-amber-300">(2 × L × W_blank) / 92,903</code>) priced at ₹24/Sq.Ft.</p>
             </div>
           </div>
-
           <div class="lg:col-span-6 flex flex-col justify-between bg-slate-950 rounded-lg border border-slate-800 p-6">
             <div>
               <div class="font-mono text-xs text-amber-400 uppercase font-bold mb-4">LIVE LASER &amp; COSTING OUTPUT:</div>
               <div class="grid grid-cols-2 gap-4 mb-6">
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">DEVELOPED BLANK (L × W)</div>
-                  <div id="outSmBlank" class="font-display text-xl sm:text-2xl font-bold text-white mt-1">1200 × 444.6 mm</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">POWDER COAT AREA / PC</div>
-                  <div id="outSmArea" class="font-display text-xl sm:text-2xl font-bold text-teal-400 mt-1">11.48 Sq.Ft</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">GROSS WEIGHT (BATCH)</div>
-                  <div id="outSmWeight" class="font-display text-xl sm:text-2xl font-bold text-amber-400 mt-1">351.8 kg</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">EST. MAT + COAT COST</div>
-                  <div id="outSmCost" class="font-display text-xl sm:text-2xl font-bold text-white mt-1">₹39,105</div>
-                </div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">DEVELOPED BLANK (L × W)</div><div id="outSmBlank" class="font-display text-xl sm:text-2xl font-bold text-white mt-1">1200 × 444.6 mm</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">POWDER COAT AREA / PC</div><div id="outSmArea" class="font-display text-xl sm:text-2xl font-bold text-teal-400 mt-1">11.48 Sq.Ft</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">GROSS WEIGHT (BATCH)</div><div id="outSmWeight" class="font-display text-xl sm:text-2xl font-bold text-amber-400 mt-1">351.8 kg</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">EST. MAT + COAT COST</div><div id="outSmCost" class="font-display text-xl sm:text-2xl font-bold text-white mt-1">₹39,105</div></div>
               </div>
             </div>
-
             <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-slate-300">
               <div class="text-slate-400 mb-1">CUTTING SHEET LINE PREVIEW:</div>
               <div id="outSmLine" class="text-amber-300">BLANK: 1200x444.6x1.6mm | NET: 6.70 kg/pc | GROSS (+5%): 7.04 kg/pc</div>
@@ -397,7 +340,7 @@
         </div>
       </div>
 
-      <!-- CALCULATOR 02: Pipe Cutting & 6m Bar Nesting -->
+      <!-- CALCULATOR 02 -->
       <div id="panel-pipe" class="calc-panel hidden rounded-xl border border-slate-700 bg-slate-900 p-6 sm:p-8 shadow-2xl">
         <div class="grid lg:grid-cols-12 gap-8">
           <div class="lg:col-span-6 space-y-5">
@@ -405,36 +348,13 @@
               <h3 class="font-display text-xl font-bold text-white">Tube / Pipe Cutting &amp; 6-Meter Bar Nesting</h3>
               <span class="font-mono text-[11px] text-teal-400">1D STOCK OPTIMIZER</span>
             </div>
-
             <div class="grid grid-cols-2 gap-4">
-              <div class="col-span-2">
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">MS ERW Pipe Section (Weight per Meter)</label>
-                <select id="pipeProfile" onchange="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none">
-                  <option value="1.13">25 × 25 × 1.6 mm Square Tube (1.13 kg/m)</option>
-                  <option value="1.42">32 × 32 × 1.6 mm Square Tube (1.42 kg/m)</option>
-                  <option value="1.42">40 × 20 × 1.6 mm Rectangular Tube (1.42 kg/m)</option>
-                  <option value="2.18">50 × 25 × 2.0 mm Rectangular Tube (2.18 kg/m)</option>
-                  <option value="0.92">Ø 25.4 × 1.6 mm Round Tube (0.92 kg/m)</option>
-                </select>
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Required Cut Length (mm)</label>
-                <input id="pipeCutLen" type="number" value="1420" min="50" max="6000" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Total Pieces Needed</label>
-                <input id="pipeQty" type="number" value="120" min="1" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Standard Bar Length (mm)</label>
-                <input id="pipeBarLen" type="number" value="6000" min="1000" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Saw / Laser Kerf (mm)</label>
-                <input id="pipeKerf" type="number" value="3" min="0" max="10" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
+              <div class="col-span-2"><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">MS ERW Pipe Section (Weight per Meter)</label><select id="pipeProfile" onchange="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none"><option value="1.13">25 × 25 × 1.6 mm Square Tube (1.13 kg/m)</option><option value="1.42">32 × 32 × 1.6 mm Square Tube (1.42 kg/m)</option><option value="1.42">40 × 20 × 1.6 mm Rectangular Tube (1.42 kg/m)</option><option value="2.18">50 × 25 × 2.0 mm Rectangular Tube (2.18 kg/m)</option><option value="0.92">Ø 25.4 × 1.6 mm Round Tube (0.92 kg/m)</option></select></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Required Cut Length (mm)</label><input id="pipeCutLen" type="number" value="1420" min="50" max="6000" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Total Pieces Needed</label><input id="pipeQty" type="number" value="120" min="1" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Standard Bar Length (mm)</label><input id="pipeBarLen" type="number" value="6000" min="1000" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Saw / Laser Kerf (mm)</label><input id="pipeKerf" type="number" value="3" min="0" max="10" oninput="calcPipe()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
             </div>
-
             <div class="p-4 rounded-lg bg-slate-950/90 border border-teal-500/30 text-xs text-slate-300 space-y-1.5">
               <div class="font-mono text-teal-400 font-bold uppercase">HOW THIS CALCULATION WORKS:</div>
               <p>• <strong>Pieces Per 6m Bar:</strong> <code class="text-amber-300">FLOOR((BarLength - 20mm end trim) / (CutLength + Kerf))</code>.</p>
@@ -442,37 +362,22 @@
               <p>• <strong>Offcut Drop:</strong> Calculates leftover drop per bar so lengths &gt; 600mm can be returned to Free Stock.</p>
             </div>
           </div>
-
           <div class="lg:col-span-6 flex flex-col justify-between bg-slate-950 rounded-lg border border-slate-800 p-6">
             <div>
               <div class="font-mono text-xs text-amber-400 uppercase font-bold mb-4">TUBE NESTING &amp; MATERIAL ISSUE SUMMARY:</div>
               <div class="grid grid-cols-2 gap-4 mb-6">
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">PIECES PER 6M BAR</div>
-                  <div id="outPipePerBar" class="font-display text-2xl font-bold text-white mt-1">4 pcs / bar</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">FULL 6M BARS REQUIRED</div>
-                  <div id="outPipeBars" class="font-display text-2xl font-bold text-amber-400 mt-1">30 Bars</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">GROSS STEEL WEIGHT</div>
-                  <div id="outPipeWeight" class="font-display text-2xl font-bold text-teal-400 mt-1">203.4 kg</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">OFFCUT SCRAP %</div>
-                  <div id="outPipeScrap" class="font-display text-2xl font-bold text-white mt-1">5.1%</div>
-                </div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">PIECES PER 6M BAR</div><div id="outPipePerBar" class="font-display text-2xl font-bold text-white mt-1">4 pcs / bar</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">FULL 6M BARS REQUIRED</div><div id="outPipeBars" class="font-display text-2xl font-bold text-amber-400 mt-1">30 Bars</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">GROSS STEEL WEIGHT</div><div id="outPipeWeight" class="font-display text-2xl font-bold text-teal-400 mt-1">203.4 kg</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">OFFCUT SCRAP %</div><div id="outPipeScrap" class="font-display text-2xl font-bold text-white mt-1">5.1%</div></div>
               </div>
             </div>
-            <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-teal-300" id="outPipeNote">
-              Leftover per bar: 288 mm (Classified as process scrap).
-            </div>
+            <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-teal-300" id="outPipeNote">Leftover per bar: 288 mm (Classified as process scrap).</div>
           </div>
         </div>
       </div>
 
-      <!-- CALCULATOR 03: V-Grooving Bend & Blank Calculator -->
+      <!-- CALCULATOR 03 -->
       <div id="panel-vgroove" class="calc-panel hidden rounded-xl border border-slate-700 bg-slate-900 p-6 sm:p-8 shadow-2xl">
         <div class="grid lg:grid-cols-12 gap-8">
           <div class="lg:col-span-6 space-y-5">
@@ -480,63 +385,34 @@
               <h3 class="font-display text-xl font-bold text-white">CNC V-Grooving Depth &amp; Sharp-Corner Calculator</h3>
               <span class="font-mono text-[11px] text-teal-400">ZERO-RADIUS BEND</span>
             </div>
-
             <div class="grid grid-cols-2 gap-4">
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Sheet Thickness t (mm)</label>
-                <input id="vgT" type="number" step="0.1" value="1.6" min="0.8" max="4.0" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Groove Depth % (60–70%)</label>
-                <input id="vgPct" type="number" value="65" min="50" max="75" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Outer Leg A (mm)</label>
-                <input id="vgA" type="number" value="60" min="10" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Outer Leg B (mm)</label>
-                <input id="vgB" type="number" value="40" min="10" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" />
-              </div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Sheet Thickness t (mm)</label><input id="vgT" type="number" step="0.1" value="1.6" min="0.8" max="4.0" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Groove Depth % (60–70%)</label><input id="vgPct" type="number" value="65" min="50" max="75" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Outer Leg A (mm)</label><input id="vgA" type="number" value="60" min="10" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Outer Leg B (mm)</label><input id="vgB" type="number" value="40" min="10" oninput="calcVGroove()" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm focus:border-amber-500 focus:outline-none" /></div>
             </div>
-
             <div class="p-4 rounded-lg bg-slate-950/90 border border-teal-500/30 text-xs text-slate-300 space-y-1.5">
               <div class="font-mono text-teal-400 font-bold uppercase">HOW THIS CALCULATION WORKS:</div>
-              <p>• <strong>Why V-Groove?</strong> Standard press-brake bending creates a rounded outer radius (<code class="text-amber-300">R ≈ 1.5t</code>). Cutting a V-groove to <code class="text-amber-300">65% depth</code> lets CRCA sheet fold with a crisp architectural corner—replacing costly custom aluminium extrusions.</p>
+              <p>• <strong>Why V-Groove?</strong> Standard press-brake bending creates a rounded outer radius (<code class="text-amber-300">R ≈ 1.5t</code>). Cutting a V-groove to <code class="text-amber-300">65% depth</code> lets CRCA sheet fold with a crisp architectural corner.</p>
               <p>• <strong>Flat Blank Formula:</strong> <code class="text-amber-300">Blank = A + B - (0.4 × t)</code>, with groove centreline marked at <code class="text-amber-300">A - (0.2 × t)</code>.</p>
             </div>
           </div>
-
           <div class="lg:col-span-6 flex flex-col justify-between bg-slate-950 rounded-lg border border-slate-800 p-6">
             <div>
               <div class="font-mono text-xs text-amber-400 uppercase font-bold mb-4">V-GROOVING MACHINE SETUP SHEET:</div>
               <div class="grid grid-cols-2 gap-4 mb-6">
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">GROOVE CUT DEPTH</div>
-                  <div id="outVgDepth" class="font-display text-2xl font-bold text-amber-400 mt-1">1.04 mm</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">REMAINING WEB</div>
-                  <div id="outVgWeb" class="font-display text-2xl font-bold text-teal-400 mt-1">0.56 mm</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">DEVELOPED FLAT BLANK</div>
-                  <div id="outVgBlank" class="font-display text-2xl font-bold text-white mt-1">99.36 mm</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">GROOVE LINE FROM EDGE A</div>
-                  <div id="outVgLine" class="font-display text-2xl font-bold text-white mt-1">59.68 mm</div>
-                </div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">GROOVE CUT DEPTH</div><div id="outVgDepth" class="font-display text-2xl font-bold text-amber-400 mt-1">1.04 mm</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">REMAINING WEB</div><div id="outVgWeb" class="font-display text-2xl font-bold text-teal-400 mt-1">0.56 mm</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">DEVELOPED FLAT BLANK</div><div id="outVgBlank" class="font-display text-2xl font-bold text-white mt-1">99.36 mm</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">GROOVE LINE FROM EDGE A</div><div id="outVgLine" class="font-display text-2xl font-bold text-white mt-1">59.68 mm</div></div>
               </div>
             </div>
-            <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-slate-300">
-              Used across architectural retail display uprights to eliminate imported aluminium extrusions.
-            </div>
+            <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-slate-300">Used across architectural retail display uprights to eliminate imported aluminium extrusions.</div>
           </div>
         </div>
       </div>
 
-      <!-- CALCULATOR 04: Interactive Zero-Miss BOM & Costing Builder -->
+      <!-- CALCULATOR 04 -->
       <div id="panel-bomgen" class="calc-panel hidden rounded-xl border border-slate-700 bg-slate-900 p-6 sm:p-8 shadow-2xl">
         <div class="grid lg:grid-cols-12 gap-8">
           <div class="lg:col-span-7 space-y-4">
@@ -544,66 +420,29 @@
               <h3 class="font-display text-xl font-bold text-white">Interactive Zero-Miss BOM &amp; Costing Builder</h3>
               <button onclick="addBomRow()" class="px-3 py-1 rounded bg-teal-600 hover:bg-teal-500 text-white font-mono text-xs font-bold">+ ADD COMPONENT</button>
             </div>
-
             <div class="overflow-x-auto">
               <table class="w-full text-left font-mono text-xs">
-                <thead>
-                  <tr class="text-slate-400 border-b border-slate-800">
-                    <th class="py-2 pr-2">Component / Hardware</th>
-                    <th class="py-2 px-2 w-24">Qty</th>
-                    <th class="py-2 px-2 w-28">Rate (₹)</th>
-                    <th class="py-2 pl-2 text-right">Amount</th>
-                  </tr>
-                </thead>
+                <thead><tr class="text-slate-400 border-b border-slate-800"><th class="py-2 pr-2">Component / Hardware</th><th class="py-2 px-2 w-24">Qty</th><th class="py-2 px-2 w-28">Rate (₹)</th><th class="py-2 pl-2 text-right">Amount</th></tr></thead>
                 <tbody id="bomRowsBody" class="divide-y divide-slate-800/80">
-                  <tr>
-                    <td class="py-2 pr-2"><input type="text" value="CRCA 1.6mm V-Grooved Frame" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 px-2"><input type="number" value="18.5" step="0.5" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 px-2"><input type="number" value="72" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹1,332</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2 pr-2"><input type="text" value="Matt Black Powder Coating (Sq.Ft)" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 px-2"><input type="number" value="28" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 px-2"><input type="number" value="24" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹672</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2 pr-2"><input type="text" value="M8 Heavy Levellers + Fasteners Kit" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 px-2"><input type="number" value="1" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 px-2"><input type="number" value="185" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-                    <td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹185</td>
-                  </tr>
+                  <tr><td class="py-2 pr-2"><input type="text" value="CRCA 1.6mm V-Grooved Frame" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="18.5" step="0.5" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="72" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹1,332</td></tr>
+                  <tr><td class="py-2 pr-2"><input type="text" value="Matt Black Powder Coating (Sq.Ft)" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="28" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="24" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹672</td></tr>
+                  <tr><td class="py-2 pr-2"><input type="text" value="M8 Heavy Levellers + Fasteners Kit" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="1" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="185" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹185</td></tr>
                 </tbody>
               </table>
             </div>
-
             <div class="p-3.5 rounded bg-slate-950/90 border border-teal-500/30 text-xs text-slate-300">
               <strong class="text-teal-400 font-mono">HOW IT WORKS:</strong> Edit any quantity or unit rate above, or click <strong>+ Add Component</strong>. The engine sums Direct Material Cost, applies <strong>18% Fabrication &amp; Shop Overhead</strong>, and generates a clean itemized BOM summary.
             </div>
           </div>
-
           <div class="lg:col-span-5 bg-slate-950 rounded-lg border border-slate-800 p-5 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="font-mono text-xs text-amber-400 font-bold">LIVE BOM COST BREAKDOWN</span>
-                <button onclick="copyBomSummary()" id="copyBomBtn" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-amber-500 hover:text-slate-950 font-mono text-[11px] transition-colors">COPY BOM</button>
-              </div>
+              <div class="flex items-center justify-between mb-4"><span class="font-mono text-xs text-amber-400 font-bold">LIVE BOM COST BREAKDOWN</span><button onclick="copyBomSummary()" id="copyBomBtn" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-amber-500 hover:text-slate-950 font-mono text-[11px] transition-colors">COPY BOM</button></div>
               <div class="grid grid-cols-2 gap-3 mb-4">
-                <div class="p-3.5 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[10px] text-slate-400">DIRECT MATERIAL</div>
-                  <div id="bomMatTotal" class="font-display text-2xl font-bold text-white mt-0.5">₹2,189</div>
-                </div>
-                <div class="p-3.5 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[10px] text-slate-400">FAB &amp; OVERHEAD (18%)</div>
-                  <div id="bomOhTotal" class="font-display text-2xl font-bold text-amber-400 mt-0.5">₹394</div>
-                </div>
+                <div class="p-3.5 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[10px] text-slate-400">DIRECT MATERIAL</div><div id="bomMatTotal" class="font-display text-2xl font-bold text-white mt-0.5">₹2,189</div></div>
+                <div class="p-3.5 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[10px] text-slate-400">FAB &amp; OVERHEAD (18%)</div><div id="bomOhTotal" class="font-display text-2xl font-bold text-amber-400 mt-0.5">₹394</div></div>
               </div>
               <div class="p-4 rounded bg-slate-900 border border-teal-500/40 mb-4 flex items-center justify-between">
-                <div>
-                  <div class="font-mono text-[10px] text-teal-400 uppercase font-bold">TOTAL EX-FACTORY UNIT COST</div>
-                  <div class="text-[11px] text-slate-400">Includes raw material, hardware &amp; finish</div>
-                </div>
+                <div><div class="font-mono text-[10px] text-teal-400 uppercase font-bold">TOTAL EX-FACTORY UNIT COST</div><div class="text-[11px] text-slate-400">Includes raw material, hardware &amp; finish</div></div>
                 <div id="bomFactoryTotal" class="font-display text-3xl font-bold text-teal-400">₹2,583</div>
               </div>
               <pre id="bomSummaryPreview" class="font-mono text-[11px] text-slate-300 bg-slate-900 p-3 rounded border border-slate-800 overflow-x-auto whitespace-pre-wrap"></pre>
@@ -612,7 +451,7 @@
         </div>
       </div>
 
-      <!-- CALCULATOR 05: Export Container Stuffing Planner -->
+      <!-- CALCULATOR 05 -->
       <div id="panel-container" class="calc-panel hidden rounded-xl border border-slate-700 bg-slate-900 p-6 sm:p-8 shadow-2xl">
         <div class="grid lg:grid-cols-12 gap-8">
           <div class="lg:col-span-6 space-y-5">
@@ -620,70 +459,31 @@
               <h3 class="font-display text-xl font-bold text-white">Export Container Stuffing &amp; CBM Calculator</h3>
               <span class="font-mono text-[11px] text-teal-400">MIDDLE EAST / EU / USA</span>
             </div>
-
             <div class="grid grid-cols-3 gap-3">
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Box L (mm)</label>
-                <input id="ctnL" type="number" value="1250" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Box W (mm)</label>
-                <input id="ctnW" type="number" value="650" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Box H (mm)</label>
-                <input id="ctnH" type="number" value="220" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" />
-              </div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Box L (mm)</label><input id="ctnL" type="number" value="1250" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Box W (mm)</label><input id="ctnW" type="number" value="650" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Box H (mm)</label><input id="ctnH" type="number" value="220" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" /></div>
             </div>
-
             <div class="grid grid-cols-3 gap-3">
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Gross Wt (kg)</label>
-                <input id="ctnWt" type="number" value="24" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Order Cartons</label>
-                <input id="ctnQty" type="number" value="320" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" />
-              </div>
-              <div>
-                <label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Container Type</label>
-                <select id="ctnType" onchange="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm">
-                  <option value="67.5|26500">40ft High Cube (67.5 CBM)</option>
-                  <option value="33.2|21700">20ft Standard (33.2 CBM)</option>
-                </select>
-              </div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Gross Wt (kg)</label><input id="ctnWt" type="number" value="24" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Order Cartons</label><input id="ctnQty" type="number" value="320" oninput="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm" /></div>
+              <div><label class="block font-mono text-[11px] text-slate-400 uppercase mb-1">Container Type</label><select id="ctnType" onchange="calcContainer()" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-white font-mono text-sm"><option value="67.5|26500">40ft High Cube (67.5 CBM)</option><option value="33.2|21700">20ft Standard (33.2 CBM)</option></select></div>
             </div>
-
             <div class="p-4 rounded-lg bg-slate-950/90 border border-teal-500/30 text-xs text-slate-300">
               <strong class="text-teal-400 font-mono">HOW IT WORKS:</strong> Calculates single-carton volume (<code class="text-amber-300">L×W×H / 10⁹</code>) and applies an <strong>88% real-world stuffing factor</strong> (accounting for pallet/door clearances) to determine exact containers needed.
             </div>
           </div>
-
           <div class="lg:col-span-6 bg-slate-950 rounded-lg border border-slate-800 p-6 flex flex-col justify-between">
             <div>
               <div class="font-mono text-xs text-amber-400 uppercase font-bold mb-4">CONTAINER LOAD PLAN OUTPUT:</div>
               <div class="grid grid-cols-2 gap-4 mb-6">
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">TOTAL SHIPMENT CBM</div>
-                  <div id="outCtnCbm" class="font-display text-2xl font-bold text-white mt-1">57.20 m³</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">MAX CARTONS / CONTAINER</div>
-                  <div id="outCtnPerBox" class="font-display text-2xl font-bold text-teal-400 mt-1">332 Ctns</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">CONTAINERS REQUIRED</div>
-                  <div id="outCtnCount" class="font-display text-2xl font-bold text-amber-400 mt-1">1 × 40ft HQ</div>
-                </div>
-                <div class="p-4 rounded bg-slate-900 border border-slate-800">
-                  <div class="font-mono text-[11px] text-slate-400">TOTAL CARGO WEIGHT</div>
-                  <div id="outCtnWeight" class="font-display text-2xl font-bold text-white mt-1">7,680 kg</div>
-                </div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">TOTAL SHIPMENT CBM</div><div id="outCtnCbm" class="font-display text-2xl font-bold text-white mt-1">57.20 m³</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">MAX CARTONS / CONTAINER</div><div id="outCtnPerBox" class="font-display text-2xl font-bold text-teal-400 mt-1">332 Ctns</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">CONTAINERS REQUIRED</div><div id="outCtnCount" class="font-display text-2xl font-bold text-amber-400 mt-1">1 × 40ft HQ</div></div>
+                <div class="p-4 rounded bg-slate-900 border border-slate-800"><div class="font-mono text-[11px] text-slate-400">TOTAL CARGO WEIGHT</div><div id="outCtnWeight" class="font-display text-2xl font-bold text-white mt-1">7,680 kg</div></div>
               </div>
             </div>
-            <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-slate-300" id="outCtnStatus">
-              Volume Utilization: 84.7% | Weight Utilization: 29.0% (Volume-bound load)
-            </div>
+            <div class="p-4 rounded bg-slate-900/90 border border-slate-800 font-mono text-xs text-slate-300" id="outCtnStatus">Volume Utilization: 84.7% | Weight Utilization: 29.0% (Volume-bound load)</div>
           </div>
         </div>
       </div>
@@ -691,7 +491,7 @@
     </div>
   </section>
 
-  <!-- Featured Visual Case Studies (Now 6 Cards using all project & export visuals) -->
+  <!-- Featured Visual Case Studies -->
   <section id="projects" class="py-20 light-grid border-b border-slate-300 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
@@ -699,7 +499,6 @@
           <span class="font-mono text-xs text-amber-600 dark:text-amber-400 font-bold uppercase tracking-wider">02 // FLAGSHIP PROGRAMMES &amp; CASE STUDIES</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-950 dark:text-white mt-2">Engineered Products &amp; Global Retail Rollouts</h2>
         </div>
-
         <div class="flex flex-wrap gap-2 no-print" id="project-filters">
           <button data-filter="all" class="filter-btn px-4 py-2 rounded font-mono text-xs font-bold bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950">ALL PROGRAMMES (6)</button>
           <button data-filter="retail" class="filter-btn px-4 py-2 rounded font-mono text-xs font-medium bg-white text-slate-700 border border-slate-300 dark:bg-slate-900 dark:text-slate-300 dark:border-slate-700">RETAIL &amp; DISPLAY</button>
@@ -709,207 +508,128 @@
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7" id="project-grid">
-        
-        <!-- Card 1 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="retail sheetmetal">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
-              <img src="images/digital-display.png" alt="Commercial Interactive Kiosk & Display Enclosures" class="w-full h-full object-cover img-zoom" />
-              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">
-                COMMERCIAL KIOSK DFM
-              </div>
+              <img src="images/digital-display.png" loading="lazy" alt="Commercial Interactive Kiosk &amp; Display Enclosures" class="w-full h-full object-cover img-zoom" />
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">COMMERCIAL KIOSK DFM</div>
             </div>
             <div class="p-5">
               <div class="font-mono text-[11px] text-amber-600 dark:text-amber-400 font-semibold uppercase mb-1">Commercial Enclosures • India &amp; Export</div>
               <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-2.5">Freestanding Commercial Display Kiosks &amp; Frames</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Engineered powder-coated CRCA sheet-metal display kiosks from RFP bid response through batch dispatch, replacing imported aluminium profiles with V-grooved steel frames.
-              </p>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Engineered powder-coated CRCA sheet-metal display kiosks from RFP bid response through batch dispatch, replacing imported aluminium profiles with V-grooved steel frames.</p>
             </div>
           </div>
-          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-            <span class="font-mono text-[11px] text-slate-500">V-Groove • CRCA</span>
-            <button onclick="openModal('kiosk')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">
-              SPECS →
-            </button>
-          </div>
+          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between"><span class="font-mono text-[11px] text-slate-500">V-Groove • CRCA</span><button onclick="openModal('kiosk')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">SPECS →</button></div>
         </article>
 
-        <!-- Card 2 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="furniture">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
-              <img src="images/kitchen-module.png" alt="Spin Modular Furniture and Infinity Kitchen Module" class="w-full h-full object-cover img-zoom" />
-              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">
-                600+ SKUs SCALED
-              </div>
+              <img src="images/kitchen-module.png" loading="lazy" alt="Spin Modular Furniture and Infinity Kitchen Module" class="w-full h-full object-cover img-zoom" />
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">600+ SKUs SCALED</div>
             </div>
             <div class="p-5">
               <div class="font-mono text-[11px] text-amber-600 dark:text-amber-400 font-semibold uppercase mb-1">Spin (madewithspin.com) • Furniture</div>
               <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-2.5">Spin Furniture Range &amp; Infinity Kitchen Module</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Scaled the Spin catalogue to 600+ engineered items with drawings, multi-level BOMs, and signature modular lines including Infinity Kitchen Module, Nyx, Cora, and Cole.
-              </p>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Scaled the Spin catalogue to 600+ engineered items with drawings, multi-level BOMs, and signature modular lines including Infinity Kitchen Module, Nyx, Cora, and Cole.</p>
             </div>
           </div>
-          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-            <span class="font-mono text-[11px] text-slate-500">Solid Oak • Steel</span>
-            <button onclick="openModal('spin')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">
-              SPECS →
-            </button>
-          </div>
+          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between"><span class="font-mono text-[11px] text-slate-500">Solid Oak • Steel</span><button onclick="openModal('spin')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">SPECS →</button></div>
         </article>
 
-        <!-- Card 3 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="retail">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
-              <img src="images/retail-store.png" alt="International Retail Flagships Vendome Mall and Yas Mall" class="w-full h-full object-cover img-zoom" />
-              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">
-                QATAR • UAE • INDIA
-              </div>
+              <img src="images/retail-store.png" loading="lazy" alt="International Retail Flagships Vendome Mall and Yas Mall" class="w-full h-full object-cover img-zoom" />
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">QATAR • UAE • INDIA</div>
             </div>
             <div class="p-5">
               <div class="font-mono text-[11px] text-amber-600 dark:text-amber-400 font-semibold uppercase mb-1">SSS, Dropkick, Adidas, Puma &amp; Borosil</div>
               <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-2.5">International Mall Packages &amp; Flagship Stores</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Delivered turnkey retail fixture packages for Vendome Mall (Qatar), Yas Mall (UAE), Babyshop (Dubai), Borosil (2025), and Sportsyard (2024).
-              </p>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Delivered turnkey retail fixture packages for Vendome Mall (Qatar), Yas Mall (UAE), Babyshop (Dubai), Borosil (2025), and Sportsyard (2024).</p>
             </div>
           </div>
-          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-            <span class="font-mono text-[11px] text-slate-500">Turnkey Shopfitting</span>
-            <button onclick="openModal('retail')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">
-              SPECS →
-            </button>
-          </div>
+          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between"><span class="font-mono text-[11px] text-slate-500">Turnkey Shopfitting</span><button onclick="openModal('retail')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">SPECS →</button></div>
         </article>
 
-        <!-- Card 4 -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="sheetmetal">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
-              <img src="images/sheet-metal.png" alt="Precision Sheet Metal DFM & Custom Extrusions" class="w-full h-full object-cover img-zoom" />
-              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">
-                CUSTOM HARDWARE R&amp;D
-              </div>
+              <img src="images/sheet-metal.png" loading="lazy" alt="Precision Sheet Metal DFM &amp; Custom Extrusions" class="w-full h-full object-cover img-zoom" />
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">CUSTOM HARDWARE R&amp;D</div>
             </div>
             <div class="p-5">
               <div class="font-mono text-[11px] text-amber-600 dark:text-amber-400 font-semibold uppercase mb-1">Extrusions &amp; Die-Cast Development</div>
               <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-2.5">Modular Fixture Systems &amp; Proprietary Hardware</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Developed custom aluminium extrusions, die-cast parts, and interlocking sheet-metal systems with vendors—replacing costly bought-out fittings with in-house fabricated parts.
-              </p>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Developed custom aluminium extrusions, die-cast parts, and interlocking sheet-metal systems with vendors—replacing costly bought-out fittings with in-house fabricated parts.</p>
             </div>
           </div>
-          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-            <span class="font-mono text-[11px] text-slate-500">Die-Cast • Extrusions</span>
-            <button onclick="openModal('hardware')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">
-              SPECS →
-            </button>
-          </div>
+          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between"><span class="font-mono text-[11px] text-slate-500">Die-Cast • Extrusions</span><button onclick="openModal('hardware')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">SPECS →</button></div>
         </article>
 
-        <!-- Card 5 (NEW IMAGE: export-logistics.png) -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="furniture retail">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
-              <img src="images/export-logistics.png" alt="Flat-pack modular furniture, custom extrusions, and export container stuffing" class="w-full h-full object-cover img-zoom" />
-              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-teal-400 font-mono text-[10px] font-bold">
-                FLAT-PACK &amp; EXPORT
-              </div>
+              <img src="images/export-logistics.png" loading="lazy" alt="Flat-pack modular furniture, custom extrusions, and export container stuffing" class="w-full h-full object-cover img-zoom" />
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-teal-400 font-mono text-[10px] font-bold">FLAT-PACK &amp; EXPORT</div>
             </div>
             <div class="p-5">
               <div class="font-mono text-[11px] text-amber-600 dark:text-amber-400 font-semibold uppercase mb-1">Middle East, Europe &amp; USA Logistics</div>
               <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-2.5">Flat-Pack Engineering &amp; Container Stuffing Plans</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Engineered knock-down packaging, site-wise hardware kitting, and 20ft/40ft HQ container stuffing plans maximising volume utilization across international retail shipments.
-              </p>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Engineered knock-down packaging, site-wise hardware kitting, and 20ft/40ft HQ container stuffing plans maximising volume utilization across international retail shipments.</p>
             </div>
           </div>
-          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-            <span class="font-mono text-[11px] text-slate-500">40ft HQ • Site Kitting</span>
-            <button onclick="openModal('export')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">
-              SPECS →
-            </button>
-          </div>
+          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between"><span class="font-mono text-[11px] text-slate-500">40ft HQ • Site Kitting</span><button onclick="openModal('export')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">SPECS →</button></div>
         </article>
 
-        <!-- Card 6 (Uses images/cad-assembly.png) -->
         <article class="eng-card rounded-lg overflow-hidden bg-white dark:bg-panel border border-slate-300 dark:border-slate-800 flex flex-col justify-between project-item" data-category="sheetmetal">
           <div>
             <div class="relative overflow-hidden aspect-[4/3] bg-slate-900 border-b border-slate-300 dark:border-slate-800">
-              <img src="images/cad-assembly.png" alt="Exploded 3D CAD Engineering Assembly Render" class="w-full h-full object-cover img-zoom" />
-              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">
-                SOLIDWORKS DFM
-              </div>
+              <img src="images/cad-assembly.png" loading="lazy" alt="Exploded 3D CAD Engineering Assembly Render" class="w-full h-full object-cover img-zoom" />
+              <div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-slate-950/90 text-amber-400 font-mono text-[10px] font-bold">SOLIDWORKS DFM</div>
             </div>
             <div class="p-5">
               <div class="font-mono text-[11px] text-amber-600 dark:text-amber-400 font-semibold uppercase mb-1">Standardised Drafting &amp; Assembly Guides</div>
               <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-2.5">3D-to-Shopfloor Documentation &amp; Illustrated Guides</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Established company-wide SolidWorks drafting standards, welder-friendly weld callouts, and illustrated pictorial assembly guides that cut shop-floor and site installation errors.
-              </p>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Established company-wide SolidWorks drafting standards, welder-friendly weld callouts, and illustrated pictorial assembly guides that cut shop-floor and site installation errors.</p>
             </div>
           </div>
-          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-            <span class="font-mono text-[11px] text-slate-500">TOL: ±0.2 mm • BOMs</span>
-            <button onclick="openModal('dfm')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">
-              SPECS →
-            </button>
-          </div>
+          <div class="px-5 pb-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between"><span class="font-mono text-[11px] text-slate-500">TOL: ±0.2 mm • BOMs</span><button onclick="openModal('dfm')" class="px-3 py-1.5 rounded bg-slate-900 dark:bg-slate-800 text-white font-mono text-[11px] font-semibold hover:bg-amber-600 transition-colors">SPECS →</button></div>
         </article>
-
       </div>
     </div>
   </section>
 
-  <!-- INTERACTIVE MODULE 2: Two-Plant Manufacturing & Shopfloor Gallery (Uses laser-cutting.png, panel-bending.png, powder-coating.png) -->
+  <!-- INTERACTIVE MODULE 2: Shopfloor Command -->
   <section id="factory" class="py-20 bg-white dark:bg-panel border-b border-slate-300 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-12">
         <span class="font-mono text-xs text-amber-600 dark:text-amber-400 font-bold uppercase tracking-wider">03 // MULTI-PLANT DFM &amp; SHOPFLOOR COMMAND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-950 dark:text-white mt-2">In-House Manufacturing Capabilities (Greater Noida &amp; Bhopal)</h2>
-        <p class="text-slate-600 dark:text-slate-300 mt-2 max-w-3xl text-sm sm:text-base">
-          Click any manufacturing cell below to inspect the DFM standards, tooling tolerances, and automated shop-floor outputs maintained across our plants.
-        </p>
+        <p class="text-slate-600 dark:text-slate-300 mt-2 max-w-3xl text-sm sm:text-base">Click any manufacturing cell below to inspect the DFM standards, tooling tolerances, and automated shop-floor outputs maintained across our plants.</p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6" id="machineGrid">
-        <!-- Cell 1: Laser Cutting -->
         <button onclick="showMachine('salvagnini')" class="machine-card text-left rounded-xl overflow-hidden bg-slate-50 dark:bg-slate-900 border-2 border-amber-500 shadow-lg transition-all flex flex-col">
           <div class="aspect-[4/3] w-full overflow-hidden bg-slate-950 border-b border-slate-300 dark:border-slate-800">
-            <img src="images/laser-cutting.png" alt="CNC Fiber Laser Cutting Machine" class="w-full h-full object-cover" />
+            <img src="images/laser-cutting.png" loading="lazy" alt="CNC Fiber Laser Cutting Machine" class="w-full h-full object-cover" />
           </div>
-          <div class="p-5">
-            <div class="font-mono text-xs text-amber-600 dark:text-amber-400 font-bold">CELL 01 // FIBER LASER</div>
-            <h3 class="font-display text-lg font-bold mt-1">Salvagnini &amp; CNC Fiber Laser Cutting</h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Automated flat-blank DXF nesting, piercing slots &amp; scrap optimization.</p>
-          </div>
+          <div class="p-5"><div class="font-mono text-xs text-amber-600 dark:text-amber-400 font-bold">CELL 01 // FIBER LASER</div><h3 class="font-display text-lg font-bold mt-1">Salvagnini &amp; CNC Fiber Laser Cutting</h3><p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Automated flat-blank DXF nesting, piercing slots &amp; scrap optimization.</p></div>
         </button>
 
-        <!-- Cell 2: Panel Bending with Operator -->
         <button onclick="showMachine('vgroove')" class="machine-card text-left rounded-xl overflow-hidden bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-800 hover:border-amber-500 transition-all flex flex-col">
           <div class="aspect-[4/3] w-full overflow-hidden bg-slate-950 border-b border-slate-300 dark:border-slate-800">
-            <img src="images/panel-bending.png" alt="CNC Press Brake Operator Folding Sheet Metal Enclosure" class="w-full h-full object-cover" />
+            <img src="images/panel-bending.png" loading="lazy" alt="CNC Press Brake Operator Folding Sheet Metal Enclosure" class="w-full h-full object-cover" />
           </div>
-          <div class="p-5">
-            <div class="font-mono text-xs text-teal-600 dark:text-teal-400 font-bold">CELL 02 // BENDING &amp; V-GROOVE</div>
-            <h3 class="font-display text-lg font-bold mt-1">CNC Press Brake, Panel Bending &amp; V-Grooving</h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Calibrated K-factors and zero-radius sharp architectural bends.</p>
-          </div>
+          <div class="p-5"><div class="font-mono text-xs text-teal-600 dark:text-teal-400 font-bold">CELL 02 // BENDING &amp; V-GROOVE</div><h3 class="font-display text-lg font-bold mt-1">CNC Press Brake, Panel Bending &amp; V-Grooving</h3><p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Calibrated K-factors and zero-radius sharp architectural bends.</p></div>
         </button>
 
-        <!-- Cell 3: TIG Welding & Powder Coating -->
         <button onclick="showMachine('welding')" class="machine-card text-left rounded-xl overflow-hidden bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-800 hover:border-amber-500 transition-all flex flex-col">
           <div class="aspect-[4/3] w-full overflow-hidden bg-slate-950 border-b border-slate-300 dark:border-slate-800">
-            <img src="images/powder-coating.png" alt="Senior Factory Welder TIG Welding Steel Frame" class="w-full h-full object-cover" />
+            <img src="images/powder-coating.png" loading="lazy" alt="Senior Factory Welder TIG Welding Steel Frame" class="w-full h-full object-cover" />
           </div>
-          <div class="p-5">
-            <div class="font-mono text-xs text-teal-600 dark:text-teal-400 font-bold">CELL 03 // WELDING &amp; FINISHING</div>
-            <h3 class="font-display text-lg font-bold mt-1">TIG / Laser Welding &amp; Powder Coating</h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Welder-friendly shop callouts &amp; automated Sq.Ft surface area.</p>
-          </div>
+          <div class="p-5"><div class="font-mono text-xs text-teal-600 dark:text-teal-400 font-bold">CELL 03 // WELDING &amp; FINISHING</div><h3 class="font-display text-lg font-bold mt-1">TIG / Laser Welding &amp; Powder Coating</h3><p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Welder-friendly shop callouts &amp; automated Sq.Ft surface area.</p></div>
         </button>
       </div>
 
@@ -917,9 +637,7 @@
         <div>
           <div id="machineTag" class="font-mono text-xs text-amber-400 uppercase font-bold">ACTIVE CELL: SALVAGNINI &amp; CNC FIBER LASER CUTTING</div>
           <h4 id="machineTitle" class="font-display text-xl font-bold mt-1">High-Speed Precision Sheet Metal Blank Generation</h4>
-          <p id="machineDetail" class="text-sm text-slate-300 mt-2 max-w-3xl leading-relaxed">
-            Engineered SolidWorks sheet-metal templates calibrated to laser kerf and nesting clearances. Automated scripts extract flat-pattern DXFs and tube IGS files directly from STEP assemblies with zero manual redrawing.
-          </p>
+          <p id="machineDetail" class="text-sm text-slate-300 mt-2 max-w-3xl leading-relaxed">Engineered SolidWorks sheet-metal templates calibrated to laser kerf and nesting clearances. Automated scripts extract flat-pattern DXFs and tube IGS files directly from STEP assemblies with zero manual redrawing.</p>
         </div>
         <div class="shrink-0 px-4 py-3 rounded bg-slate-950 border border-slate-700 font-mono text-xs">
           <div class="text-slate-400">OUTPUT FORMATS:</div>
@@ -935,177 +653,74 @@
       <div class="mb-12">
         <span class="font-mono text-xs text-teal-600 dark:text-teal-400 font-bold uppercase tracking-wider">04 // COMPANY-WIDE BOM REBUILD &amp; VALUE ENGINEERING</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-950 dark:text-white mt-2">Interactive BOM Audit &amp; Cost Savings Simulator</h2>
-        <p class="text-slate-600 dark:text-slate-300 mt-2 max-w-3xl text-sm sm:text-base">
-          Adjust the sliders below to see how rebuilding BOMs directly from CAD drawings—capturing every screw, magnet, and leveller while reusing surplus factory stock—impacts batch margins.
-        </p>
+        <p class="text-slate-600 dark:text-slate-300 mt-2 max-w-3xl text-sm sm:text-base">Adjust the sliders below to see how rebuilding BOMs directly from CAD drawings—capturing every screw, magnet, and leveller while reusing surplus factory stock—impacts batch margins.</p>
       </div>
 
       <div class="grid lg:grid-cols-12 gap-8 items-center rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-lg">
         <div class="lg:col-span-5 space-y-6">
-          <div>
-            <div class="flex justify-between font-mono text-xs font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
-              <label for="batchSlider">1. Production Batch Size:</label>
-              <span id="batchQtyLabel" class="text-amber-600 dark:text-amber-400">300 Units</span>
-            </div>
-            <input id="batchSlider" type="range" min="50" max="600" step="25" value="300" oninput="updateBomCalc()" class="w-full accent-amber-500 cursor-pointer" />
-          </div>
-
-          <div>
-            <div class="flex justify-between font-mono text-xs font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
-              <label for="unitCostSlider">2. Avg. Fixture Cost (₹):</label>
-              <span id="unitCostLabel" class="text-amber-600 dark:text-amber-400">₹14,500 / unit</span>
-            </div>
-            <input id="unitCostSlider" type="range" min="4000" max="35000" step="500" value="14500" oninput="updateBomCalc()" class="w-full accent-amber-500 cursor-pointer" />
-          </div>
-
-          <div>
-            <div class="flex justify-between font-mono text-xs font-bold uppercase text-slate-700 dark:text-slate-300 mb-2">
-              <label for="stockReuseSlider">3. Free Stock + DFM Savings %:</label>
-              <span id="stockReuseLabel" class="text-teal-600 dark:text-teal-400">12.0%</span>
-            </div>
-            <input id="stockReuseSlider" type="range" min="4" max="22" step="1" value="12" oninput="updateBomCalc()" class="w-full accent-teal-500 cursor-pointer" />
-          </div>
-
-          <div class="p-4 rounded bg-amber-500/10 border border-amber-500/30 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-            <strong class="text-amber-700 dark:text-amber-400">How It Works:</strong> <code class="font-mono">Net Savings = Batch × Unit Cost × (DFM + Free Stock %)</code>, while hardware audit reconciles ~22 fasteners/unit previously missed in legacy BOMs.
-          </div>
+          <div><div class="flex justify-between font-mono text-xs font-bold uppercase text-slate-700 dark:text-slate-300 mb-2"><label for="batchSlider">1. Production Batch Size:</label><span id="batchQtyLabel" class="text-amber-600 dark:text-amber-400">300 Units</span></div><input id="batchSlider" type="range" min="50" max="600" step="25" value="300" oninput="updateBomCalc()" class="w-full accent-amber-500 cursor-pointer" /></div>
+          <div><div class="flex justify-between font-mono text-xs font-bold uppercase text-slate-700 dark:text-slate-300 mb-2"><label for="unitCostSlider">2. Avg. Fixture Cost (₹):</label><span id="unitCostLabel" class="text-amber-600 dark:text-amber-400">₹14,500 / unit</span></div><input id="unitCostSlider" type="range" min="4000" max="35000" step="500" value="14500" oninput="updateBomCalc()" class="w-full accent-amber-500 cursor-pointer" /></div>
+          <div><div class="flex justify-between font-mono text-xs font-bold uppercase text-slate-700 dark:text-slate-300 mb-2"><label for="stockReuseSlider">3. Free Stock + DFM Savings %:</label><span id="stockReuseLabel" class="text-teal-600 dark:text-teal-400">12.0%</span></div><input id="stockReuseSlider" type="range" min="4" max="22" step="1" value="12" oninput="updateBomCalc()" class="w-full accent-teal-500 cursor-pointer" /></div>
+          <div class="p-4 rounded bg-amber-500/10 border border-amber-500/30 text-xs text-slate-700 dark:text-slate-300 leading-relaxed"><strong class="text-amber-700 dark:text-amber-400">How It Works:</strong> <code class="font-mono">Net Savings = Batch × Unit Cost × (DFM + Free Stock %)</code>, while hardware audit reconciles ~22 fasteners/unit previously missed in legacy BOMs.</div>
         </div>
-
         <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
-          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800">
-            <div class="font-mono text-xs text-slate-500 uppercase">TOTAL BATCH VALUE</div>
-            <div id="bomBatchTotal" class="font-display text-3xl font-bold text-slate-950 dark:text-white mt-1">₹43,50,000</div>
-            <p class="text-xs text-slate-500 mt-1.5">Reconciled against live inventory &amp; material rates.</p>
-          </div>
-
-          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800">
-            <div class="font-mono text-xs text-slate-500 uppercase">EST. DFM &amp; FREE STOCK SAVINGS</div>
-            <div id="bomSavingsStat" class="font-display text-3xl font-bold text-teal-600 dark:text-teal-400 mt-1">₹5,22,000</div>
-            <p class="text-xs text-slate-500 mt-1.5">Saved via V-grooving &amp; surplus plant inventory.</p>
-          </div>
-
-          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800">
-            <div class="font-mono text-xs text-slate-500 uppercase">SMALL HARDWARE CAPTURED</div>
-            <div id="bomHardwareStat" class="font-display text-3xl font-bold text-amber-600 dark:text-amber-400 mt-1">6,600 Pcs</div>
-            <p class="text-xs text-slate-500 mt-1.5">Screws, magnets, bushes &amp; levellers reconciled.</p>
-          </div>
-
-          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800">
-            <div class="font-mono text-xs text-slate-500 uppercase">ENGINEERING HOURS SAVED</div>
-            <div id="bomTimeStat" class="font-display text-3xl font-bold text-slate-950 dark:text-white mt-1">~42 Hrs</div>
-            <p class="text-xs text-slate-500 mt-1.5">Via automated BOM, DXF &amp; costing workflows.</p>
-          </div>
+          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800"><div class="font-mono text-xs text-slate-500 uppercase">TOTAL BATCH VALUE</div><div id="bomBatchTotal" class="font-display text-3xl font-bold text-slate-950 dark:text-white mt-1">₹43,50,000</div><p class="text-xs text-slate-500 mt-1.5">Reconciled against live inventory &amp; material rates.</p></div>
+          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800"><div class="font-mono text-xs text-slate-500 uppercase">EST. DFM &amp; FREE STOCK SAVINGS</div><div id="bomSavingsStat" class="font-display text-3xl font-bold text-teal-600 dark:text-teal-400 mt-1">₹5,22,000</div><p class="text-xs text-slate-500 mt-1.5">Saved via V-grooving &amp; surplus plant inventory.</p></div>
+          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800"><div class="font-mono text-xs text-slate-500 uppercase">SMALL HARDWARE CAPTURED</div><div id="bomHardwareStat" class="font-display text-3xl font-bold text-amber-600 dark:text-amber-400 mt-1">6,600 Pcs</div><p class="text-xs text-slate-500 mt-1.5">Screws, magnets, bushes &amp; levellers reconciled.</p></div>
+          <div class="p-5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800"><div class="font-mono text-xs text-slate-500 uppercase">ENGINEERING HOURS SAVED</div><div id="bomTimeStat" class="font-display text-3xl font-bold text-slate-950 dark:text-white mt-1">~42 Hrs</div><p class="text-xs text-slate-500 mt-1.5">Via automated BOM, DXF &amp; costing workflows.</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PUBLISHED BOOKS SHOWCASE (All 4 Books with Direct Amazon Links) -->
+  <!-- PUBLISHED BOOKS SHOWCASE (Clean Canonical Amazon Links) -->
   <section id="books" class="py-20 bg-slate-950 text-white border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
         <div>
           <span class="font-mono text-xs text-amber-400 font-bold uppercase tracking-wider">05 // PUBLISHED AUTHOR ON AMAZON</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Books Written by Vishwajeet Pathak</h2>
-          <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
-            Click any book title below to view it directly on Amazon India—spanning practical AI workflows for manufacturing &amp; business, narrative world history, and Indian heritage stories.
-          </p>
+          <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">Click any book title below to view it directly on Amazon India—spanning practical AI workflows for manufacturing &amp; business, narrative world history, and Indian heritage stories.</p>
         </div>
-        <div class="font-mono text-xs px-3.5 py-2 rounded bg-slate-900 border border-amber-500/40 text-amber-300">
-          4 PUBLISHED TITLES // KINDLE &amp; PAPERBACK
-        </div>
+        <div class="font-mono text-xs px-3.5 py-2 rounded bg-slate-900 border border-amber-500/40 text-amber-300">4 PUBLISHED TITLES // KINDLE &amp; PAPERBACK</div>
       </div>
 
       <div class="grid md:grid-cols-2 gap-6">
-        
-        <!-- Book 1 -->
         <div class="rounded-xl p-6 bg-slate-900 border border-slate-800 hover:border-amber-500 transition-all flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-amber-500/20 text-amber-300">BOOK 01 // GEOPOLITICS &amp; HISTORY</span>
-              <span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span>
-            </div>
-            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3">
-              <a href="https://www.amazon.in/Long-Shadow-Narrative-Israeli-Palestinian-Conflict-ebook/dp/B0F9VQX19M/ref=sr_1_3?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet%2Bpathak&qid=1796004985&sprefix=vishwajeet%2Bpathak%2Caps%2C748&sr=8-3&th=1" target="_blank" rel="noopener noreferrer" class="text-white hover:text-amber-400 underline decoration-amber-500/50 underline-offset-4 transition-colors">
-                The Long Shadow: A Narrative History of the Israeli-Palestinian Conflict
-              </a>
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
-              A clear, accessible narrative tracing the historical roots, turning points, and enduring human impact of one of the modern world’s defining conflicts.
-            </p>
+            <div class="flex items-center justify-between mb-3"><span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-amber-500/20 text-amber-300">BOOK 01 // GEOPOLITICS &amp; HISTORY</span><span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span></div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3"><a href="https://www.amazon.in/dp/B0F9VQX19M" target="_blank" rel="noopener noreferrer" class="text-white hover:text-amber-400 underline decoration-amber-500/50 underline-offset-4 transition-colors">The Long Shadow: A Narrative History of the Israeli-Palestinian Conflict</a></h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">A clear, accessible narrative tracing the historical roots, turning points, and enduring human impact of one of the modern world’s defining conflicts.</p>
           </div>
-          <a href="https://www.amazon.in/Long-Shadow-Narrative-Israeli-Palestinian-Conflict-ebook/dp/B0F9VQX19M/ref=sr_1_3?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet%2Bpathak&qid=1796004985&sprefix=vishwajeet%2Bpathak%2Caps%2C748&sr=8-3&th=1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-amber-400 font-mono text-xs text-amber-400 font-bold transition-colors">
-            <span>VIEW ON AMAZON.IN</span>
-            <span>↗</span>
-          </a>
+          <a href="https://www.amazon.in/dp/B0F9VQX19M" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-amber-400 font-mono text-xs text-amber-400 font-bold transition-colors"><span>VIEW ON AMAZON.IN</span><span>↗</span></a>
         </div>
 
-        <!-- Book 2 -->
         <div class="rounded-xl p-6 bg-slate-900 border border-teal-500/40 hover:border-teal-400 transition-all flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-teal-500/20 text-teal-300">BOOK 02 // AI &amp; FURNITURE INDUSTRY</span>
-              <span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span>
-            </div>
-            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3">
-              <a href="https://www.amazon.in/Simple-Guide-Practical-Creativity-Hands-ebook/dp/B0F9SXDW83/ref=sr_1_4?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet+pathak&qid=1796004985&sprefix=vishwajeet+pathak%2Caps%2C748&sr=8-4" target="_blank" rel="noopener noreferrer" class="text-white hover:text-teal-300 underline decoration-teal-400/50 underline-offset-4 transition-colors">
-                The Simple Guide to AI: Practical Uses for Creativity &amp; Business: Featuring Hands-On Examples from the Furniture Industry
-              </a>
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
-              A practical handbook showing professionals how to apply generative AI for creativity, business productivity, costing, and real-world furniture design workflows.
-            </p>
+            <div class="flex items-center justify-between mb-3"><span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-teal-500/20 text-teal-300">BOOK 02 // AI &amp; FURNITURE INDUSTRY</span><span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span></div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3"><a href="https://www.amazon.in/dp/B0F9SXDW83" target="_blank" rel="noopener noreferrer" class="text-white hover:text-teal-300 underline decoration-teal-400/50 underline-offset-4 transition-colors">The Simple Guide to AI: Practical Uses for Creativity &amp; Business: Featuring Hands-On Examples from the Furniture Industry</a></h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">A practical handbook showing professionals how to apply generative AI for creativity, business productivity, costing, and real-world furniture design workflows.</p>
           </div>
-          <a href="https://www.amazon.in/Simple-Guide-Practical-Creativity-Hands-ebook/dp/B0F9SXDW83/ref=sr_1_4?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet+pathak&qid=1796004985&sprefix=vishwajeet+pathak%2Caps%2C748&sr=8-4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-teal-400 font-mono text-xs text-teal-300 font-bold transition-colors">
-            <span>VIEW ON AMAZON.IN</span>
-            <span>↗</span>
-          </a>
+          <a href="https://www.amazon.in/dp/B0F9SXDW83" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-teal-400 font-mono text-xs text-teal-300 font-bold transition-colors"><span>VIEW ON AMAZON.IN</span><span>↗</span></a>
         </div>
 
-        <!-- Book 3 -->
         <div class="rounded-xl p-6 bg-slate-900 border border-slate-800 hover:border-amber-500 transition-all flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-amber-500/20 text-amber-300">BOOK 03 // SOUTH ASIAN HISTORY</span>
-              <span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span>
-            </div>
-            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3">
-              <a href="https://www.amazon.in/Lions-Chronicle-Narrative-History-Lanka-ebook/dp/B0F9W95K9V/ref=sr_1_5?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet%2Bpathak&qid=1796004985&sprefix=vishwajeet%2Bpathak%2Caps%2C748&sr=8-5&th=1" target="_blank" rel="noopener noreferrer" class="text-white hover:text-amber-400 underline decoration-amber-500/50 underline-offset-4 transition-colors">
-                The Lion's Chronicle: A Narrative History of Sri Lanka
-              </a>
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
-              An engaging narrative journey across Sri Lanka’s ancient kingdoms, colonial encounters, post-independence evolution, and modern resilience.
-            </p>
+            <div class="flex items-center justify-between mb-3"><span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-amber-500/20 text-amber-300">BOOK 03 // SOUTH ASIAN HISTORY</span><span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span></div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3"><a href="https://www.amazon.in/dp/B0F9W95K9V" target="_blank" rel="noopener noreferrer" class="text-white hover:text-amber-400 underline decoration-amber-500/50 underline-offset-4 transition-colors">The Lion's Chronicle: A Narrative History of Sri Lanka</a></h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">An engaging narrative journey across Sri Lanka’s ancient kingdoms, colonial encounters, post-independence evolution, and modern resilience.</p>
           </div>
-          <a href="https://www.amazon.in/Lions-Chronicle-Narrative-History-Lanka-ebook/dp/B0F9W95K9V/ref=sr_1_5?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet%2Bpathak&qid=1796004985&sprefix=vishwajeet%2Bpathak%2Caps%2C748&sr=8-5&th=1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-amber-400 font-mono text-xs text-amber-400 font-bold transition-colors">
-            <span>VIEW ON AMAZON.IN</span>
-            <span>↗</span>
-          </a>
+          <a href="https://www.amazon.in/dp/B0F9W95K9V" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-amber-400 font-mono text-xs text-amber-400 font-bold transition-colors"><span>VIEW ON AMAZON.IN</span><span>↗</span></a>
         </div>
 
-        <!-- Book 4 -->
         <div class="rounded-xl p-6 bg-slate-900 border border-slate-800 hover:border-teal-400 transition-all flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-teal-500/20 text-teal-300">BOOK 04 // INDIAN HERITAGE &amp; YOUNG READERS</span>
-              <span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span>
-            </div>
-            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3">
-              <a href="https://www.amazon.in/Small-Stories-Bharat-Forgotten-Ancient-ebook/dp/B0F9VDC76X/ref=sr_1_6?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet+pathak&qid=1796004985&sprefix=vishwajeet+pathak%2Caps%2C748&sr=8-6" target="_blank" rel="noopener noreferrer" class="text-white hover:text-teal-300 underline decoration-teal-400/50 underline-offset-4 transition-colors">
-                Small Stories of Bharat: Forgotten tales from Ancient India for young hearts
-              </a>
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
-              A collection of timeless, forgotten stories from ancient India retold with warmth and clarity to inspire curiosity and values in young readers.
-            </p>
+            <div class="flex items-center justify-between mb-3"><span class="font-mono text-[10px] font-bold px-2.5 py-0.5 rounded bg-teal-500/20 text-teal-300">BOOK 04 // INDIAN HERITAGE &amp; YOUNG READERS</span><span class="font-mono text-[11px] text-slate-400">AMAZON KINDLE</span></div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug mb-3"><a href="https://www.amazon.in/dp/B0F9VDC76X" target="_blank" rel="noopener noreferrer" class="text-white hover:text-teal-300 underline decoration-teal-400/50 underline-offset-4 transition-colors">Small Stories of Bharat: Forgotten tales from Ancient India for young hearts</a></h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">A collection of timeless, forgotten stories from ancient India retold with warmth and clarity to inspire curiosity and values in young readers.</p>
           </div>
-          <a href="https://www.amazon.in/Small-Stories-Bharat-Forgotten-Ancient-ebook/dp/B0F9VDC76X/ref=sr_1_6?crid=2P5OMEDTCV0Z4&dib=eyJ2IjoiMSJ9.wlggsGAaHopqibqzhchBVxJXPsMyEWqcddZOnlVCHSbVvoxaQqpYzu9AQbfmmUyW4dv4ow1qsPDIMa89Gyer0HfklHJlEQImpjh_9Nn_Kc4.gss23Y-pXE26h346sGVuSH6pkJkOSti6D_bJpy0JJZw&dib_tag=se&keywords=vishwajeet+pathak&qid=1796004985&sprefix=vishwajeet+pathak%2Caps%2C748&sr=8-6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-teal-400 font-mono text-xs text-teal-300 font-bold transition-colors">
-            <span>VIEW ON AMAZON.IN</span>
-            <span>↗</span>
-          </a>
+          <a href="https://www.amazon.in/dp/B0F9VDC76X" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-teal-400 font-mono text-xs text-teal-300 font-bold transition-colors"><span>VIEW ON AMAZON.IN</span><span>↗</span></a>
         </div>
-
       </div>
     </div>
   </section>
@@ -1127,12 +742,7 @@
         <div class="overflow-x-auto max-h-[460px] overflow-y-auto">
           <table class="w-full text-left border-collapse text-sm" id="archiveTable">
             <thead class="sticky top-0 bg-slate-900 text-white font-mono text-xs uppercase z-10">
-              <tr>
-                <th class="py-3.5 px-5">Year</th>
-                <th class="py-3.5 px-5">Client / Programme</th>
-                <th class="py-3.5 px-5">Location</th>
-                <th class="py-3.5 px-5">Contribution &amp; Engineering Scope</th>
-              </tr>
+              <tr><th class="py-3.5 px-5">Year</th><th class="py-3.5 px-5">Client / Programme</th><th class="py-3.5 px-5">Location</th><th class="py-3.5 px-5">Contribution &amp; Engineering Scope</th></tr>
             </thead>
             <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-950">
               <tr><td class="py-3 px-5 font-mono text-xs font-bold text-amber-600 dark:text-amber-400">2026</td><td class="py-3 px-5 font-semibold">Burger King India</td><td class="py-3 px-5 text-slate-500">India</td><td class="py-3 px-5">Prepared restaurant rollout fixture costing and BOQ linked to live item master</td></tr>
@@ -1161,7 +771,7 @@
     </div>
   </section>
 
-  <!-- Career Leadership Timeline (Shark Shopfits mentioned ONLY here in Experience) -->
+  <!-- Career Leadership Timeline -->
   <section id="experience" class="py-20 light-grid border-b border-slate-300 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-12">
@@ -1172,10 +782,7 @@
       <div class="space-y-6">
         <div class="eng-card p-6 sm:p-8 rounded-lg bg-white dark:bg-panel border-l-4 border-l-amber-500 border border-slate-300 dark:border-slate-800">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200 dark:border-slate-800">
-            <div>
-              <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white">Asst. General Manager – Design</h3>
-              <p class="text-sm font-semibold text-amber-600 dark:text-amber-400">Shark Shopfits Pvt. Ltd. • Greater Noida &amp; Bhopal Factories</p>
-            </div>
+            <div><h3 class="font-display text-xl font-bold text-slate-950 dark:text-white">Asst. General Manager – Design</h3><p class="text-sm font-semibold text-amber-600 dark:text-amber-400">Shark Shopfits Pvt. Ltd. • Greater Noida &amp; Bhopal Factories</p></div>
             <span class="font-mono text-xs px-3 py-1 rounded bg-slate-900 text-amber-400 self-start">AUG 2026 – PRESENT</span>
           </div>
           <ul class="grid md:grid-cols-2 gap-3 text-sm text-slate-700 dark:text-slate-300 list-disc pl-5">
@@ -1188,10 +795,7 @@
 
         <div class="eng-card p-6 sm:p-8 rounded-lg bg-white dark:bg-panel border-l-4 border-l-teal-500 border border-slate-300 dark:border-slate-800">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200 dark:border-slate-800">
-            <div>
-              <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white">Manager – Planning &amp; Development</h3>
-              <p class="text-sm font-semibold text-teal-600 dark:text-teal-400">Shark Shopfits Pvt. Ltd. • Greater Noida</p>
-            </div>
+            <div><h3 class="font-display text-xl font-bold text-slate-950 dark:text-white">Manager – Planning &amp; Development</h3><p class="text-sm font-semibold text-teal-600 dark:text-teal-400">Shark Shopfits Pvt. Ltd. • Greater Noida</p></div>
             <span class="font-mono text-xs px-3 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 self-start">JUL 2021 – AUG 2026</span>
           </div>
           <ul class="grid md:grid-cols-2 gap-3 text-sm text-slate-700 dark:text-slate-300 list-disc pl-5">
@@ -1203,22 +807,8 @@
         </div>
 
         <div class="grid md:grid-cols-2 gap-6">
-          <div class="eng-card p-6 rounded-lg bg-white dark:bg-panel border border-slate-300 dark:border-slate-800">
-            <div class="font-mono text-xs text-slate-500 mb-1">MAR 2017 – JUL 2021</div>
-            <h3 class="font-display text-lg font-bold">Engineer – Planning</h3>
-            <p class="text-xs font-semibold text-amber-600 dark:text-amber-400 mb-3">Shark Shopfits Pvt. Ltd.</p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Engineered retail &amp; office fixtures for Adidas, Samsung, Amazon, Flipkart, Puma, and Jaipuria Institutes. Created Infinity Kitchen Module (2018) &amp; Nyx (2019), and trained junior engineers in SolidWorks &amp; AutoCAD.
-            </p>
-          </div>
-          <div class="eng-card p-6 rounded-lg bg-white dark:bg-panel border border-slate-300 dark:border-slate-800">
-            <div class="font-mono text-xs text-slate-500 mb-1">JUL 2014 – MAR 2017</div>
-            <h3 class="font-display text-lg font-bold">Planning &amp; Production Engineer</h3>
-            <p class="text-xs font-semibold text-teal-600 dark:text-teal-400 mb-3">Harmony Systems &amp; ASK Modular Systems</p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Managed a 15-member team across design and production delivering CNC-ready shop drawings and corporate installations for Airtel, Vodafone, and Genpact while reducing scrap through lean practices.
-            </p>
-          </div>
+          <div class="eng-card p-6 rounded-lg bg-white dark:bg-panel border border-slate-300 dark:border-slate-800"><div class="font-mono text-xs text-slate-500 mb-1">MAR 2017 – JUL 2021</div><h3 class="font-display text-lg font-bold">Engineer – Planning</h3><p class="text-xs font-semibold text-amber-600 dark:text-amber-400 mb-3">Shark Shopfits Pvt. Ltd.</p><p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Engineered retail &amp; office fixtures for Adidas, Samsung, Amazon, Flipkart, Puma, and Jaipuria Institutes. Created Infinity Kitchen Module (2018) &amp; Nyx (2019), and trained junior engineers in SolidWorks &amp; AutoCAD.</p></div>
+          <div class="eng-card p-6 rounded-lg bg-white dark:bg-panel border border-slate-300 dark:border-slate-800"><div class="font-mono text-xs text-slate-500 mb-1">JUL 2014 – MAR 2017</div><h3 class="font-display text-lg font-bold">Planning &amp; Production Engineer</h3><p class="text-xs font-semibold text-teal-600 dark:text-teal-400 mb-3">Harmony Systems &amp; ASK Modular Systems</p><p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Managed a 15-member team across design and production delivering CNC-ready shop drawings and corporate installations for Airtel, Vodafone, and Genpact while reducing scrap through lean practices.</p></div>
         </div>
       </div>
     </div>
@@ -1231,7 +821,6 @@
         <span class="font-mono text-xs text-amber-600 dark:text-amber-400 font-bold uppercase tracking-wider">08 // EDUCATION, CERTIFICATIONS &amp; TECH STACK</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-950 dark:text-white mt-2">Qualifications &amp; Technical Matrix</h2>
       </div>
-
       <div class="grid lg:grid-cols-12 gap-8">
         <div class="lg:col-span-7">
           <div class="flex flex-wrap gap-2 mb-5 no-print" id="skillTabs">
@@ -1240,32 +829,17 @@
             <button onclick="switchSkillTab('erp')" data-tab="erp" class="skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">COSTING &amp; BOQ</button>
             <button onclick="switchSkillTab('ai')" data-tab="ai" class="skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">AI &amp; LEADERSHIP</button>
           </div>
-
-          <div id="skillPanel" class="p-6 sm:p-8 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 min-h-[260px]">
-          </div>
+          <div id="skillPanel" class="p-6 sm:p-8 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 min-h-[260px]"></div>
         </div>
-
         <div class="lg:col-span-5">
           <div class="p-6 sm:p-8 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 h-full flex flex-col justify-between">
             <div>
               <h3 class="font-mono text-xs font-bold uppercase text-amber-600 dark:text-amber-400 mb-4">Academic Degrees &amp; 2026 Certifications</h3>
               <ul class="space-y-3.5 text-sm">
-                <li>
-                  <div class="font-bold">PGDM (Executive) – Operations Management</div>
-                  <div class="text-xs text-slate-500">IMT Ghaziabad • 2024 (72%)</div>
-                </li>
-                <li>
-                  <div class="font-bold">Diploma in Interior Design</div>
-                  <div class="text-xs text-slate-500">IISDT Indore • 2022 (77%)</div>
-                </li>
-                <li>
-                  <div class="font-bold">B.Tech – Mechanical Engineering</div>
-                  <div class="text-xs text-slate-500">Uttar Pradesh Technical University, Lucknow • 2014</div>
-                </li>
-                <li class="pt-3 border-t border-slate-200 dark:border-slate-800">
-                  <div class="font-bold text-teal-600 dark:text-teal-400">2026 Certifications</div>
-                  <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">Google Project Management Professional Certificate • Be10x AI &amp; Claude Workshop • EF SET English C2 Proficient (80/100)</div>
-                </li>
+                <li><div class="font-bold">PGDM (Executive) – Operations Management</div><div class="text-xs text-slate-500">IMT Ghaziabad • 2024 (72%)</div></li>
+                <li><div class="font-bold">Diploma in Interior Design</div><div class="text-xs text-slate-500">IISDT Indore • 2022 (77%)</div></li>
+                <li><div class="font-bold">B.Tech – Mechanical Engineering</div><div class="text-xs text-slate-500">Uttar Pradesh Technical University, Lucknow • 2014</div></li>
+                <li class="pt-3 border-t border-slate-200 dark:border-slate-800"><div class="font-bold text-teal-600 dark:text-teal-400">2026 Certifications</div><div class="text-xs text-slate-600 dark:text-slate-300 mt-1">Google Project Management Professional Certificate • CSWP-SM (Sheet Metal) • Be10x AI &amp; Claude Workshop • EF SET English C2 Proficient (80/100)</div></li>
               </ul>
             </div>
           </div>
@@ -1274,35 +848,36 @@
     </div>
   </section>
 
-  <!-- Contact Footer -->
+  <!-- Contact Footer with Quick Message Form -->
   <footer id="contact" class="py-16 bg-obsidian text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-2 gap-10 items-center pb-12 border-b border-slate-800">
-        <div>
+      <div class="grid lg:grid-cols-12 gap-10 items-start pb-12 border-b border-slate-800">
+        <div class="lg:col-span-6">
           <span class="font-mono text-xs text-amber-400 uppercase font-bold">09 // DIRECT CONTACT</span>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-4">Let’s Discuss Design Leadership, Retail Rollouts or AI Automation.</h2>
-          <p class="text-slate-400 text-sm max-w-md leading-relaxed">
-            Based in Greater Noida, Uttar Pradesh — leading engineering and design operations across Greater Noida and Bhopal for Indian and global retail programmes.
-          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2 mb-4">Let’s Discuss Design Leadership, Retail Rollouts or New Free Tools.</h2>
+          <p class="text-slate-400 text-sm max-w-md leading-relaxed mb-6">Based in Greater Noida, Uttar Pradesh — leading engineering and design operations across Greater Noida and Bhopal for Indian and global retail programmes.</p>
+          <div class="grid sm:grid-cols-2 gap-3.5">
+            <a href="mailto:kjeetpathak@gmail.com" class="p-4 rounded-lg border border-slate-800 bg-slate-900/90 hover:border-amber-500 transition-colors"><div class="font-mono text-[11px] text-slate-400 uppercase">EMAIL</div><div class="font-mono text-sm font-semibold text-white mt-1">kjeetpathak@gmail.com</div></a>
+            <a href="tel:+918010682838" class="p-4 rounded-lg border border-slate-800 bg-slate-900/90 hover:border-amber-500 transition-colors"><div class="font-mono text-[11px] text-slate-400 uppercase">PHONE / WHATSAPP</div><div class="font-mono text-sm font-semibold text-white mt-1">+91-80106 82838</div></a>
+            <a href="https://www.linkedin.com/in/kjeetpathak" target="_blank" rel="noopener" class="p-4 rounded-lg border border-slate-800 bg-slate-900/90 hover:border-teal-400 transition-colors"><div class="font-mono text-[11px] text-slate-400 uppercase">LINKEDIN</div><div class="font-mono text-sm font-semibold text-white mt-1">linkedin.com/in/kjeetpathak</div></a>
+            <div class="p-4 rounded-lg border border-slate-800 bg-slate-900/90"><div class="font-mono text-[11px] text-slate-400 uppercase">BASE LOCATION</div><div class="font-mono text-sm font-semibold text-white mt-1">Greater Noida, UP, India</div></div>
+          </div>
         </div>
 
-        <div class="grid sm:grid-cols-2 gap-4">
-          <a href="mailto:kjeetpathak@gmail.com" class="p-4 rounded-lg border border-slate-800 bg-slate-900/90 hover:border-amber-500 transition-colors">
-            <div class="font-mono text-[11px] text-slate-400 uppercase">EMAIL</div>
-            <div class="font-mono text-sm font-semibold text-white mt-1">kjeetpathak@gmail.com</div>
-          </a>
-          <a href="tel:+918010682838" class="p-4 rounded-lg border border-slate-800 bg-slate-900/90 hover:border-amber-500 transition-colors">
-            <div class="font-mono text-[11px] text-slate-400 uppercase">PHONE / WHATSAPP</div>
-            <div class="font-mono text-sm font-semibold text-white mt-1">+91-80106 82838</div>
-          </a>
-          <a href="https://www.linkedin.com/in/kjeetpathak" target="_blank" rel="noopener" class="p-4 rounded-lg border border-slate-800 bg-slate-900/90 hover:border-teal-400 transition-colors">
-            <div class="font-mono text-[11px] text-slate-400 uppercase">LINKEDIN</div>
-            <div class="font-mono text-sm font-semibold text-white mt-1">linkedin.com/in/kjeetpathak</div>
-          </a>
-          <div class="p-4 rounded-lg border border-slate-800 bg-slate-900/90">
-            <div class="font-mono text-[11px] text-slate-400 uppercase">BASE LOCATION</div>
-            <div class="font-mono text-sm font-semibold text-white mt-1">Greater Noida, UP, India</div>
-          </div>
+        <!-- Direct Contact / Tool Suggestion Form -->
+        <div class="lg:col-span-6 bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-display text-lg font-bold mb-1">Send a Quick Message or Suggest a Tool</h3>
+          <p class="text-xs text-slate-400 mb-4">Opens your email client pre-filled — zero third-party signup needed.</p>
+          <form onsubmit="sendQuickEmail(event)" class="space-y-3">
+            <div class="grid sm:grid-cols-2 gap-3">
+              <input id="cfName" type="text" required placeholder="Your Name" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-sm text-white focus:border-amber-500 focus:outline-none" />
+              <input id="cfTopic" type="text" required placeholder="Topic (e.g. Tool Idea, Consulting)" class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-sm text-white focus:border-amber-500 focus:outline-none" />
+            </div>
+            <textarea id="cfMsg" rows="3" required placeholder="Your message or idea for the next free CAD/sheet-metal tool..." class="w-full px-3.5 py-2.5 rounded bg-slate-950 border border-slate-700 text-sm text-white focus:border-amber-500 focus:outline-none"></textarea>
+            <button type="submit" class="w-full py-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono text-xs font-bold uppercase tracking-wider transition-colors">
+              SEND MESSAGE →
+            </button>
+          </form>
         </div>
       </div>
 
@@ -1321,24 +896,13 @@
         <button onclick="closeModal()" class="font-mono text-xs px-3 py-1 rounded border border-slate-700 hover:bg-amber-500 hover:text-slate-950 transition-colors">CLOSE [ESC]</button>
       </div>
       <div class="p-6 sm:p-8">
-        <div class="aspect-[16/9] rounded-lg bg-slate-950 border border-slate-700 mb-6 overflow-hidden">
-          <img id="modalImg" src="" alt="Project detail" class="w-full h-full object-cover" />
-        </div>
+        <div class="aspect-[16/9] rounded-lg bg-slate-950 border border-slate-700 mb-6 overflow-hidden"><img id="modalImg" src="" alt="Project detail" class="w-full h-full object-cover" /></div>
         <h3 id="modalTitle" class="font-display text-2xl sm:text-3xl font-bold text-slate-950 dark:text-white mb-4"></h3>
         <div class="grid sm:grid-cols-2 gap-6 text-sm">
-          <div class="p-4 rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-            <div class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 uppercase mb-1.5">Engineering Challenge</div>
-            <p id="modalChallenge" class="text-slate-700 dark:text-slate-300 leading-relaxed"></p>
-          </div>
-          <div class="p-4 rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-            <div class="font-mono text-xs font-bold text-teal-600 dark:text-teal-400 uppercase mb-1.5">DFM &amp; Production Solution</div>
-            <p id="modalSolution" class="text-slate-700 dark:text-slate-300 leading-relaxed"></p>
-          </div>
+          <div class="p-4 rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"><div class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 uppercase mb-1.5">Engineering Challenge</div><p id="modalChallenge" class="text-slate-700 dark:text-slate-300 leading-relaxed"></p></div>
+          <div class="p-4 rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"><div class="font-mono text-xs font-bold text-teal-600 dark:text-teal-400 uppercase mb-1.5">DFM &amp; Production Solution</div><p id="modalSolution" class="text-slate-700 dark:text-slate-300 leading-relaxed"></p></div>
         </div>
-        <div class="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800">
-          <div class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 uppercase mb-1.5">Key Deliverables &amp; Impact</div>
-          <p id="modalImpact" class="text-sm text-slate-900 dark:text-white font-medium"></p>
-        </div>
+        <div class="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800"><div class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 uppercase mb-1.5">Key Deliverables &amp; Impact</div><p id="modalImpact" class="text-sm text-slate-900 dark:text-white font-medium"></p></div>
       </div>
     </div>
   </div>
@@ -1346,7 +910,6 @@
   <!-- Load Modular Tools Registry -->
   <script src="tools-registry.js"></script>
   <script>
-    // Render Free Tools Hub dynamically from tools-registry.js
     function renderToolsHub() {
       const grid = document.getElementById('toolsHubGrid');
       const tools = window.PATHAKV_TOOLS || [];
@@ -1365,8 +928,7 @@
             <div>
               ${isLive
                 ? `<a href="${tool.url}" class="block w-full text-center py-3 rounded-lg bg-gradient-to-r from-teal-400 to-emerald-500 text-slate-950 font-mono text-xs font-bold uppercase hover:from-teal-300 hover:to-emerald-400 transition-all">${tool.cta}</a>`
-                : `<span class="block w-full text-center py-3 rounded-lg bg-slate-800 text-slate-400 font-mono text-xs uppercase cursor-not-allowed">${tool.cta}</span>`
-              }
+                : `<span class="block w-full text-center py-3 rounded-lg bg-slate-800 text-slate-400 font-mono text-xs uppercase cursor-not-allowed">${tool.cta}</span>`}
             </div>
           </div>
         `;
@@ -1374,22 +936,34 @@
     }
     renderToolsHub();
 
-    // Dark / Light Theme Toggle
+    // Theme toggle with localStorage persistence
     const themeToggle = document.getElementById('themeToggle');
     const sunIcon = document.getElementById('sunIcon');
     const moonIcon = document.getElementById('moonIcon');
-    themeToggle.addEventListener('click', () => {
-      document.documentElement.classList.toggle('dark');
+    function syncThemeIcons() {
       const isDark = document.documentElement.classList.contains('dark');
       sunIcon.classList.toggle('hidden', !isDark);
       moonIcon.classList.toggle('hidden', isDark);
+    }
+    syncThemeIcons();
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      localStorage.setItem('vp_theme', isDark ? 'dark' : 'light');
+      syncThemeIcons();
     });
 
-    // Switch Between 5 Calculators
+    function sendQuickEmail(e) {
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('cfName').value);
+      const topic = encodeURIComponent(document.getElementById('cfTopic').value);
+      const msg = encodeURIComponent(document.getElementById('cfMsg').value);
+      window.location.href = `mailto:kjeetpathak@gmail.com?subject=[pathakv.com]%20${topic}%20-%20${name}&body=${msg}`;
+    }
+
     function switchCalc(key) {
       document.querySelectorAll('.calc-panel').forEach(p => p.classList.add('hidden'));
       document.getElementById('panel-' + key).classList.remove('hidden');
-
       document.querySelectorAll('.calc-tab').forEach(btn => {
         const active = btn.getAttribute('data-calc') === key;
         btn.className = active
@@ -1398,7 +972,6 @@
       });
     }
 
-    // CALC 01: Sheet Metal Blank, Weight & Powder Coating
     function calcSheetMetal() {
       const L = Math.max(1, parseFloat(document.getElementById('smL').value) || 0);
       const W = Math.max(1, parseFloat(document.getElementById('smW').value) || 0);
@@ -1406,16 +979,13 @@
       const [density, ratePerKg] = document.getElementById('smMat').value.split('|').map(Number);
       const bends = Math.max(0, parseInt(document.getElementById('smBends').value, 10) || 0);
       const qty = Math.max(1, parseInt(document.getElementById('smQty').value, 10) || 1);
-
-      const bendDeduction = bends * 1.7 * t;
-      const blankW = Math.max(10, W - bendDeduction);
+      const blankW = Math.max(10, W - bends * 1.7 * t);
       const areaMm2 = L * blankW;
       const netKgPc = (areaMm2 * t * density) / 1000000;
       const grossKgPc = netKgPc * 1.05;
       const totalGrossKg = grossKgPc * qty;
       const coatSqFtPc = (2 * areaMm2) / 92903.04;
       const totalCost = (totalGrossKg * ratePerKg) + (coatSqFtPc * qty * 24);
-
       document.getElementById('outSmBlank').innerText = `${L.toFixed(0)} × ${blankW.toFixed(1)} mm`;
       document.getElementById('outSmArea').innerText = `${coatSqFtPc.toFixed(2)} Sq.Ft`;
       document.getElementById('outSmWeight').innerText = `${totalGrossKg.toFixed(1)} kg`;
@@ -1424,25 +994,20 @@
     }
     calcSheetMetal();
 
-    // CALC 02: Pipe Cutting & 6m Bar Nesting
     function calcPipe() {
       const kgPerM = parseFloat(document.getElementById('pipeProfile').value) || 1.13;
       const cutLen = Math.max(10, parseFloat(document.getElementById('pipeCutLen').value) || 1420);
       const qty = Math.max(1, parseInt(document.getElementById('pipeQty').value, 10) || 120);
       const barLen = Math.max(1000, parseFloat(document.getElementById('pipeBarLen').value) || 6000);
       const kerf = Math.max(0, parseFloat(document.getElementById('pipeKerf').value) || 3);
-
-      const usableBar = barLen - 20;
-      const pcsPerBar = Math.max(1, Math.floor(usableBar / (cutLen + kerf)));
+      const pcsPerBar = Math.max(1, Math.floor((barLen - 20) / (cutLen + kerf)));
       const barsNeeded = Math.ceil(qty / pcsPerBar);
       const usedPerBar = pcsPerBar * cutLen;
       const leftoverMm = Math.max(0, barLen - usedPerBar - ((pcsPerBar - 1) * kerf));
       const scrapPct = ((barLen - usedPerBar) / barLen) * 100;
-      const grossKg = barsNeeded * (barLen / 1000) * kgPerM;
-
       document.getElementById('outPipePerBar').innerText = `${pcsPerBar} pcs / bar`;
       document.getElementById('outPipeBars').innerText = `${barsNeeded} Bars`;
-      document.getElementById('outPipeWeight').innerText = `${grossKg.toFixed(1)} kg`;
+      document.getElementById('outPipeWeight').innerText = `${(barsNeeded * (barLen / 1000) * kgPerM).toFixed(1)} kg`;
       document.getElementById('outPipeScrap').innerText = `${scrapPct.toFixed(1)}%`;
       document.getElementById('outPipeNote').innerText = leftoverMm >= 600
         ? `Leftover per bar: ${Math.round(leftoverMm)} mm (Reusable — auto-logged to Free Stock!).`
@@ -1450,75 +1015,51 @@
     }
     calcPipe();
 
-    // CALC 03: V-Grooving Bend & Blank Calculator
     function calcVGroove() {
       const t = Math.max(0.5, parseFloat(document.getElementById('vgT').value) || 1.6);
       const pct = Math.min(80, Math.max(40, parseFloat(document.getElementById('vgPct').value) || 65));
       const a = Math.max(5, parseFloat(document.getElementById('vgA').value) || 60);
       const b = Math.max(5, parseFloat(document.getElementById('vgB').value) || 40);
-
       const depth = t * (pct / 100);
-      const web = t - depth;
-      const flatBlank = a + b - (0.4 * t);
-      const groovePos = a - (0.2 * t);
-
       document.getElementById('outVgDepth').innerText = `${depth.toFixed(2)} mm`;
-      document.getElementById('outVgWeb').innerText = `${web.toFixed(2)} mm`;
-      document.getElementById('outVgBlank').innerText = `${flatBlank.toFixed(2)} mm`;
-      document.getElementById('outVgLine').innerText = `${groovePos.toFixed(2)} mm`;
+      document.getElementById('outVgWeb').innerText = `${(t - depth).toFixed(2)} mm`;
+      document.getElementById('outVgBlank').innerText = `${(a + b - 0.4 * t).toFixed(2)} mm`;
+      document.getElementById('outVgLine').innerText = `${(a - 0.2 * t).toFixed(2)} mm`;
     }
     calcVGroove();
 
-    // CALC 04: Interactive Zero-Miss BOM & Costing Builder
     function addBomRow() {
-      const tbody = document.getElementById('bomRowsBody');
       const tr = document.createElement('tr');
-      tr.innerHTML = `
-        <td class="py-2 pr-2"><input type="text" value="Custom Bracket / Hardware" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-        <td class="py-2 px-2"><input type="number" value="2" step="0.5" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-        <td class="py-2 px-2"><input type="number" value="45" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td>
-        <td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹90</td>
-      `;
-      tbody.appendChild(tr);
+      tr.innerHTML = `<td class="py-2 pr-2"><input type="text" value="Custom Bracket / Hardware" oninput="recalcBomTable()" class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="2" step="0.5" oninput="recalcBomTable()" class="bom-qty w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 px-2"><input type="number" value="45" oninput="recalcBomTable()" class="bom-rate w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white" /></td><td class="py-2 pl-2 text-right text-amber-400 font-bold bom-amt">₹90</td>`;
+      document.getElementById('bomRowsBody').appendChild(tr);
       recalcBomTable();
     }
-
     function recalcBomTable() {
-      const rows = document.querySelectorAll('#bomRowsBody tr');
-      let total = 0;
-      let summaryLines = ['ITEMISED BILL OF MATERIALS (BOM):'];
-
-      rows.forEach((row, idx) => {
+      let total = 0, lines = ['ITEMISED BILL OF MATERIALS (BOM):'];
+      document.querySelectorAll('#bomRowsBody tr').forEach((row, idx) => {
         const desc = row.querySelector('input[type="text"]').value || 'Component';
         const qty = parseFloat(row.querySelector('.bom-qty').value) || 0;
         const rate = parseFloat(row.querySelector('.bom-rate').value) || 0;
-        const amt = qty * rate;
-        total += amt;
+        const amt = qty * rate; total += amt;
         row.querySelector('.bom-amt').innerText = '₹' + Math.round(amt).toLocaleString('en-IN');
-        summaryLines.push(`${idx + 1}. ${desc} | Qty: ${qty} × ₹${rate} = ₹${Math.round(amt).toLocaleString('en-IN')}`);
+        lines.push(`${idx + 1}. ${desc} | Qty: ${qty} × ₹${rate} = ₹${Math.round(amt).toLocaleString('en-IN')}`);
       });
-
-      const overhead = total * 0.18;
-      const factoryCost = total + overhead;
-      summaryLines.push(`----------------------------------------`);
-      summaryLines.push(`Direct Material: ₹${Math.round(total).toLocaleString('en-IN')} | Overhead (18%): ₹${Math.round(overhead).toLocaleString('en-IN')} | Total Unit Cost: ₹${Math.round(factoryCost).toLocaleString('en-IN')}`);
-
+      const overhead = total * 0.18, factoryCost = total + overhead;
+      lines.push(`----------------------------------------`);
+      lines.push(`Direct Material: ₹${Math.round(total).toLocaleString('en-IN')} | Overhead (18%): ₹${Math.round(overhead).toLocaleString('en-IN')} | Total Unit Cost: ₹${Math.round(factoryCost).toLocaleString('en-IN')}`);
       document.getElementById('bomMatTotal').innerText = '₹' + Math.round(total).toLocaleString('en-IN');
       document.getElementById('bomOhTotal').innerText = '₹' + Math.round(overhead).toLocaleString('en-IN');
       document.getElementById('bomFactoryTotal').innerText = '₹' + Math.round(factoryCost).toLocaleString('en-IN');
-      document.getElementById('bomSummaryPreview').innerText = summaryLines.join('\n');
+      document.getElementById('bomSummaryPreview').innerText = lines.join('\n');
     }
     recalcBomTable();
-
     function copyBomSummary() {
-      const text = document.getElementById('bomSummaryPreview').innerText;
-      navigator.clipboard.writeText(text);
+      navigator.clipboard.writeText(document.getElementById('bomSummaryPreview').innerText);
       const btn = document.getElementById('copyBomBtn');
       btn.innerText = 'COPIED ✓';
       setTimeout(() => { btn.innerText = 'COPY BOM'; }, 1500);
     }
 
-    // CALC 05: Export Container Stuffing Calculator
     function calcContainer() {
       const L = Math.max(10, parseFloat(document.getElementById('ctnL').value) || 1250);
       const W = Math.max(10, parseFloat(document.getElementById('ctnW').value) || 650);
@@ -1526,69 +1067,40 @@
       const wt = Math.max(0.1, parseFloat(document.getElementById('ctnWt').value) || 24);
       const qty = Math.max(1, parseInt(document.getElementById('ctnQty').value, 10) || 320);
       const [maxCbm, maxKg] = document.getElementById('ctnType').value.split('|').map(Number);
-
       const singleCbm = (L * W * H) / 1000000000;
       const totalCbm = singleCbm * qty;
-      const usableCbm = maxCbm * 0.88;
-      const maxCtnsVol = Math.floor(usableCbm / singleCbm);
-      const maxCtnsWt = Math.floor(maxKg / wt);
-      const maxCtnsPerBox = Math.max(1, Math.min(maxCtnsVol, maxCtnsWt));
+      const maxCtnsPerBox = Math.max(1, Math.min(Math.floor((maxCbm * 0.88) / singleCbm), Math.floor(maxKg / wt)));
       const containers = Math.ceil(qty / maxCtnsPerBox);
       const totalWt = wt * qty;
       const volUtil = Math.min(100, (totalCbm / (containers * maxCbm)) * 100);
       const wtUtil = Math.min(100, (totalWt / (containers * maxKg)) * 100);
-      const label = maxCbm > 50 ? '40ft HQ' : '20ft GP';
-
       document.getElementById('outCtnCbm').innerText = `${totalCbm.toFixed(2)} m³`;
       document.getElementById('outCtnPerBox').innerText = `${maxCtnsPerBox} Ctns`;
-      document.getElementById('outCtnCount').innerText = `${containers} × ${label}`;
+      document.getElementById('outCtnCount').innerText = `${containers} × ${maxCbm > 50 ? '40ft HQ' : '20ft GP'}`;
       document.getElementById('outCtnWeight').innerText = `${totalWt.toLocaleString('en-IN')} kg`;
       document.getElementById('outCtnStatus').innerText = `Volume Utilization: ${volUtil.toFixed(1)}% | Weight Utilization: ${wtUtil.toFixed(1)}% (${volUtil > wtUtil ? 'Volume-bound load' : 'Weight-bound load'})`;
     }
     calcContainer();
 
-    // Interactive BOM Audit & Cost Savings Simulator
     function updateBomCalc() {
       const qty = parseInt(document.getElementById('batchSlider').value, 10);
       const unitCost = parseInt(document.getElementById('unitCostSlider').value, 10);
       const savePct = parseInt(document.getElementById('stockReuseSlider').value, 10);
-
       document.getElementById('batchQtyLabel').innerText = qty + ' Units';
       document.getElementById('unitCostLabel').innerText = '₹' + unitCost.toLocaleString('en-IN') + ' / unit';
       document.getElementById('stockReuseLabel').innerText = savePct.toFixed(1) + '%';
-
       const batchTotal = qty * unitCost;
-      const savings = Math.round(batchTotal * (savePct / 100));
-      const hardwarePcs = qty * 22;
-      const hrsSaved = Math.round(qty * 0.14);
-
       document.getElementById('bomBatchTotal').innerText = '₹' + batchTotal.toLocaleString('en-IN');
-      document.getElementById('bomSavingsStat').innerText = '₹' + savings.toLocaleString('en-IN');
-      document.getElementById('bomHardwareStat').innerText = hardwarePcs.toLocaleString('en-IN') + ' Pcs';
-      document.getElementById('bomTimeStat').innerText = '~' + hrsSaved + ' Hrs';
+      document.getElementById('bomSavingsStat').innerText = '₹' + Math.round(batchTotal * (savePct / 100)).toLocaleString('en-IN');
+      document.getElementById('bomHardwareStat').innerText = (qty * 22).toLocaleString('en-IN') + ' Pcs';
+      document.getElementById('bomTimeStat').innerText = '~' + Math.round(qty * 0.14) + ' Hrs';
     }
     updateBomCalc();
 
-    // Machine Explorer
     const machines = {
-      salvagnini: {
-        tag: 'ACTIVE CELL: SALVAGNINI & CNC FIBER LASER CUTTING',
-        title: 'High-Speed Precision Sheet Metal Blank Generation',
-        detail: 'Engineered SolidWorks sheet-metal templates calibrated to laser kerf and nesting clearances. Automated scripts extract flat-pattern DXFs and tube IGS files directly from STEP assemblies with zero manual redrawing.',
-        formats: 'DXF • IGS • STEP • CUTTING LIST'
-      },
-      vgroove: {
-        tag: 'ACTIVE CELL: CNC PRESS BRAKE, PANEL BENDING & V-GROOVING',
-        title: 'Architectural Sharp-Edge Sheet Metal Detailing',
-        detail: 'Replaced expensive extruded aluminium uprights with V-grooved CRCA sheet metal to achieve razor-sharp architectural corners. Automated V-grooving packs mark exact groove lines, depths, and blank sizes for press-brake operators.',
-        formats: 'V-GROOVE PDF • BEND TABLE'
-      },
-      welding: {
-        tag: 'ACTIVE CELL: TIG / LASER WELDING, POWDER COATING & JOINERY',
-        title: 'Shop-Floor Clarity & Zero-Rework Finishing',
-        detail: 'Established standardised welder-friendly weld callouts, automated Sq.Ft powder-coating area calculations, and illustrated pictorial assembly guides that bridge metal fabrication, woodworking joinery, and upholstery.',
-        formats: 'A4 WELD DWG • ASSEMBLY GUIDE'
-      }
+      salvagnini: { tag: 'ACTIVE CELL: SALVAGNINI & CNC FIBER LASER CUTTING', title: 'High-Speed Precision Sheet Metal Blank Generation', detail: 'Engineered SolidWorks sheet-metal templates calibrated to laser kerf and nesting clearances. Automated scripts extract flat-pattern DXFs and tube IGS files directly from STEP assemblies with zero manual redrawing.', formats: 'DXF • IGS • STEP • CUTTING LIST' },
+      vgroove: { tag: 'ACTIVE CELL: CNC PRESS BRAKE, PANEL BENDING & V-GROOVING', title: 'Architectural Sharp-Edge Sheet Metal Detailing', detail: 'Replaced expensive extruded aluminium uprights with V-grooved CRCA sheet metal to achieve razor-sharp architectural corners. Automated V-grooving packs mark exact groove lines, depths, and blank sizes for press-brake operators.', formats: 'V-GROOVE PDF • BEND TABLE' },
+      welding: { tag: 'ACTIVE CELL: TIG / LASER WELDING, POWDER COATING & JOINERY', title: 'Shop-Floor Clarity & Zero-Rework Finishing', detail: 'Established standardised welder-friendly weld callouts, automated Sq.Ft powder-coating area calculations, and illustrated pictorial assembly guides that bridge metal fabrication, woodworking joinery, and upholstery.', formats: 'A4 WELD DWG • ASSEMBLY GUIDE' }
     };
     function showMachine(key) {
       const m = machines[key];
@@ -1597,143 +1109,50 @@
       document.getElementById('machineDetail').innerText = m.detail;
       document.getElementById('machineFormats').innerText = m.formats;
       document.querySelectorAll('.machine-card').forEach((card, idx) => {
-        const keys = ['salvagnini', 'vgroove', 'welding'];
-        const active = keys[idx] === key;
+        const active = ['salvagnini', 'vgroove', 'welding'][idx] === key;
         card.classList.toggle('border-2', active);
         card.classList.toggle('border-amber-500', active);
         card.classList.toggle('shadow-lg', active);
       });
     }
 
-    // Archive Search Filter
     function filterArchive() {
       const q = document.getElementById('archiveSearch').value.toLowerCase();
-      const rows = document.querySelectorAll('#archiveTable tbody tr');
-      rows.forEach(row => {
-        row.style.display = row.innerText.toLowerCase().includes(q) ? '' : 'none';
-      });
+      document.querySelectorAll('#archiveTable tbody tr').forEach(r => { r.style.display = r.innerText.toLowerCase().includes(q) ? '' : 'none'; });
     }
 
-    // Project Category Filter
     document.querySelectorAll('.filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => {
-          b.className = 'filter-btn px-4 py-2 rounded font-mono text-xs font-medium bg-white text-slate-700 border border-slate-300 dark:bg-slate-900 dark:text-slate-300 dark:border-slate-700';
-        });
+        document.querySelectorAll('.filter-btn').forEach(b => { b.className = 'filter-btn px-4 py-2 rounded font-mono text-xs font-medium bg-white text-slate-700 border border-slate-300 dark:bg-slate-900 dark:text-slate-300 dark:border-slate-700'; });
         btn.className = 'filter-btn px-4 py-2 rounded font-mono text-xs font-bold bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950';
-        const filter = btn.getAttribute('data-filter');
-        document.querySelectorAll('.project-item').forEach(item => {
-          item.style.display = (filter === 'all' || item.getAttribute('data-category').includes(filter)) ? 'flex' : 'none';
-        });
+        const f = btn.getAttribute('data-filter');
+        document.querySelectorAll('.project-item').forEach(i => { i.style.display = (f === 'all' || i.getAttribute('data-category').includes(f)) ? 'flex' : 'none'; });
       });
     });
 
-    // Skills Tabs
     const skillTabsData = {
-      cad: {
-        title: 'CAD Modelling, Sheet Metal & Drafting Automation',
-        items: [
-          'SolidWorks 2025 (Sheet Metal, Weldments, Large Assemblies, 2D Detailing, CSWP-SM Certified)',
-          'Custom SolidWorks VBA/API Macros for batch shop drawing & flat-pattern DXF generation',
-          'AutoCAD, SketchUp, Zund Design Center, AP100 CNC Programming',
-          'Strict DFM standards for bend deductions, tolerances, and welder-friendly callouts'
-        ]
-      },
-      mfg: {
-        title: 'Multi-Material Manufacturing & Prototyping',
-        items: [
-          'Salvagnini Fiber Laser Cutting, CNC Panel Bending & Turret Punching',
-          'Precision V-Grooving, TIG Welding, Laser Welding & Powder Coating',
-          'Architectural Woodworking Joinery, Veneer/Laminate Work & Commercial Upholstery',
-          'Custom Aluminium Extrusion & Die-Cast Hardware Development with Vendors'
-        ]
-      },
-      erp: {
-        title: 'Costing, BOQ Engineering & Inventory Planning',
-        items: [
-          'Multi-level BOMs, Planning BOMs, Item Master Coding & Material Takeoffs',
-          'Formula-driven Excel Costing Workbooks linked to Live Inventory Rates & Free Stock',
-          'Exact-to-drawing Retail Rollout BOQs (Burger King India, Bata, Borosil, Sportsyard)',
-          'Export Container Stuffing Plans & Flat-Pack Packaging Optimization (Middle East, EU, USA)'
-        ]
-      },
-      ai: {
-        title: 'Generative AI Workflows & Cross-Plant Leadership',
-        items: [
-          '12+ Custom AI Skills, Agents & Automated Pipelines for Engineering & Costing',
-          'Published Author of 4 Books on Amazon (AI for Business, World History & Indian Heritage)',
-          'Led 25-member multidisciplinary design & operations team across multiple plants',
-          'Google Project Management Certified (2026) & EF SET English C2 Proficient (80/100)'
-        ]
-      }
+      cad: { title: 'CAD Modelling, Sheet Metal & Drafting Automation', items: ['SolidWorks 2025 (Sheet Metal, Weldments, Large Assemblies, 2D Detailing, CSWP-SM Certified)', 'Custom SolidWorks VBA/API Macros for batch shop drawing & flat-pattern DXF generation', 'AutoCAD, SketchUp, Zund Design Center, AP100 CNC Programming', 'Strict DFM standards for bend deductions, tolerances, and welder-friendly callouts'] },
+      mfg: { title: 'Multi-Material Manufacturing & Prototyping', items: ['Salvagnini Fiber Laser Cutting, CNC Panel Bending & Turret Punching', 'Precision V-Grooving, TIG Welding, Laser Welding & Powder Coating', 'Architectural Woodworking Joinery, Veneer/Laminate Work & Commercial Upholstery', 'Custom Aluminium Extrusion & Die-Cast Hardware Development with Vendors'] },
+      erp: { title: 'Costing, BOQ Engineering & Inventory Planning', items: ['Multi-level BOMs, Planning BOMs, Item Master Coding & Material Takeoffs', 'Formula-driven Excel Costing Workbooks linked to Live Inventory Rates & Free Stock', 'Exact-to-drawing Retail Rollout BOQs (Burger King India, Bata, Borosil, Sportsyard)', 'Export Container Stuffing Plans & Flat-Pack Packaging Optimization (Middle East, EU, USA)'] },
+      ai: { title: 'Generative AI Workflows & Cross-Plant Leadership', items: ['12+ Custom AI Skills, Agents & Automated Pipelines for Engineering & Costing', 'Published Author of 4 Books on Amazon (AI for Business, World History & Indian Heritage)', 'Led 25-member multidisciplinary design & operations team across multiple plants', 'Google Project Management Certified (2026) & EF SET English C2 Proficient (80/100)'] }
     };
     function switchSkillTab(tab) {
       document.querySelectorAll('.skill-tab').forEach(b => {
         const active = b.getAttribute('data-tab') === tab;
-        b.className = active
-          ? 'skill-tab px-4 py-2 rounded font-mono text-xs font-bold bg-slate-900 text-amber-400'
-          : 'skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
+        b.className = active ? 'skill-tab px-4 py-2 rounded font-mono text-xs font-bold bg-slate-900 text-amber-400' : 'skill-tab px-4 py-2 rounded font-mono text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
       });
       const d = skillTabsData[tab];
-      document.getElementById('skillPanel').innerHTML = `
-        <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-4">${d.title}</h3>
-        <ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300">
-          ${d.items.map(i => `<li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold mt-0.5">▸</span><span>${i}</span></li>`).join('')}
-        </ul>
-      `;
+      document.getElementById('skillPanel').innerHTML = `<h3 class="font-display text-xl font-bold text-slate-950 dark:text-white mb-4">${d.title}</h3><ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300">${d.items.map(i => `<li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold mt-0.5">▸</span><span>${i}</span></li>`).join('')}</ul>`;
     }
     switchSkillTab('cad');
 
-    // Case Study Modal
     const modalData = {
-      kiosk: {
-        tag: 'COMMERCIAL RETAIL DISPLAY ENCLOSURES',
-        img: 'images/digital-display.png',
-        title: 'Freestanding Commercial Display Kiosks & Frames',
-        challenge: 'Commercial retail rollouts required crisp architectural edges, concealed power/data wiring, rapid store-level assembly, and aggressive cost targets.',
-        solution: 'Re-engineered heavy aluminium extrusion uprights into V-grooved CRCA sheet-metal profiles, created a quick-mount screen bracket, and issued full SolidWorks, STEP, and electrical wiring revisions.',
-        impact: 'Achieved repeatable batch production with reduced material cost and rapid store installation.'
-      },
-      spin: {
-        tag: '2017–PRESENT // 600+ SKU FURNITURE RANGE',
-        img: 'images/kitchen-module.png',
-        title: 'Spin (madewithspin.com) & Infinity Kitchen Module',
-        challenge: 'Scaling a contemporary designer furniture line for both Indian retail and international container exports without inflating packaging volume or shop-floor assembly time.',
-        solution: 'Standardised joinery tolerances, knock-down hardware, and flat-pack carton engineering across 600+ SKUs, including flagship modular concepts like Infinity Kitchen Module, Nyx, Cora, and Cole.',
-        impact: 'Maintained complete master product data, multi-level BOMs, and container stuffing plans enabling seamless exports to the Middle East, Europe, and USA.'
-      },
-      retail: {
-        tag: 'INTERNATIONAL & DOMESTIC SHOPFITTING PACKAGES',
-        img: 'images/retail-store.png',
-        title: 'Vendome Mall (Qatar), Yas Mall (UAE) & Flagship Rollouts',
-        challenge: 'Coordinating multi-material retail environments (powder-coated steel, wood veneer, acrylic, integrated LED lighting) across international shipping timelines and strict mall fit-out windows.',
-        solution: 'Executed complete DFM detailing, prototype sign-offs, export container stuffing optimization, and site-wise hardware kitting for SSS, Dropkick, Babyshop, Borosil, and Sportsyard.',
-        impact: 'Zero-delay store handovers across flagship malls in Qatar, UAE, Dubai, and major Indian metros.'
-      },
-      hardware: {
-        tag: 'PRECISION SHEET METAL & CUSTOM HARDWARE R&D',
-        img: 'images/sheet-metal.png',
-        title: 'Modular Fixture Systems & Proprietary Extrusions',
-        challenge: 'High-volume retail and modular furniture programmes needed custom structural profiles and connectors without relying on expensive imported hardware.',
-        solution: 'Developed custom aluminium extrusions, die-cast parts, and interlocking sheet-metal components optimised for Salvagnini laser cutting and CNC panel bending.',
-        impact: 'Lowered per-unit hardware cost while establishing repeatable DFM standards across enterprise rollouts.'
-      },
-      export: {
-        tag: 'INTERNATIONAL EXPORT PACKAGING & LOGISTICS',
-        img: 'images/export-logistics.png',
-        title: 'Flat-Pack Engineering & Container Stuffing Plans',
-        challenge: 'Shipping bulky retail fixtures and designer furniture overseas can erode project margins if carton dimensions are not optimised for standard container bays.',
-        solution: 'Designed knock-down sub-assemblies, protective corner packing, hardware kitting boxes, and 20ft/40ft HQ container load plans.',
-        impact: 'Maximised container volume utilization across shipments to Qatar, UAE, Europe, and the USA.'
-      },
-      dfm: {
-        tag: 'SOLIDWORKS DFM & SHOP-FLOOR DOCUMENTATION',
-        img: 'images/cad-assembly.png',
-        title: '3D-to-Shopfloor Documentation & Illustrated Guides',
-        challenge: 'Complex multi-material assemblies often stall on the shop floor or at retail sites when drawings lack clear welding symbols or step-by-step assembly sequences.',
-        solution: 'Established company-wide SolidWorks drafting templates, welder-friendly weld callouts, and illustrated pictorial assembly guides.',
-        impact: 'Eliminated shop-floor ambiguity and accelerated on-site retail store handovers.'
-      }
+      kiosk: { tag: 'COMMERCIAL RETAIL DISPLAY ENCLOSURES', img: 'images/digital-display.png', title: 'Freestanding Commercial Display Kiosks & Frames', challenge: 'Commercial retail rollouts required crisp architectural edges, concealed power/data wiring, rapid store-level assembly, and aggressive cost targets.', solution: 'Re-engineered heavy aluminium extrusion uprights into V-grooved CRCA sheet-metal profiles, created a quick-mount screen bracket, and issued full SolidWorks, STEP, and electrical wiring revisions.', impact: 'Achieved repeatable batch production with reduced material cost and rapid store installation.' },
+      spin: { tag: '2017–PRESENT // 600+ SKU FURNITURE RANGE', img: 'images/kitchen-module.png', title: 'Spin (madewithspin.com) & Infinity Kitchen Module', challenge: 'Scaling a contemporary designer furniture line for both Indian retail and international container exports without inflating packaging volume or shop-floor assembly time.', solution: 'Standardised joinery tolerances, knock-down hardware, and flat-pack carton engineering across 600+ SKUs, including flagship modular concepts like Infinity Kitchen Module, Nyx, Cora, and Cole.', impact: 'Maintained complete master product data, multi-level BOMs, and container stuffing plans enabling seamless exports to the Middle East, Europe, and USA.' },
+      retail: { tag: 'INTERNATIONAL & DOMESTIC SHOPFITTING PACKAGES', img: 'images/retail-store.png', title: 'Vendome Mall (Qatar), Yas Mall (UAE) & Flagship Rollouts', challenge: 'Coordinating multi-material retail environments (powder-coated steel, wood veneer, acrylic, integrated LED lighting) across international shipping timelines and strict mall fit-out windows.', solution: 'Executed complete DFM detailing, prototype sign-offs, export container stuffing optimization, and site-wise hardware kitting for SSS, Dropkick, Babyshop, Borosil, and Sportsyard.', impact: 'Zero-delay store handovers across flagship malls in Qatar, UAE, Dubai, and major Indian metros.' },
+      hardware: { tag: 'PRECISION SHEET METAL & CUSTOM HARDWARE R&D', img: 'images/sheet-metal.png', title: 'Modular Fixture Systems & Proprietary Extrusions', challenge: 'High-volume retail and modular furniture programmes needed custom structural profiles and connectors without relying on expensive imported hardware.', solution: 'Developed custom aluminium extrusions, die-cast parts, and interlocking sheet-metal components optimised for Salvagnini laser cutting and CNC panel bending.', impact: 'Lowered per-unit hardware cost while establishing repeatable DFM standards across enterprise rollouts.' },
+      export: { tag: 'INTERNATIONAL EXPORT PACKAGING & LOGISTICS', img: 'images/export-logistics.png', title: 'Flat-Pack Engineering & Container Stuffing Plans', challenge: 'Shipping bulky retail fixtures and designer furniture overseas can erode project margins if carton dimensions are not optimised for standard container bays.', solution: 'Designed knock-down sub-assemblies, protective corner packing, hardware kitting boxes, and 20ft/40ft HQ container load plans.', impact: 'Maximised container volume utilization across shipments to Qatar, UAE, Europe, and the USA.' },
+      dfm: { tag: 'SOLIDWORKS DFM & SHOP-FLOOR DOCUMENTATION', img: 'images/cad-assembly.png', title: '3D-to-Shopfloor Documentation & Illustrated Guides', challenge: 'Complex multi-material assemblies often stall on the shop floor or at retail sites when drawings lack clear welding symbols or step-by-step assembly sequences.', solution: 'Established company-wide SolidWorks drafting templates, welder-friendly weld callouts, and illustrated pictorial assembly guides.', impact: 'Eliminated shop-floor ambiguity and accelerated on-site retail store handovers.' }
     };
     function openModal(key) {
       const data = modalData[key];
