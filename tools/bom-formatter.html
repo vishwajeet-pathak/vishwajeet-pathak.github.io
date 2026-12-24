@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free CAD BOM Cleaner &amp; Formatter | Vishwajeet Pathak (pathakv.com)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F59E0B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23090D16'%3EVP%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background: #090D16; color: #F8FAFC; }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="bg-slate-950 border-b border-slate-800 px-4 sm:px-8 h-16 flex items-center justify-between">
+    <a href="../index.html" class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded bg-amber-500 text-slate-950 font-mono font-bold text-sm flex items-center justify-center">VP</div>
+      <div><span class="font-display font-bold text-white block leading-none">CAD BOM CLEANER</span><span class="font-mono text-[10px] text-amber-400">FREE TOOL BY VISHWAJEET PATHAK</span></div>
+    </a>
+    <a href="../index.html#free-tools" class="px-3.5 py-1.5 rounded border border-slate-700 hover:border-amber-400 font-mono text-xs text-slate-200">← BACK TO PATHAKV.COM</a>
+  </header>
+
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-8 py-8 flex-1">
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-5 space-y-4 bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <span class="font-mono text-xs text-teal-400 font-bold">TOOL #03 // 100% BROWSER-SIDE</span>
+        <h1 class="font-display text-2xl font-bold">Raw BOM Cleaner &amp; Code Generator</h1>
+        <p class="text-xs text-slate-400">Paste messy tab- or comma-separated rows from CAD/Excel exports (Description, Qty). Automatically merges duplicates, trims spaces, and assigns sequential item codes.</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Code Prefix</label><input id="prefix" type="text" value="ITM" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+          <div><label class="block font-mono text-[11px] text-slate-400 mb-1">Start Number</label><input id="startNum" type="number" value="1001" class="w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-white" /></div>
+        </div>
+        <textarea id="rawBom" rows="9" class="w-full p-3 rounded bg-slate-950 border border-slate-700 font-mono text-xs text-slate-200" placeholder="Paste rows: Description, Qty">CRCA 1.6mm Side Panel, 2
+M8 Heavy Leveller, 4
+  crca 1.6mm side panel , 2
+Powder Coat Matt Black (SqFt), 24</textarea>
+        <div class="flex gap-3">
+          <button onclick="cleanBom()" class="flex-1 py-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono text-xs font-bold uppercase">CLEAN &amp; MERGE BOM</button>
+          <button onclick="downloadCsv()" class="px-4 py-3 rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 font-mono text-xs font-bold uppercase">⬇ CSV</button>
+        </div>
+      </div>
+      <div class="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col">
+        <div class="flex justify-between pb-3 border-b border-slate-800 font-mono text-xs">
+          <span class="text-amber-400 font-bold">CLEANED OUTPUT TABLE</span>
+          <span id="rowStat" class="text-teal-300">0 unique items</span>
+        </div>
+        <div class="overflow-x-auto mt-3">
+          <table class="w-full text-left font-mono text-xs">
+            <thead><tr class="text-slate-400 border-b border-slate-800"><th class="py-2">ITEM CODE</th><th class="py-2">DESCRIPTION</th><th class="py-2 text-right">TOTAL QTY</th></tr></thead>
+            <tbody id="cleanBody" class="divide-y divide-slate-800"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    let cleanedRows = [];
+    function cleanBom() {
+      const prefix = (document.getElementById('prefix').value || 'ITM').trim().toUpperCase();
+      let num = parseInt(document.getElementById('startNum').value, 10) || 1001;
+      const lines = document.getElementById('rawBom').value.split('\n');
+      const map = new Map();
+      lines.forEach(line => {
+        const trimmed = line.trim();
+        if (!trimmed) return;
+        const parts = trimmed.split(/[,\t]+/);
+        const rawDesc = (parts[0] || '').trim().replace(/\s+/g, ' ');
+        const qty = parseFloat(parts[1]) || 1;
+        if (!rawDesc) return;
+        const key = rawDesc.toLowerCase();
+        if (map.has(key)) { map.get(key).qty += qty; }
+        else { map.set(key, { desc: rawDesc.replace(/\b\w/g, c => c.toUpperCase()), qty }); }
+      });
+      cleanedRows = Array.from(map.values()).map(item => ({ code: `${prefix}-${num++}`, desc: item.desc, qty: item.qty }));
+      document.getElementById('cleanBody').innerHTML = cleanedRows.map(r => `<tr><td class="py-2 text-teal-400">${r.code}</td><td class="py-2 text-white">${r.desc}</td><td class="py-2 text-right text-amber-400 font-bold">${r.qty}</td></tr>`).join('');
+      document.getElementById('rowStat').innerText = `${cleanedRows.length} unique items`;
+    }
+    function downloadCsv() {
+      if (!cleanedRows.length) cleanBom();
+      const csv = ['ITEM_CODE,DESCRIPTION,QTY', ...cleanedRows.map(r => `${r.code},"${r.desc}",${r.qty}`)].join('\n');
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+      a.download = 'pathakv_clean_bom.csv';
+      a.click();
+    }
+    cleanBom();
+  </script>
+</body>
+</html>
